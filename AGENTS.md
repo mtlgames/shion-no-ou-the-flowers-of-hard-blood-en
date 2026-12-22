@@ -8,7 +8,7 @@ Set the skill path first: `SKILL=$(python tools/skill.py)`. The lines below expa
 - Build:    `python -X utf8 build.py`        -> build/shion-no-ou_en.nds (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/shion-no-ou_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke` (build first)
-- Warp:     not built yet (phase 2: `tools/debug/warp.lua`, scenes in `tools/debug/scenes.tsv`; never ask the user to play to a scene)
+- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/scene_states.py" regen tools/debug/scenes.tsv --rom "rom/Shion no Ou - The Flowers of Hard Blood (Japan).nds" --warp tools/debug/warp.lua --out work/states --jobs 6 --frames 250 --sav-cases "work/saves/edited_*.dsv" --sav-flag 0x02230F10=0x01` (never ask the user to play to a scene)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (added in phase 9: patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 

@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 2. Debug tool, not started. Phase 1 (Research and recon) passed 2026-12-22.
+- **Phase:** 3. Identity build, not started. Phase 2 (Debug tool) passed 2026-12-22.
 - **Done:**
   - Phase 0 (Setup): repo wired (`rom.sha1`, DeSmuME qa-5, xdelta3), `tools/setup_check.py` passes, identity build `build/shion-no-ou_en.nds` byte-identical to dump (`tests/test_identity.py`).
   - Phase 1 (Research and recon): documented in `docs/re/README.md`, `docs/re/rom-and-memory.md`, `docs/re/text.md`, and `docs/re/graphics.md`.
@@ -12,7 +12,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - **Font & renderer:** `data/FONT.DAT` (249,288 B = `7,332 × 34` B, sorted `0x8140..0xEAFC`, 16×16 1bpp). Main renderer `0x02017E88` (wrapper `0x02017E40`) renders into 8bpp `textwin` (`0x02230D58`, 256×176); `*` = newline, `【】` = color 3 + instant, `『』`/`〔〕` = color `0x2A`, kinsoku table at `0x158D48..0x158D70`. Non-SJIS non-`*` path (`0x02017B54`) only draws digits `0`–`9` and advances `src += 2` — Phase 5 should hook `0x02017E88`/`0x02017D10` for 1-byte VWF ASCII.
     - **Free space:** 2,728,924 B (2.60 MB) pure `0xFF` ROM tail (`0x1D65C24..0x2000000`); ~708 KB candidate RAM above ARM9 BSS (`0x022CEF80..0x02380000`, needs resident autoload block + write-watch verification).
     - **Graphics survey:** all 154 non-`bgXXchYY` NCGRs, 37 multi-NSCR variants, all 5 NCER sprite sheets (`stuff`, `optcur`, `mentucur`, `times`, `koma`), and all 43 `bg00..bg42` CGs rendered and visually inspected, plus `ocr_jp.py` backstop (99/188 flagged, all accounted for in `docs/re/graphics.md`). Caught `stuff.NCGR` (77-cell credits), `koma.NCGR` cells #46–#50, `optcur.NCGR` toggles, `kifutext.NCGR` kifu font, and story CGs `bg19`/`bg19w`, `bg25`/`bg25w`, `bg42`/`bg42w`.
-- **Next:** phase 2 (Debug tool): build `tools/debug/warp.lua` + `tools/debug/scenes.tsv` to reach main menu, story chapters 1–10, tutorial lessons, VS setup/match/kifu, problem select/commentary, options, gallery, staff credits, and endings from cold boot; verify runtime palettes for shared NCGR sheets (`button`, `optcur`, `animf`, `kifubg`, `kifudata`, `kifutext`, `mentu`, `seiseki`, `chara`, `koma`, `stuff`).
+  - Phase 2 (Debug tool): built `tools/debug/warp.lua`, `tools/debug/scenes.tsv`, `tools/debug/save.py`, and `tools/debug/save_layout.md`.
+    - `scene_states.py regen` passed **30/30** (28 cold-boot scenes with `.dst` states & proof shots in `work/states/`: `opening`, `title`, `main_menu`, `story_ch1..ch10`, `story_ch1_match`, `story_ch10_match`, `story_finale`, `ending`, `credits`, `tutorial_menu`, `tutorial_rule`, `tutorial_practice`, `problems_beg`, `problems_adv`, `gallery_menu`, `vs_select`, `player_card`, `vs_mode`, `option`, plus 2 checksum-verified edited `.dsv` saves).
+    - **Save format verified** against game-written 634 B DeSmuME `.dsv` (512 B EEPROM + 122 B footer): magic `0x12345678` at `+0x1E8`, additive 32-bit word sum at `+0x1EC`.
+    - **String viewer verified** (`--debugger --var "VIEW_ADDR=0x021BBF48"` / `VIEW_LIST={...}`): swaps `arm9.r1` at `0x02017E88`, logs `TEXT 0x...`, and renders inside the game's own text box.
+- **Next:** phase 3 (Identity build — verify existing `build.py` + `tests/test_identity.py`, flip phase 3 in `docs/status.json`), then phase 4 (Extract all 4 text regions + roundtrip tests + `batches.py check`). Still to verify in Phase 6: runtime palette matching for the 11 shared NCGR sheets (note: `NCLR` `PLTT` chunk size offset is `idx+4`, not `idx+16`; PPU dumps already captured cleanly in `work/qa/ppu_dumps/`).
 - **Open bugs:** none.
 - **Waiting on the user:**
   - Non-blocking (defaults in use): keep the stylized `しおんの王` logo (already has official English subtitle "The Flowers of Hard Blood.") or redraw it? (Default: keep stylized logo, translate copyright line.)

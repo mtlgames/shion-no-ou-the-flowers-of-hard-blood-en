@@ -1,0 +1,31 @@
+# Scene list for Shion no Ou (NDS) — used by scene_states.py regen and tools/debug/warp.lua.
+# Format: scene<TAB>addr=val<TAB>frames   (all addr and val are hex RAM/IO/VRAM bytes proving the scene loaded)
+
+opening           0x04000001=0x08	250
+title             0x06000000=0x34	350
+main_menu         0x06200000=0xD7	250
+story_ch1         0x022310CC=0x01	250
+story_ch1_match   0x02230F14=0x01	250
+story_ch2         0x02230F14=0x03	250
+story_ch3         0x02230F14=0x06	250
+story_ch4         0x02230F14=0x0B	250
+story_ch5         0x02230F14=0x0E	250
+story_ch6         0x02230F14=0x13	250
+story_ch7         0x02230F14=0x16	250
+story_ch8         0x02230F14=0x1B	250
+story_ch9         0x02230F14=0x1E	250
+story_ch10        0x02230F14=0x23	250
+story_ch10_match  0x02230F14=0x24	250
+story_finale      0x02230F14=0x27	250
+ending            0x04000002=0x21	250
+credits           0x04000002=0x21	300
+tutorial_menu     0x021588E0=0x12	250
+tutorial_rule     0x02230D3C=0x01	250
+tutorial_practice 0x021B5018=0x0C	250
+problems_beg      0x021588E0=0x08	250
+problems_adv      0x021588E0=0x08	250
+gallery_menu      0x021588E0=0x0C	250
+vs_select         0x021588E0=0x0A	250
+player_card       0x0222EF64=0x01	250
+vs_mode           0x04000001=0x08	250
+option            0x021588E0=0x1D	250
