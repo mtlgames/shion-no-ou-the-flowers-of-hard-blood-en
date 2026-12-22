@@ -20,7 +20,8 @@ helps most.
 | Title in the DS menu | Translated |
 | Title logo, publisher's logo, kanji on the shogi pieces | Left in Japanese on purpose (the title logo has its own English subtitle) |
 
-Shogi moves are written `P-7f` (pawn to file 7, rank f), and the board's ranks are labelled a to i to match.
+Shogi moves are written `P-7f` (pawn to file 7, rank f), and the board's ranks are labelled a to i to match. In a match,
+`Sx3c` takes a piece, `P*2c` drops one from the hand and a `+` at the end promotes.
 
 Known issues: see [Issues](../../issues). Tested in the DeSmuME emulator; not tested on a real DS or a flashcart. Start
 from a cold boot: savestates made on the Japanese ROM or an older patch show garbled text (in-game saves are fine).

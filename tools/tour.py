@@ -25,7 +25,7 @@ SHEET = str(Path(SKILL) / "scripts/sheet.py")
 ROM_EN = ROOT / "build/shion-no-ou_en.nds"
 ROM_JP = ROOT / "rom/Shion no Ou - The Flowers of Hard Blood (Japan).nds"
 
-TAPS_MATCH = "120 -" + ";6 a;54 -" * 8
+TAPS_MATCH = "120 -" + ";6 a;54 -" * 7  # one more picks up a piece, and X doesn't open the menu then
 TOP_CROP = "0,0,256,192"
 BOT_CROP = "0,192,256,192"
 # 2x zoom, 2 dual-screen tiles per sheet (1024x768): every 8px pixel glyph renders crisp at 16px
@@ -164,6 +164,12 @@ SCENES = {
         ["--frames", "360", "--shot-every", "120"],
         [("", ["--from", "200", "--changed", "0.03", *DUAL_2X])],
     ),
+    "tutorial_done": single_scene(  # every lesson finished: the game greys the labels in place
+        "tutorial_menu",
+        ["--frames", "360", "--shot-every", "120"],
+        [("", ["--from", "200", "--changed", "0.03", *DUAL_2X])],
+        sav="work/saves/stress_max.dsv",
+    ),
     "tutorial_rule": single_scene(
         "tutorial_rule",
         ["--frames", "1080", "--mash", "40", "--mash-key", "a", "--shot-every", "100"],
@@ -236,11 +242,28 @@ SCENES = {
         "vs_select",
         ["--shot-every", "40", "--route-str",
          "150 -;8 t32,64;50 -;8 t96,64;60 -;8 t128,180;30 -;8 t128,180;260 -;8 a;260 -;"
-         "8 t96,128;30 -;8 t96,128;60 -;8 b;40 -;"
-         "8 y;280 -;8 a;60 -;"
+         "8 t96,128;30 -;8 t96,128;60 -;8 b;60 -;"
+         "8 y;260 -;8 a;60 -;"
          "8 x;60 -;8 t128,100;30 -;8 t128,100;60 -;8 t128,100;30 -;8 t128,100;60 -;"
          "8 x;60 -;8 t128,28;30 -;8 t128,28;60 -;8 t128,84;30 -;8 t128,84;180 -;8 a;120 -"],
         [("", ["--from", "440", "--changed", "0.06", *DUAL_2X])],
+    ),
+
+    # --- Chapter 4's match, opened with Story > Continue: hint, a drop (S*7a), the promotion prompt ---
+    # The save: save.py work/saves/base.dsv work/saves/story_ch04.dsv --story-case 11 --text-speed 2
+    "match_promo": single_scene(
+        "main_menu",
+        ["--shot-every", "60", "--route-str",
+         "200 -;8 a;160 -;8 a;220 -" + ";6 a;114 -" * 12 + ";6 a;60 -" + ";6 a;114 -" * 10 + ";6 a;60 -;6 a;200 -;"
+         "6 y;200 -;6 b;90 -;6 t246,163;60 -;6 t87,14;400 -;6 y;100 -;6 t147,14;60 -;6 t106,14;210 -"],
+        [("", ["--from", "3900", "--changed", "0.04", *DUAL_2X])],
+        sav="work/saves/story_ch04.dsv",
+    ),
+    "next_buttons": single_scene(
+        "story_ch1",
+        ["--shot-every", "60", "--route-str", "60 -" + ";6 a;19 -" * 14 + ";330 -;6 down;60 -"],
+        [("", ["--from", "600", "--changed", "0.01", *DUAL_2X])],
+        extra_vars=["CASE=5", "FAST=1"],
     ),
 
     # --- Watched AI match: move list + Game Record (kifubg, kifudata, kifutext, koma#48/49/50) ---

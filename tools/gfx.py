@@ -16,10 +16,12 @@ SPEC is a list of steps, run in order (a string SPEC "=other" repeats another sc
              | "row" (each row takes the colour just left of the rect; "rowr": right of it)
              | "merge:a,b" (with "ink": take each pixel from the first of these screens whose own lettering doesn't
              cover it, inpaint the rest: for screens that share a background) | "@screen" (the same area of another original screen) | "@screen:x,y" (from x,y there)
+             | "@screen*0.67" (the same area of another original screen, darkened)
              with "ink": ["#fff", ..], "tol": 60, "grow": 2, only pixels near these colours are replaced
     {"text": "...", "box": [x, y, w, h], "style": STYLE, ..}   \n breaks lines; any style key can be given here too
     {"button": "Back", "at": [x, y], "w": 64}   a brushed-metal button whose picture starts at x, y (w wide, 24 high):
-             takes its old label off and writes the new one
+             takes its old label off and writes the new one; "pad": 25 keeps the label right of a sprite the game
+             draws over the button's left (the piece on the promotion buttons)
 Style keys: font ("vwf" = the game text's pixel font, or a file in fonts/), size, scale (vwf only), fill, outline
 [[colour, px], ..] innermost first, align left|center|right, valign top|middle|bottom, leading, xscale, tracking,
 rotate (degrees, anticlockwise), aa (false: hard edges), shadow [colour, dx, dy], wrap (true: fill the box width).
@@ -49,7 +51,7 @@ FONTS = ROOT / "fonts"
 # Palette of a file that has none of its own (the one the game loads for that screen).
 PALETTES = {
     "animf": "ban", "button": "menu", "chara": "bg00", "kifubg": "tmenu", "kifudata": "tmenu", "kifutext": "tmenu",
-    "koma": "ban", "mentu": "tmenu", "optcur": "option", "seiseki": "monmenu", "stuff": "ending", "vsdata": "vs",
+    "koma": "ban", "mentu": "tmenu", "optcur": "option2","seiseki": "monmenu", "stuff": "ending", "vsdata": "vs",
     "menub": "menu", "tmenu2": "tmenu", "opb": "opb0", "wasu": "wasu",
     **{f"vs{n}{half}": "vs" for n in range(11) for half in ("u", "d", "ux", "dx")},
 }
@@ -64,9 +66,11 @@ TILES = {
 }
 
 
-# The game writes names, digits and moves into these tiles by number, so their maps must stay as they are.
-LIVE = {"mentu", "seiseki", "vsdata", "kifudata"}  # mentu and seiseki also hold labels no map shows: "mentu!", "seiseki!"
-DEAD = {"menu"}  # maps that no longer fit their tiles (they show scrambled pictures): the game can't be using them
+# The game writes names, digits and moves into these tiles by number, so their maps must stay as they are. In kmenu it
+# greys a finished lesson's label by changing palette slot 2 to 0x4C in the tiles at the label's place (0x02012164).
+LIVE = {"mentu", "seiseki", "vsdata", "kifudata", "kmenu"}  # mentu, seiseki: also labels no map shows ("mentu!")
+# Maps that no longer fit their tiles (they show scrambled pictures). The game loads neither.
+DEAD = {"menu", "kmenu2"}
 
 
 class GfxError(ValueError):
@@ -301,12 +305,28 @@ def blank_button(w):
     return cv2.inpaint(metal.astype(np.uint8), never.astype(np.uint8), 3, cv2.INPAINT_TELEA).astype(float)
 
 
+@functools.lru_cache(None)
+def metal_palette():
+    """The button palette with only the colours the original buttons' metal uses. "To Be Continued" shows the same
+    buttons with another palette, where the other entries turn purple or black."""
+    pal, used = palette("button"), set()
+    for screen, ys in (("button2", range(16, 161, 24)), ("button3b", range(40, 137, 24))):
+        for y in ys:
+            part = original(screen)[y + 2:y + 20, 101:152]
+            rgb_ = pal[part].astype(float)
+            ink = np.minimum(np.abs(rgb_ - 255).max(2), rgb_.max(2)) < 24
+            used |= set(np.unique(part[~(dilate(ink.astype(float), 1) > 0)]).tolist())
+    only = pal.astype(int).copy()
+    only[[i for i in range(len(pal)) if i not in used]] = 10 ** 4  # never the nearest
+    return only
+
+
 def clear(step, idx, pal):
     x, y, w, h = step["clear"]
     if x < 0 or y < 0 or y + h > idx.shape[0] or x + w > idx.shape[1]:
         raise GfxError(f"clear {step['clear']} leaves the {idx.shape[1]}x{idx.shape[0]} picture")
     if "metal" in step:
-        idx[y:y + h, x:x + w] = nearest(step["metal"], pal)
+        idx[y:y + h, x:x + w] = nearest(step["metal"], metal_palette() if pal is palette("button") else pal)
         return
     rect = np.zeros(idx.shape, bool)
     rect[y:y + h, x:x + w] = True
@@ -338,6 +358,10 @@ def clear(step, idx, pal):
     elif fill in ("row", "rowr"):
         side = idx[:, x - 1] if fill == "row" else idx[:, x + w]
         idx[area] = np.broadcast_to(side[:, None], idx.shape)[area]
+    elif fill.startswith("@") and "*" in fill:
+        name, dim = fill[1:].split("*")
+        shade = palette(tiles_of(name))[original(name)].astype(float) * float(dim)
+        idx[area] = nearest(shade, pal)[area]
     elif fill.startswith("@"):
         name, _, at = fill[1:].partition(":")
         src = original(name)
@@ -357,7 +381,9 @@ def redraw(screen, steps, defaults):
             x, y = step["at"]
             w = step.get("w", 64)
             inner = [x + 4, y + 2, w - 13, 18]
-            plain += [{"clear": inner, "metal": blank_button(w)}, {"text": step["button"], "box": inner, "style": "button"}]
+            pad = step.get("pad", 0)
+            plain += [{"clear": inner, "metal": blank_button(w)},
+                      {"text": step["button"], "box": [inner[0] + pad, inner[1], inner[2] - pad, inner[3]], "style": "button"}]
         else:
             plain.append(step)
     for step in plain:

@@ -78,12 +78,12 @@
    {"button": "Back", "at": [193, 168]}
   ],
   "button1": [
-   {"button": "Promote", "at": [88, 32], "w": 80},
-   {"button": "Don't Promote", "at": [88, 56], "w": 80}
+   {"button": "Promote", "at": [88, 32], "w": 80, "pad": 25},
+   {"button": "Don't", "at": [88, 56], "w": 80, "pad": 25}
   ],
   "button1b": [
-   {"button": "Promote", "at": [88, 112], "w": 80},
-   {"button": "Don't Promote", "at": [88, 136], "w": 80}
+   {"button": "Promote", "at": [88, 112], "w": 80, "pad": 25},
+   {"button": "Don't", "at": [88, 136], "w": 80, "pad": 25}
   ],
   "button2": [
    {"button": "Resign", "at": [97, 16]},

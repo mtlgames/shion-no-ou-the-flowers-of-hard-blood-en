@@ -22,6 +22,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 - ▲７六歩 -> ▲P-7f; ▲２二角成 -> ▲B-2b+; △同歩 -> △Px2b (the square of the move just before); △４二同金 -> △Gx4b; ▲５三銀打 -> ▲S*5c;
   ▲３三桂不成 -> ▲N-3c=; ▲５八金左 -> ▲G-5h (left). 右 right, 左 left, 上 up, 引 back, 寄 sideways, 直 straight.
 - A capture the JP doesn't mark with 同 stays `-`. Every move in the JP is in the English, in the same order.
+- Moves the game writes itself (match screen, game record, hint) are the exception: every capture is `x`, every drop `*` (D16).
 - In running text pieces are words: the bishop, a pawn, the king (玉), a dragon (龍), a horse (馬), a tokin (と金).
 
 ## Characters
@@ -69,7 +70,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 奥座敷 | inner room | | | |
 | 屋敷 | mansion | | | |
 
-Not in the table, so not checked: 師匠 Master (as address) or teacher; 弟子 pupil; 兄弟子 senior pupil; お兄ちゃん Onii-chan; 棋士 player, pro;
+Not in the table, so not checked: 師匠 Master (as address) or teacher; 弟子 pupil; 兄弟子 senior fellow pupil; お兄ちゃん Onii-chan; 棋士 player, pro;
 対局 game; 試合 match; 平手 even game; 棋譜 game record; 負けました "I resign."; 大会委員 tournament committee; 主催者 organizer;
 スポンサー sponsor; 八段 / 九段 8-dan / 9-dan; 若獅子 young lion.
 
@@ -123,7 +124,7 @@ Not checked: 先手 / 後手 Black / White (▲ / △; the side that moves first
 - 上手 / 下手 on the hint screen are White / Black, like every other label.
 - 脅迫状 threatening letter; 犯人 culprit; 大会役員 tournament official(s); 会場 venue; 見取り図 floor plan; 対局部屋 game room; 個室 private room;
   記録係 game recorder; くじ引き the draw; 襖 sliding door; ふくさ silk cloth; 温泉 hot spring; 探偵ごっこ playing detective; 賞状 certificate.
-- 目指せ優勝 "I'm going for first place!"; 三人で勝ちましょう "Let's win, all three of us!"; 負けた数だけ強くなれる "Every game you lose makes
+- 目指せ優勝 "I'm going to win it all!"; 三人で勝ちましょう "Let's win, all three of us!"; 負けた数だけ強くなれる "Every game you lose makes
   you stronger."; 安岡門下の若獅子 the young lion of the Yasuoka school; 自慢のお父さんです "My dad is my pride and joy."
 - Shogi: 力戦 freestyle (fight); 空中戦 aerial battle; 石田流 Ishida; 腰掛け銀 Reclining Silver; 両王手 double check; 逆王手 counter-check;
   玉頭 the king's head; 勝負手 gamble; 決め手 decisive move; トン死 sudden mate; 定跡 standard theory; 手筋 classic technique; 勝勢 / 敗勢 winning / losing position; 自陣 own camp; 居玉 king on

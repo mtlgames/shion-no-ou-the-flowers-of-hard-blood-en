@@ -125,8 +125,9 @@ brownext:
         pop     {r4, r5, r6, r7, r8, r9, r10, r11, r12, pc}
 
 ; hint: replaces the call to MoveName (0201B244: r0 = position, r1 = move info, r2 = out) on the hint screen, then
-; rewrites its Japanese move in place: 7-6-fu -> "P-7f", same-square silver -> "Sx7f", drop -> "P'7f" with the printed
+; rewrites its Japanese move in place: 7-6-fu -> "P-7f", a capture -> "Sx7f", a drop -> "P'7f" with the printed
 ; asterisk, promotes "+", stays "=", and on a second line which piece it is (right, left, up, back, side, straight).
+; The Japanese names a drop or a capture only now and then, so the sign comes from the move info, not from the name.
 ; The caller's buffer has 24 bytes (20 + a padding register).
 hint:
         push    {r1, r2, r4, r5, r6, r7, r8, r9, r10, lr}
@@ -151,11 +152,10 @@ hcopy:
         add     r7, r7, #0x30
         ldrb    r8, [r1, #3]
         add     r8, r8, #0x60
-        mov     r4, #0x78
         ldrb    r0, [r6]
         cmp     r0, #0x81               ; the blank after it
         addeq   r6, r6, #2
-        b       piece
+        b       rankdone
 square:
         sub     r7, r0, #0x8200
         sub     r7, r7, #0x1F
@@ -172,7 +172,13 @@ rank:
         cmp     r8, #0x6A
         blo     rank
 rankdone:
+        ldrb    r0, [r4]                ; from file: 0 for a drop
+        ldrb    r1, [r4, #7]            ; the piece it takes: 0 for none
         mov     r4, #0x2D
+        cmp     r1, #0
+        movne   r4, #0x78
+        cmp     r0, #0
+        moveq   r4, #0xA7
 piece:
         bl      code
         ldr     r1, piecetab            ; 4 bytes each: u16 code, one or two letters
@@ -194,15 +200,12 @@ pnext:
         beq     piece
 pdone:
         mov     r9, r6                  ; the words after the piece
-        mov     r10, #0                 ; first pass: drop and promotion
+        mov     r10, #0                 ; first pass: promotion
 mark:
         ldrb    r0, [r6]
         cmp     r0, #0
         beq     marked
         bl      code
-        ldr     r1, drop
-        cmp     r0, r1
-        moveq   r4, #0xA7
         ldr     r1, nari
         cmp     r0, r1
         moveq   r10, #0x2B
@@ -262,8 +265,6 @@ ranks:
         .word   0x02150FF0              ; the game's kanji 1-9
 same:
         .word   0x93AF
-drop:
-        .word   0x91C5
 nari:
         .word   0x90AC
 fu:
@@ -436,7 +437,7 @@ storymode:
 ; The move list (kifutext tiles). The game writes each move's name in Japanese (the opening book compares it) and drew it
 ; two tiles a character. ROW draws move r0 (0 = the first) at tile r1, r2 of screen r3 in the eight columns that took:
 ; "P-7f", "Sx3c+", "B*5e", "+R-2c"; where the Japanese says which piece it is (right, left ..), the square it came from:
-; "G6i-5h". Entries of the glyph table row: 0-9, a-i = 10-18, then - x + = * and P L N S G B R K = 24-31.
+; "G6i-5h". The sign (moves, takes, drops) comes from the move's record. Entries of the glyph table row: 0-9, a-i = 10-18, then - x + = * and P L N S G B R K = 24-31.
 @block moverow 020244A0 02024610
         mov     r0, r10                 ; here from the ten-row list, r9 = column, r8 = row
         add     r1, r9, #5
@@ -452,14 +453,19 @@ row:                                    ; SUB_ROW = +24
         ldr     r8, movenames           ; 20 bytes each
         add     r1, r0, r0, lsl #2
         add     r8, r8, r1, lsl #2
-        ldr     r9, moves               ; 32 bytes each: from file, from rank, to file, to rank ..
+        ldr     r9, moves               ; 32 bytes each: from file (0: a drop), from rank, to file, to rank, .., +7 taken
         add     r9, r9, r0, lsl #5
+        ldrb    r0, [r9, #7]
         mov     r10, #19
+        cmp     r0, #0
+        movne   r10, #20
+        ldrb    r0, [r9]
+        cmp     r0, #0
+        moveq   r10, #23
         bl      SUB_NEXT
         ldr     r1, rsame
         cmp     r0, r1
         bne     away
-        mov     r10, #20
         ldrb    r0, [r8]
         cmp     r0, #0x81               ; the blank after it
         addeq   r8, r8, #2
@@ -495,10 +501,6 @@ rmark:
         bl      SUB_NEXT
         cmp     r0, #0
         beq     rmarked
-        ldr     r1, rdrop
-        cmp     r0, r1
-        moveq   r10, #23
-        beq     rmark
         ldr     r1, rnari
         cmp     r0, r1
         moveq   r11, #21
@@ -510,9 +512,10 @@ rmark:
         addeq   r8, r8, #2
         b       rmark
 rmarked:
-        cmp     r4, #0
-        beq     dest
         ldrb    r0, [r9]
+        cmp     r4, #0
+        cmpne   r0, #0                  ; a drop's extra word is the drop itself
+        beq     dest
         bl      SUB_PUT
         ldrb    r0, [r9, #1]
         add     r0, r0, #9
@@ -539,8 +542,6 @@ letters:
         .word   LETTERS
 rsame:
         .word   0x93AF
-rdrop:
-        .word   0x91C5
 rnari:
         .word   0x90AC
 rfu:

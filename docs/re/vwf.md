@@ -57,10 +57,11 @@ Wrapping is done by the build (`vwf.fit`): the renderer only follows `*`. Boxes 
 ## Strings the game edits
 - **Furigoma** (`ui_1595b0`, `_1595d8`, `_159600`, `_159628`): copied to a stack buffer, then the pawn count is written
   into byte 7, the second half of a full-width digit. English needs exactly 6 one-byte characters, then `０`, and at most
-  39 bytes: `Pawns:０`. The build checks it.
+  39 bytes: `Pawns ０`. The build checks it.
 - **Hint** (`ui_15b6d0`, `d8`, `e0`, `e8`): `sprintf` into 32 bytes with the move's name; at most 14 bytes with the `%s`.
 - **Move names** come from `0x0201B244`. The hint screen's call (`0x02024AC8`) goes through a converter:
-  `７六歩` -> `P-7f`, `同　銀` -> `Sx7f`, `打` -> `B*5e`, `成` -> `+`, `不成` -> `=`, and `右左上引寄直` as a word on a second line.
+  `７六歩` -> `P-7f`, `成` -> `+`, `不成` -> `=`, and `右左上引寄直` as a word on a second line. `x` (takes) and `*` (drops)
+  come from the move's record (layout under Move list), because the Japanese only writes `同` and `打` now and then.
   The other caller (`0x0201DF6C`) compares names with the opening book and must keep the Japanese.
 
 ## Test builds
@@ -73,7 +74,8 @@ The match screen and the game record draw moves from tiles of `kifutext`. The Ja
 opening book is compared with them; `moverow` and `movelast` in `patch/text.s` convert them while drawing.
 - `P-7f`, `Sx3c`, `B*5e`, `+` promotes, `=` does not. Where the Japanese adds 右左上引寄直, the row shows the square the
   piece came from (`G6i-5h`), at most 8 columns.
-- Names: `0x0223DE94`, 20 bytes each. Moves: `0x022440D4`, 32 bytes each, starting with from file, from rank, to file,
-  to rank, counted from 0.
+- Names: `0x0223DE94`, 20 bytes each. Moves: `0x022440D4`, 32 bytes each: from file, from rank, to file, to rank, counted
+  from 1; a drop has from file 0. Byte 7 is the piece taken, 0 for none; the word at 8 points to the move before. The
+  hint's move at `0x02235A18` has the same layout.
 - `move_words()` in `tools/insert.py` patches the Black/White labels and moves the Resign and Repetition tiles.
 - Tested by `test_move_list_row`; seen in game in a watched match and its record.

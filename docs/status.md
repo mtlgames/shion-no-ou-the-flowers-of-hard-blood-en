@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release, not started. Phase 8 (QA in the emulator) passed 2026-12-22.
+- **Phase:** 9. Release, done 2026-12-22. All phases passed; nothing is published.
 - **Done:**
   - Phase 0 (Setup): repo wired (`rom.sha1`, DeSmuME qa-5, xdelta3), `tools/setup_check.py` passes, identity build `build/shion-no-ou_en.nds` byte-identical to dump (`tests/test_identity.py`).
   - Phase 1 (Research and recon): documented in `docs/re/README.md`, `docs/re/rom-and-memory.md`, `docs/re/text.md`, and `docs/re/graphics.md`.
@@ -40,7 +40,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - **EN & JP tours (`tools/tour.py`) + 2-pass visual QA (`vqa.py` with `antigravity:gemini-4-neon-high`, `docs/visual-qa-brief.md`):** 30 scenes across all graphics-text rows, all 6 match banners (`animf0..5` via `BANNER=0..5`), all 10 handicaps (`mentu`), `bg42`/`bg42w` letter (`CASE=40`), `next` (`CASE=5`), full `stuff` credits roll, `Game Replay` kifu (`G6i-5h`, `▷Next`, `◁Back`, `Cancel`), `problem_sol`, Gallery CG detail view, and `Delete Save Data` Yes/No. Caught and fixed 20+ visual/layout defects across 4 rounds (`opb0b..3b` portrait overlap & centering, `menub1..4` cursor clearance & `Story Mode` header, `animf0/4/5` margins & centering, `option` notepad & `option2` clean `@option2b` erase, `kmenu` header inpaint, `player2/3/7` Strategy spacing, `vsdata` `Black` diagonal clearance, `seiseki!` `Cleared` gap & full-height `W`/`L` glyphs, `credits.json` line width, `bg42` letter tracking, and 3 one-word last lines in `ui.json`/`tutorial.json`). Final gate: **68/68** 2×-zoomed sheets `ok`, 0 issues, 0 stale.
     - **Alignment (`inkbox.py`):** passed within 0–2 px on `story_sketch`, `match_furigoma`, `match_hint`, `save_error`, `ch10_card`, `delete_sketch`, `delete_yesno`, and `match_menu_button2b` (all 6 buttons).
     - **Not covered by the automated gate:** full chapter-by-chapter agent playtests on the release candidate (Phase 9), promoted/dropped move glyphs in a 40+ move live match (unit-tested in `test_move_list_row`, plain + disambiguated moves seen in `match_watch_kifu`), and real DS flashcart hardware.
-- **Next:** phase 9 (Release). Add `tools/release.py` (from `$SKILL/assets/release.py`), run agent playtesters across every chapter on the release candidate (`play.py`, logging findings in `docs/bugs.md`), verify `qa_gate.py scope` is clean, add base ROM hashes to `README.md`, and build + verify the xdelta release zip (`tools/release.py --version 1.0`; never `gh release create` and never change repo visibility). The optional wording items marked `KEPT: optional wording` in `docs/polish.md` can stay as-is unless playtesters flag them.
+  - Phase 9 (Release): `python -X utf8 tools/release.py --version 1.0 --force` builds, runs every gate, makes the patch, applies it again and compares, and writes `release/Shion_no_Ou_EN_v1.0.zip` (patch + README only).
+    - **Playtest:** 11 agent sessions on release candidate 1: every chapter to its last card, ending, credits, VS mode, options, gallery, 14 of the 17 lessons (3 practice lessons were not opened), one easy and one hard problem. No freeze, blocker or leftover Japanese. Every report is fixed or ruled in `docs/bugs.md`. The fixed build itself was toured and reviewed, not played through again.
+    - Fixes that came out of it: promotion prompt labels under the piece icons, specks on two sets of buttons, half-greyed finished lessons, erase marks on two screens, every drop `*` and capture `x` in the match list and hint (D16), 80 script entries reworded.
+    - **Playtest tools:** `tools/debug/play_starts.py ROM` makes a start point per chapter through the game's own menu; `tools/debug/winmatch.lua` lets the story go on after a resigned match; brief in `docs/playtester-brief.md`.
+    - **Tour:** 33 scenes; new ones are `match_promo` (needs `work/saves/story_ch04.dsv`, command in `tools/tour.py`), `next_buttons` and `tutorial_done`. `qa_gate.py init` needs `--glob "*.png"` here, or it skips new sheets.
+    - **Not tested:** real DS hardware or flashcarts.
+- **Next:** nothing left to build. The owner decides about publishing: `gh release create` and the repo's visibility are theirs.
 - **Open bugs:** none.
 - **Waiting on the user:**
   - Non-blocking (defaults in use): keep the stylized `しおんの王` logo (already has official English subtitle "The Flowers of Hard Blood.") or redraw it? (Default: keep stylized logo, translate copyright line.)
@@ -48,3 +54,4 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Non-blocking (defaults in use): keep traditional kanji on shogi pieces (`koma.NCGR`, `banw.NCGR`, `bg41.NCGR`)? (Default: keep piece kanji as standard in English shogi.)
   - Non-blocking (defaults in use): moves are written `P-7f` and the board's rank labels become a-i to match (D10, D11). Fine, or two digits (`P-76`)?
   - Non-blocking (defaults in use): the staff names in the credits are the usual readings of the kanji (D13); no published romanization was found. Any corrections?
+  - Non-blocking (defaults in use): the match list and hint mark every drop and capture, the written solutions only those the Japanese marks (D16); the replay's キャンセル is `Exit` (D17). Fine?

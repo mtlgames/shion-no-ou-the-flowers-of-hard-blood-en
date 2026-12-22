@@ -23,7 +23,7 @@
 
 Narration: simple past, neutral, short. For Ayumi use the name or "he".
 
-Gestures (keep these fixed): にこっ (Smiles), にこにこ (Beams), にっこり (Smiles warmly), くすっ (Giggles), くすくす (Giggles away), こくん / こくっ / こくり / こっくり (Nods), こくこくっ / こっくん！ (Nods firmly), ふるふる (Shakes her head), ぺこり / ぺこっ (Bows), しゅん… / しょんぼり (Droops), じとーっ (Glares), じっ…… (Stares), ごくり / ごくっ / ゴクっ (Gulps), どきっ (Startled), ドキドキ… (Heart racing), ポッ / ぽっ (Blushes), もじもじ (Fidgets), ほっ (Relieved), おろおろっ (Flustered), くっ…… (Grits her teeth).
+Gestures (keep these fixed): にこっ (Smiles), にこにこ (Beams), にっこり (Smiles warmly), くすっ / くすくす (Giggles), こくん / こくっ / こくり / こっくり (Nods), こくこくっ / こっくん！ (Nods firmly), ふるふる (Shakes her head), ぺこり / ぺこっ (Bows), しゅん… / しょんぼり (Droops), じとーっ (Glares), じっ…… (Stares), ごくり / ごくっ / ゴクっ (Gulps), どきっ (Startled), ドキドキ… (Heart racing), ポッ / ぽっ (Blushes), もじもじ (Fidgets), ほっ (Relieved), おろおろっ (Flustered), くっ…… (Grits her teeth). A sigh in speech, はあ, is "Sigh", without parentheses.
 
 Set phrases: before a game よろしくお願いします = "Let's have a good game."; after, ありがとうございました = "Thank you for the game."; 負けました = "I resign." Outside a game translate by sense (02:155, 03:43, 10:134).
 
@@ -112,4 +112,4 @@ Set phrases: before a game よろしくお願いします = "Let's have a good g
 
 **Honma**
 - あ～あ、つまんないの。 -> Aw, man. This stinks.
-- そんなんじゃ女の子にモテないよ、久谷さん。 -> You'll never get a girl like that, Hisatani-san.
+- そんなんじゃ女の子にモテないよ、久谷さん。 -> Girls won't like you if you're like that, Hisatani-san.

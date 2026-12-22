@@ -207,11 +207,14 @@ def test_script_boxes_match_the_code(old):
                 assert [e["box"], e["page"], e["rows"]] == list(pages.place(e, lay)), e["id"]
 
 
-@pytest.mark.parametrize("jp, en", [
-    ("７六歩", "P-7f"), ("同　銀", "Sx3c"), ("同銀成", "Sx3c+"), ("５五角打", "B*5e"), ("２二角成", "B-2b+"),
-    ("３三桂不成", "N-3c="), ("４八金右", "G-4h{nl}right"), ("５八金左上", "G-5h{nl}left up"), ("９一龍", "+R-9a"),
-    ("１九馬引", "+B-1i{nl}back"), ("８二と寄", "+P-8b{nl}side"), ("６七成銀直", "+S-6g{nl}straight"), ("５九玉", "K-5i")])
-def test_hint_moves(jp, en, old):
+# "jp": the move's name; the game marks a drop (from file 0) and a capture (byte 7: the piece taken) in the move's record
+@pytest.mark.parametrize("jp, origin, taken, en", [
+    ("７六歩", 7, 0, "P-7f"), ("同　銀", 4, 0x47, "Sx3c"), ("同銀成", 4, 0x47, "Sx3c+"), ("５五角打", 0, 0, "B*5e"),
+    ("３一角", 0, 0, "B*3a"), ("２二角成", 8, 0x42, "Bx2b+"), ("２二角成", 8, 0, "B-2b+"), ("４二銀左", 5, 0x47, "Sx4b{nl}left"),
+    ("３三桂不成", 4, 0, "N-3c="), ("４八金右", 3, 0, "G-4h{nl}right"), ("５八金左上", 6, 0, "G-5h{nl}left up"),
+    ("９一龍", 9, 0, "+R-9a"), ("１九馬引", 2, 0, "+B-1i{nl}back"), ("８二と寄", 7, 0, "+P-8b{nl}side"),
+    ("６七成銀直", 6, 0, "+S-6g{nl}straight"), ("５九玉", 5, 0, "K-5i")])
+def test_hint_moves(jp, origin, taken, en, old):
     """The converter from patch/text.s, run on the names the game's own routine writes. The move before went to 3c."""
     uc = pytest.importorskip("unicorn")
     import keystone
@@ -227,7 +230,7 @@ def test_hint_moves(jp, en, old):
     code = bytes(keystone.Ks(keystone.KS_ARCH_ARM, keystone.KS_MODE_ARM).asm(stub, 0x0201B244)[0])
     cpu.mem_write(0x0201B244, code + struct.pack("<I", name))
     cpu.mem_write(name, jp.encode("cp932").ljust(24, b"\0"))
-    cpu.mem_write(info, struct.pack("<3I", 0, 0, before))
+    cpu.mem_write(info, struct.pack("<8BI", origin, 1, 0, 0, 0, 0, 0, taken, before))
     cpu.mem_write(before, bytes([0, 0, 3, 3]))
     cpu.mem_write(out, b"\xEE" * 32)
     saved = {reg.UC_ARM_REG_R4 + n: 0x1000 + n for n in range(7)}
@@ -242,15 +245,18 @@ def test_hint_moves(jp, en, old):
     assert result[24:] == b"\xEE" * 8  # the caller's buffer
 
 
-LIST = dict(enumerate("123456789abcdefghi")) | {
+LIST = dict(enumerate("0123456789abcdefghi")) | {
     19: "-", 20: "x", 21: "+", 22: "=", 23: "*", 24: "P", 25: "L", 26: "N", 27: "S", 28: "G", 29: "B", 30: "R", 31: "K"}
 
 
-@pytest.mark.parametrize("jp, squares, en", [
-    ("７六歩", (7, 7, 7, 6), "P-7f"), ("同　銀", (4, 4, 3, 3), "Sx3c"), ("同銀成", (4, 4, 3, 3), "Sx3c+"),
-    ("５五角打", (0, 0, 5, 5), "B*5e"), ("３三桂不成", (4, 5, 3, 3), "N-3c="), ("５八金左上", (6, 9, 5, 8), "G6i-5h"),
-    ("９一龍", (9, 9, 9, 1), "+R-9a"), ("６七成銀直", (6, 8, 6, 7), "+S6h-6g"), ("８二と寄", (7, 2, 8, 2), "+P7b-8b")])
-def test_move_list_row(jp, squares, en, old):
+# "squares": from file, from rank, to file, to rank, as in the records of a played match (a drop: 0 and the piece)
+@pytest.mark.parametrize("jp, squares, taken, en", [
+    ("７六歩", (7, 7, 7, 6), 0, "P-7f"), ("同　銀", (4, 4, 3, 3), 0x47, "Sx3c"), ("同銀成", (4, 4, 3, 3), 0x47, "Sx3c+"),
+    ("５五角打", (0, 2, 5, 5), 0, "B*5e"), ("２三歩", (0, 8, 2, 3), 0, "P*2c"), ("２二角成", (8, 8, 2, 2), 0x42, "Bx2b+"),
+    ("３三桂不成", (4, 5, 3, 3), 0, "N-3c="), ("５八金左上", (6, 9, 5, 8), 0, "G6i-5h"),
+    ("５八成銀左", (6, 9, 5, 8), 0x27, "+S6ix5h"), ("９一龍", (9, 9, 9, 1), 0, "+R-9a"),
+    ("６七成銀直", (6, 8, 6, 7), 0, "+S6h-6g"), ("８二と寄", (7, 2, 8, 2), 0, "+P7b-8b")])
+def test_move_list_row(jp, squares, taken, en, old):
     """SUB_ROW in patch/text.s: the tiles it asks the game to draw for one move of the match screen and the replay."""
     uc = pytest.importorskip("unicorn")
     from unicorn import arm_const as reg
@@ -264,7 +270,7 @@ def test_move_list_row(jp, squares, en, old):
     cpu.mem_write(0x020120C4, struct.pack("<I", 0xE12FFF1E))  # the tile drawing: bx lr, its arguments read below
     move, stop = 3, 0x03000800
     cpu.mem_write(0x0223DE94 + 20 * move, jp.encode("cp932").ljust(20, b"\0"))
-    cpu.mem_write(0x022440D4 + 32 * move, bytes(max(n - 1, 0) for n in squares))  # the game counts from 0
+    cpu.mem_write(0x022440D4 + 32 * move, bytes([*squares, 0, 0, 0, taken]))
     drawn = []
 
     def tile(cpu, address, size, _):

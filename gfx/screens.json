@@ -57,8 +57,8 @@
    {"text": "Back", "box": [9, 0, 20, 14], "style": "button", "tracking": -1}
   ],
   "koma#50": [
-   {"clear": [2, 1, 27, 13], "fill": "merge:koma#48,koma#49,koma#46,koma#47", "ink": ["#ffffff", "#000000", "#5a525a", "#524a52", "#0000ff", "#ffff00"], "tol": 24, "grow": 0},
-   {"text": "Cancel", "box": [2, 0, 26, 14], "style": "button", "tracking": -1}
+   {"clear": [2, 1, 27, 13], "fill": "merge:koma#48,koma#49,koma#46,koma#47", "ink": ["#ffffff", "#000000", "#5a525a", "#524a52", "#424239", "#313139", "#292931", "#212121", "#0000ff", "#ffff00"], "tol": 24, "grow": 0},
+   {"text": "Exit", "box": [3, 0, 25, 14], "style": "button"}
   ],
   "tmenu": [
    {"clear": [28, 6, 204, 24], "fill": "merge:tmenub", "ink": ["#ffffff"], "tol": 60, "grow": 2},
@@ -151,8 +151,8 @@
    {"text": "Change\ngame\nsettings", "box": [168, 126, 70, 56], "style": "page", "size": 13, "leading": 14}
   ],
   "option2": [
-   {"clear": [14, 8, 108, 147], "fill": "inpaint", "ink": ["#ffff00"], "tol": 90, "grow": 2},
-   {"clear": [14, 162, 136, 20], "fill": "@option2b"},
+   {"clear": [14, 8, 108, 147], "fill": "inpaint", "ink": ["#ffff00"], "tol": 90, "grow": 1},
+   {"clear": [14, 159, 140, 24], "fill": "@option2b"},
    {"text": "Coordinates", "box": [18, 9, 102, 16], "style": "yellow"},
    {"text": "Piece Reach", "box": [18, 25, 102, 16], "style": "yellow"},
    {"text": "Check Warning", "box": [18, 41, 102, 16], "style": "yellow"},
@@ -166,7 +166,7 @@
    {"button": "Set", "at": [193, 168]}
   ],
   "option2b": [
-   {"clear": [14, 8, 108, 147], "fill": "inpaint", "ink": ["#ffff00"], "tol": 90, "grow": 2},
+   {"clear": [14, 8, 108, 147], "fill": "inpaint", "ink": ["#ffff00"], "tol": 90, "grow": 1},
    {"text": "Coordinates", "box": [18, 9, 102, 16], "style": "yellow"},
    {"text": "Piece Reach", "box": [18, 25, 102, 16], "style": "yellow"},
    {"text": "Check Warning", "box": [18, 41, 102, 16], "style": "yellow"},
@@ -214,18 +214,9 @@
   ],
   "kkachi2": "=kkachi",
   "vsmode2": [
-   {"clear": [4, 142, 248, 46], "fill": "inpaint", "ink": ["#ffffff", "#d0d0d0"], "tol": 55, "grow": 1},
+   {"clear": [4, 142, 248, 46], "fill": "@vsmode*0.67", "ink": ["#ffffff", "#d0d0d0"], "tol": 55, "grow": 2},
    {"text": "Handicap: play with fewer pieces", "box": [8, 146, 244, 16], "style": "label"},
    {"text": "Side: Black, White or a piece toss", "box": [8, 169, 244, 16], "style": "label"}
-  ],
-  "kmenu2": [
-   {"clear": [40, 0, 57, 19], "fill": "inpaint", "ink": ["#ffff00"], "tol": 90, "grow": 1},
-   {"clear": [159, 48, 44, 19], "fill": "inpaint", "ink": ["#ffff00"], "tol": 90, "grow": 1},
-   {"clear": [126, 4, 108, 36], "fill": "inpaint", "ink": ["#ffffff", "#a048a8", "#d8a0d8", "#884890", "#683070", "#502858"], "tol": 60, "grow": 3},
-   {"text": "Lessons", "box": [126, 4, 108, 36], "style": "brush", "size": 28},
-   {"text": "Rules", "box": [43, 1, 80, 16], "style": "yellow"},
-   {"text": "In Practice", "box": [161, 49, 82, 16], "style": "yellow"},
-   {"button": "Back", "at": [193, 168]}
   ]
  }
 }
