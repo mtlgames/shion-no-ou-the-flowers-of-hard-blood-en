@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check, not started. Phase 6 (Translate) passed 2026-12-22.
+- **Phase:** 8. QA in the emulator, not started. Phase 7 (Insert, fit, check) passed 2026-12-22.
 - **Done:**
   - Phase 0 (Setup): repo wired (`rom.sha1`, DeSmuME qa-5, xdelta3), `tools/setup_check.py` passes, identity build `build/shion-no-ou_en.nds` byte-identical to dump (`tests/test_identity.py`).
   - Phase 1 (Research and recon): documented in `docs/re/README.md`, `docs/re/rom-and-memory.md`, `docs/re/text.md`, and `docs/re/graphics.md`.
@@ -28,8 +28,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - 156 pictures redrawn (`gfx/*.json`, `tools/gfx.py`), credits included; what stays Japanese is listed in `docs/re/graphics.md`. A screen without a recipe keeps its original picture (`tests/test_insert.py`).
     - The move list and game record show English moves (`docs/re/vwf.md`, D12).
     - Seen in game on the finished build: all 28 scenes, VS mode, a watched match with its record, a resigned match.
-    - `tools/check.py` runs tests, text check and lint side by side (20 s); `--translate` adds the pictures and the story pass. The story verdicts are in `work/` (gitignored), so that check needs this folder. After a story text change run `batches.py chapters`, `qa_gate.py init`, `tools/review.py story NAME ..` (move the old report away first) and `qa_gate.py verdict` on each new report; never write a verdict by hand.
-- **Next:** phase 7 (Insert, fit, check): the build already inserts everything and passes `--smoke`; add the `romdiff.py` allowed-range check to `tools/check.py` and set the phase's check. For phase 8, not yet seen in game: the banners Check!, Checkmate!, Resigns, Repetition and Impasse, promoted and dropped pieces in the move list, the handicap names, the letter (`bg42`), the whole credits roll, the `Cancel` button (`koma#50`) after its fix. To judge there: on the opening's silhouette cards the portrait slides over the start of the text, as in the original, but it hides more of the wider English (worst: `Ayumi Saito` and her bio, frames 1760-2200 of a cold boot without input). The lines marked `KEPT: optional wording` in `docs/polish.md` can go in with phase 8's other text fixes. Route to a watched match: scene `vs_select`, tap 32,64, then 96,64, then 30,180; X and tap 126,132 open the record.
+    - `tools/check.py` runs tests, text check and lint side by side; `--translate` adds the pictures and the story pass. The story verdicts are in `work/` (gitignored), so that check needs this folder. After a story text change run `batches.py chapters`, `qa_gate.py init`, `tools/review.py story NAME ..` (move the old report away first) and `qa_gate.py verdict` on each new report; never write a verdict by hand.
+  - Phase 7 (Insert, fit, check): `tools/check.py --full` passes (all of `--translate`, plus the box gate, the build and a smoke boot).
+    - ROM-level checks, in `tests/test_insert.py`, on ROMs the test builds itself: `romdiff` with the build's write log and `docs/rom_ranges.txt` (a newly redrawn file needs a line there), no pointer left to the old text, `jp_left.py` over the ARM9's data with `docs/known_jp.txt` (a reason per run). `romdiff` and `jp_left.py` were seen to fail on deliberately broken builds.
+    - Found by it: the title in the DS menu's banner was still Japanese in all six languages. `build.py` writes it (D15). Checked in the ROM only: the emulator skips the DS menu.
+    - What these checks don't cover: how anything looks, and text drawn in pictures (the phase 1 survey).
+    - `tools/gfx.py` draws with 6 processes; the ROM came out byte-identical.
+- **Next:** phase 8 (QA in the emulator). Not yet seen in game: the banners Check!, Checkmate!, Resigns, Repetition and Impasse, promoted and dropped pieces in the move list, the handicap names, the letter (`bg42`), the whole credits roll, the `Cancel` button (`koma#50`) after its fix. To judge in phase 8: on the opening's silhouette cards the portrait slides over the start of the text, as in the original, but it hides more of the wider English (worst: `Ayumi Saito` and her bio, frames 1760-2200 of a cold boot without input). The lines marked `KEPT: optional wording` in `docs/polish.md` can go in with phase 8's other text fixes. Route to a watched match: scene `vs_select`, tap 32,64, then 96,64, then 30,180; X and tap 126,132 open the record.
 - **Open bugs:** none.
 - **Waiting on the user:**
   - Non-blocking (defaults in use): keep the stylized `しおんの王` logo (already has official English subtitle "The Flowers of Hard Blood.") or redraw it? (Default: keep stylized logo, translate copyright line.)

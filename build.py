@@ -7,10 +7,12 @@
     python -X utf8 build.py --qa-file FILE       the same from a file, one ID<TAB>TEXT per line
 Text that doesn't fit its box fails the build (--marker and --qa only report it)."""
 import argparse
+import struct
 import sys
 from pathlib import Path
 
 import ndspy.rom
+from ndspy import _common
 
 ROOT = Path(__file__).resolve().parent
 sys.path.append(str(ROOT / "tools"))
@@ -22,10 +24,28 @@ ROM = ROOT / "rom/Shion no Ou - The Flowers of Hard Blood (Japan).nds"
 OUT = ROOT / "build/shion-no-ou_en.nds"
 
 
+TITLE = "Shion no Ou\nThe Flowers of Hard Blood\nMainichi Communications"  # in the DS menu
+
+
+def set_banner(rom, orig):
+    """The title the DS menu shows, once per console language (all six were Japanese). Returns the write log lines."""
+    banner = bytearray(rom.iconBanner)
+    assert struct.unpack_from("<H", banner)[0] == 1  # version 1: six titles of 128 UTF-16 characters, one CRC
+    banner[0x240:0x840] = TITLE.encode("utf-16le").ljust(0x100, b"\0") * 6
+    struct.pack_into("<H", banner, 2, _common.crc16(banner[0x20:0x840]))
+    rom.iconBanner = bytes(banner)
+    at = struct.unpack_from("<I", orig, 0x68)[0]
+    return [f"{at + lo:X} {orig[at + lo:at + hi].hex()} {banner[lo:hi].hex()} banner {name}"
+            for lo, hi, name in ((2, 4, "CRC"), (0x240, 0x840, "titles"))]
+
+
 def build(orig, mode="en", override=None):
     """(image, insert()'s report). mode "none" rebuilds the dump unchanged (the identity test)."""
     rom = ndspy.rom.NintendoDSRom(orig)
-    report = insert.insert(rom, mode, override) if mode != "none" else None
+    report = None
+    if mode != "none":
+        report = insert.insert(rom, mode, override)
+        report["writes"] += set_banner(rom, orig)
     return ndsrom.save(rom, orig), report
 
 

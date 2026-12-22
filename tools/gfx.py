@@ -31,6 +31,7 @@ import json
 import re
 import struct
 import sys
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 import numpy as np
@@ -40,6 +41,7 @@ import nitro
 import vwf
 
 ROOT = Path(__file__).resolve().parents[1]
+WORKERS = 6
 GFX = ROOT / "gfx"
 OUT = ROOT / "work/gfx/out"
 FONTS = ROOT / "fonts"
@@ -572,9 +574,25 @@ def store_lines(name, doc):
     return {name + ".NCGR": g.save(), name + ".NCER": bytes(out)}, pictures, used
 
 
+def try_redraw(job):
+    """(picture, None) or (None, error)"""
+    try:
+        return redraw(*job), None
+    except (GfxError, KeyError) as e:
+        return None, str(e) if isinstance(e, GfxError) else "missing " + str(e)
+
+
+def redraw_all(jobs):
+    """try_redraw of every job, in order. A picture only depends on its recipe and the originals: WORKERS processes."""
+    if len(jobs) < 4 * WORKERS:
+        return [try_redraw(job) for job in jobs]
+    with ProcessPoolExecutor(WORKERS) as pool:
+        return list(pool.map(try_redraw, jobs, chunksize=4))
+
+
 def build(names=None, only=None):
     """({file name: bytes}, {(group, screen): indices}, [errors])"""
-    drawn, errors, sets, seen = {}, [], {}, {}
+    drawn, errors, sets, seen, jobs = {}, [], {}, {}, []
     for group, (defaults, screens) in groups(names).items():
         for screen, steps in screens.items():
             if only and screen not in only:
@@ -583,13 +601,14 @@ def build(names=None, only=None):
                 errors.append(f"{group} {screen}: also in {seen[screen]}")
                 continue
             seen[screen] = group
-            try:
-                idx = redraw(screen, steps, defaults)
-            except (GfxError, KeyError) as e:
-                errors.append(f"{group} {screen}: {e if isinstance(e, GfxError) else 'missing ' + str(e)}")
-                continue
-            drawn[group, screen] = idx
-            sets.setdefault((tiles_of(screen), "#" in screen or "!" in screen), {})[screen] = idx
+            jobs.append((screen, steps, defaults))
+    for (screen, _, _), (idx, error) in zip(jobs, redraw_all(jobs)):
+        group = seen[screen]
+        if error:
+            errors.append(f"{group} {screen}: {error}")
+            continue
+        drawn[group, screen] = idx
+        sets.setdefault((tiles_of(screen), "#" in screen or "!" in screen), {})[screen] = idx
     files = {}
     for (tiles, sheet), new in sets.items():
         try:

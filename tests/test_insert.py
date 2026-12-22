@@ -1,12 +1,15 @@
 """The build: the new renderer sits only where the old one was, every string is reachable through its own slots, and
 nothing else in the ROM changes. How it looks is tools/box_gate.py's job."""
+import bisect
 import json
 import struct
+import subprocess
 import sys
 from pathlib import Path
 
 import ndspy.rom
 import pytest
+from ndspy._common import crc16
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path += [str(ROOT), str(ROOT / "tools")]
@@ -14,12 +17,15 @@ import build  # noqa: E402
 import gfx  # noqa: E402
 import insert  # noqa: E402
 import pages  # noqa: E402
+import romdiff  # noqa: E402
 import vwf  # noqa: E402
+from skill import SKILL  # noqa: E402
 
 pytestmark = pytest.mark.skipif(not build.ROM.is_file(), reason="needs the dump in rom/")
 TEXT_FILES = {"data/FONT.DAT", "data/shion35.NSCR", "data/shion45.NSCR", "data/shion55.NSCR"}
 RESIZED = {"data/stuff.NCER"}  # the credits' cells need fewer sprites than the Japanese ones
 TEXT_DRAW = 0x02017E88
+DATA = 0x150000  # arm9.bin is code before this: random bytes there read as kanji (all its strings: tests/test_extract.py)
 # time, wait/tap, draw a tile block, clear, refresh, move name
 GAME_ROUTINES = {0x020106FC, 0x0201079C, 0x020120C4, 0x0201220C, 0x0201824C, 0x0201B244}
 
@@ -82,14 +88,65 @@ def test_screens_without_a_recipe_keep_their_picture(drawn):
     assert {"opb0", "opb1", "opb2", "opb3", "titleb"} <= checked
 
 
-def test_the_write_log_explains_every_arm9_change(built, orig):
-    image, report, new = built
-    start = struct.unpack_from("<I", orig, 0x20)[0]
-    replay = bytearray(orig[start:start + len(new.arm9)])
-    for line in report["writes"]:
-        off, _, data, _ = line.split(" ", 3)
-        replay[int(off, 16) - start:int(off, 16) - start + len(data) // 2] = bytes.fromhex(data)
-    assert (bytes(replay) == bytes(new.arm9)) is True
+def ranges():
+    """[(first, last, name)] of docs/rom_ranges.txt"""
+    rows = [line.split(" ", 1) for line in (ROOT / "docs/rom_ranges.txt").read_text(encoding="utf-8").splitlines()
+            if line and line[0] != "#"]
+    return [(*(int(n, 16) for n in span.split("-")), name) for span, name in rows]
+
+
+def test_nothing_changes_outside_the_write_log_and_the_listed_files(built, orig, tmp_path):
+    """Every write found the original bytes it expected, none overlap or were overwritten, and any other changed byte
+    is in a file docs/rom_ranges.txt names."""
+    image, report, _ = built
+    log = tmp_path / "writes.txt"
+    log.write_text("\n".join(report["writes"]), encoding="utf-8")
+    errors, _ = romdiff.check(orig, image, [range(lo, hi + 1) for lo, hi, _ in ranges()], romdiff.load_writes(log))
+    assert errors == []
+
+
+def test_listed_ranges_are_the_files_they_name(orig, old):
+    fat = struct.unpack_from("<I", orig, 0x48)[0]
+    for lo, hi, name in ranges():
+        end_of = name.startswith("FAT end of ")
+        entry = fat + 8 * old.filenames.idOf(name.removeprefix("FAT end of "))
+        assert (lo, hi + 1) == ((entry + 4, entry + 8) if end_of else struct.unpack_from("<II", orig, entry)), name
+
+
+def test_no_pointer_to_the_old_text_is_left(old):
+    """Every word of the original ARM9 that points into a string the build moves or clears is a slot it rewrites."""
+    arm9, spans, slots = bytes(old.arm9), [], set()
+    for stem, e in insert.load():
+        if stem != "problems":  # fixed slots: they stay where they are
+            off = int(e["addr"], 16)
+            spans.append((off, arm9.index(0, off)))
+            slots |= {int(s, 16) for s in e["ptr"]}
+    spans.sort()
+    starts = [lo for lo, _ in spans]
+    found = set()
+    for at, (value,) in enumerate(struct.iter_unpack("<I", arm9[:len(arm9) & ~3])):
+        n = bisect.bisect_right(starts, value - insert.BASE) - 1
+        if n >= 0 and value - insert.BASE <= spans[n][1]:
+            found.add(4 * at)
+    assert found == slots
+
+
+def test_no_japanese_left_in_the_arm9(built, orig, tmp_path):
+    """The skill's jp_left.py, names in kanji alone included. Runs kept on purpose: docs/known_jp.txt, with reasons."""
+    rom = tmp_path / "rom.nds"
+    rom.write_bytes(built[0])
+    start, size = struct.unpack_from("<I", orig, 0x20)[0], len(built[2].arm9)
+    scan = subprocess.run([sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts/jp_left.py"), str(rom), "--sjis",
+                           "--range", f"{start + DATA:X}-{start + size - 1:X}", "--kanji-runs", "--min", "2",
+                           "--known", str(ROOT / "docs/known_jp.txt")], capture_output=True, text=True, encoding="utf-8")
+    assert scan.returncode == 0, scan.stdout + scan.stderr
+
+
+def test_banner(built):
+    banner = built[2].iconBanner
+    titles = {banner[at:at + 0x100].decode("utf-16le").rstrip("\0") for at in range(0x240, 0x840, 0x100)}
+    assert titles == {build.TITLE} and build.TITLE.isascii() and build.TITLE.count("\n") == 2
+    assert struct.unpack_from("<H", banner, 2)[0] == crc16(banner[0x20:0x840])
 
 
 def test_every_string_is_reached_through_its_slots(built):

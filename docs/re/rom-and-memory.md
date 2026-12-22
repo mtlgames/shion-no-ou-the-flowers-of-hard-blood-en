@@ -56,3 +56,6 @@ Verified via `ndspy`:
 - `0x021EC65C`: `FONT.DAT` data pointer / load buffer (loaded from `/data/FONT.DAT` via `0x02013A68..0x02013A74`; handle stored at `0x02230D2C`).
 - `0x02230D58`: `textwin` screen object (8bpp 256×176 tile canvas loaded from `data/textwin.NCGR`).
 - `0x02230D60`: `kifutext` screen object (loaded from `data/kifutext.NCGR`).
+
+## Banner (DS menu)
+- Header `0x68`, version 1: icon at `+0x20` (a face, no text), palette `+0x220`, six UTF-16 titles of `0x100` bytes from `+0x240`, CRC-16 of `+0x20..0x840` at `+2`. All six were `しおんのおう` / `マイコミ`; `build.py` `set_banner()` writes the English (D15).

@@ -23,3 +23,4 @@ this game.
 | D12 | 2026-12-22 | Move list | origin square, words (`G-5h right`) | Default, not ruled on by the owner: `G6i-5h` where the Japanese says which piece moved; the list has 8 columns. The hint screen has room and keeps the words. |
 | D13 | 2026-12-22 | Staff names in the credits | Hepburn (default), Japanese | Default, not ruled on by the owner: no published romanization was found, so the usual readings are used. A wrong reading is possible. |
 | D14 | 2026-12-22 | Handicap names | `Two-Piece`, `Rook+Lance`, .. | Default, not ruled on by the owner: the usual English shogi names, short enough for the match screen. |
+| D15 | 2026-12-22 | Title in the DS menu (banner) | English in all six languages (default), Japanese | Default, not ruled on by the owner: `Shion no Ou` / `The Flowers of Hard Blood` / `Mainichi Communications`, in every console language, as the original had one Japanese title in all six. |

@@ -1,0 +1,89 @@
+# jp_left.py --known: Japanese-looking runs left in arm9.bin's data on purpose, hex offset in the ROM, text, reason.
+# Add a line only after reading the run and proving no player sees it.
+1543DE 疋瓮: not text: a table of rising 16-bit numbers
+154400 唔覈: not text: a table of rising 16-bit numbers
+154414 有膈: not text: a table of rising 16-bit numbers
+154428 娑餔: not text: a table of rising 16-bit numbers
+154442 全澳: not text: a table of rising 16-bit numbers
+15445C 展禪: not text: a table of rising 16-bit numbers
+15447C 箪綵: not text: a table of rising 16-bit numbers
+1544A8 芯稍: not text: a table of rising 16-bit numbers
+154578 紙閹: not text: a table of rising 16-bit numbers
+154587 叡何: not text: a table of rising 16-bit numbers
+15458D 郭莞: not text: a table of rising 16-bit numbers
+154593 球金: not text: a table of rising 16-bit numbers
+154599 圏候薫梱: not text: a table of rising 16-bit numbers
+1545A3 残質: not text: a table of rising 16-bit numbers
+1545A9 舜蕉: not text: a table of rising 16-bit numbers
+1545AF 酔宣色造: not text: a table of rising 16-bit numbers
+1545B9 曾鳥: not text: a table of rising 16-bit numbers
+1545BF 都酉: not text: a table of rising 16-bit numbers
+1545C5 伯秘濡弗: not text: a table of rising 16-bit numbers
+1545CF 冒明: not text: a table of rising 16-bit numbers
+1545D5 陽鱗: not text: a table of rising 16-bit numbers
+1545DB �葺�漏匆: not text: a table of rising 16-bit numbers
+1545E5 嗜塹: not text: a table of rising 16-bit numbers
+1545EB 寞幀姜惠: not text: a table of rising 16-bit numbers
+1545F5 挌敝: not text: a table of rising 16-bit numbers
+1545FB 梟樊曦洶: not text: a table of rising 16-bit numbers
+154747 瘋磆疆籌磴羌: not text: a table of rising 16-bit numbers
+154759 蚶裙薺貽: not text: a table of rising 16-bit numbers
+154767 閾顏鑛鰛飫: not text: a table of rising 16-bit numbers
+154BC8 右左同: parts the game builds move names from (0x0201B244 only); patch/text.s shows them as P-7f (test_hint_moves)
+154FCC 不成上引寄直打: parts the game builds move names from (0x0201B244 only); patch/text.s shows them as P-7f (test_hint_moves)
+154FF0 一二三四五六七八九: parts the game builds move names from (0x0201B244 only); patch/text.s shows them as P-7f (test_hint_moves)
+155024 成香成桂成銀: parts the game builds move names from (0x0201B244 only); patch/text.s shows them as P-7f (test_hint_moves)
+155FD0 囮劔劔: not text: floating-point constants (0.8, 0.4, ..: 9A 99 99 99 99 99 E9 3F)
+155FD8 囮劔劔: not text: floating-point constants (0.8, 0.4, ..: 9A 99 99 99 99 99 E9 3F)
+155FE0 囮劔劔: not text: floating-point constants (0.8, 0.4, ..: 9A 99 99 99 99 99 E9 3F)
+15642C 囮劔劔: not text: floating-point constants (0.8, 0.4, ..: 9A 99 99 99 99 99 E9 3F)
+156434 囮劔劔: not text: floating-point constants (0.8, 0.4, ..: 9A 99 99 99 99 99 E9 3F)
+15646C 囮劔劔: not text: floating-point constants (0.8, 0.4, ..: 9A 99 99 99 99 99 E9 3F)
+156474 囮劔劔: not text: floating-point constants (0.8, 0.4, ..: 9A 99 99 99 99 99 E9 3F)
+15647C 囮劔劔: not text: floating-point constants (0.8, 0.4, ..: 9A 99 99 99 99 99 E9 3F)
+15AC54 囮劔劔: not text: floating-point constants (0.8, 0.4, ..: 9A 99 99 99 99 99 E9 3F)
+15AC6C 囮劔劔: not text: floating-point constants (0.8, 0.4, ..: 9A 99 99 99 99 99 E9 3F)
+165341 打ち歩詰め: dead AI debug tag at arm9 0x161340: DebugPrint is compiled out (docs/re/text.md)
+165351 詰み: dead AI debug tag at arm9 0x161350: DebugPrint is compiled out (docs/re/text.md)
+16535B 王手延長: dead AI debug tag at arm9 0x161358: DebugPrint is compiled out (docs/re/text.md)
+16536B 手詰め: dead AI debug tag at arm9 0x161368: DebugPrint is compiled out (docs/re/text.md)
+16537E 必要: dead AI debug tag at arm9 0x161374: DebugPrint is compiled out (docs/re/text.md)
+16550D なし: dead AI debug tag at arm9 0x16150c: DebugPrint is compiled out (docs/re/text.md)
+165595 安全受け発見打ちきり: dead AI debug tag at arm9 0x161594: DebugPrint is compiled out (docs/re/text.md)
+1655AD 安全受け発見打ちきり: dead AI debug tag at arm9 0x1615ac: DebugPrint is compiled out (docs/re/text.md)
+1655C7 無条件先読み: dead AI debug tag at arm9 0x1615c4: DebugPrint is compiled out (docs/re/text.md)
+1655D9 なし: dead AI debug tag at arm9 0x1615d8: DebugPrint is compiled out (docs/re/text.md)
+165DC9 十分な受け: dead AI debug tag at arm9 0x161dc8: DebugPrint is compiled out (docs/re/text.md)
+16612D 打ちきり: dead AI debug tag at arm9 0x16212c: DebugPrint is compiled out (docs/re/text.md)
+166451 長手順詰み発見済み: dead AI debug tag at arm9 0x162450: DebugPrint is compiled out (docs/re/text.md)
+166E89 関連: dead AI debug tag at arm9 0x162e88: DebugPrint is compiled out (docs/re/text.md)
+168559 打ち歩詰め: dead AI debug tag at arm9 0x164558: DebugPrint is compiled out (docs/re/text.md)
+168569 詰み: dead AI debug tag at arm9 0x164568: DebugPrint is compiled out (docs/re/text.md)
+16B551 なし: dead AI debug tag at arm9 0x167550: DebugPrint is compiled out (docs/re/text.md)
+16B559 緊急手なし: dead AI debug tag at arm9 0x167558: DebugPrint is compiled out (docs/re/text.md)
+16D021 連続王手: dead AI debug tag at arm9 0x169020: DebugPrint is compiled out (docs/re/text.md)
+16D02D 連続王手: dead AI debug tag at arm9 0x16902c: DebugPrint is compiled out (docs/re/text.md)
+16D039 無限手損: dead AI debug tag at arm9 0x169038: DebugPrint is compiled out (docs/re/text.md)
+1B7A71 詰み: dead AI debug tag at arm9 0x1b3a70: DebugPrint is compiled out (docs/re/text.md)
+1B7A76 無駄合い: dead AI debug tag at arm9 0x1b3a70: DebugPrint is compiled out (docs/re/text.md)
+1B7DF5 詰み: dead AI debug tag at arm9 0x1b3df4: DebugPrint is compiled out (docs/re/text.md)
+1B7DFA 無駄合い: dead AI debug tag at arm9 0x1b3df4: DebugPrint is compiled out (docs/re/text.md)
+1B80E5 詰み: dead AI debug tag at arm9 0x1b40e4: DebugPrint is compiled out (docs/re/text.md)
+1B80EA 無駄合い: dead AI debug tag at arm9 0x1b40e4: DebugPrint is compiled out (docs/re/text.md)
+1B80F9 柿木: dead AI debug tag at arm9 0x1b40f8: DebugPrint is compiled out (docs/re/text.md)
+1B8101 とりあえずは読まない: dead AI debug tag at arm9 0x1b4100: DebugPrint is compiled out (docs/re/text.md)
+1B8119 打ち歩回避の成らず: dead AI debug tag at arm9 0x1b4118: DebugPrint is compiled out (docs/re/text.md)
+1B81A5 大駒を遠くから: dead AI debug tag at arm9 0x1b41a4: DebugPrint is compiled out (docs/re/text.md)
+1B81B9 恐らく: dead AI debug tag at arm9 0x1b41b8: DebugPrint is compiled out (docs/re/text.md)
+1B81C7 完全探索中なので続行: dead AI debug tag at arm9 0x1b41c4: DebugPrint is compiled out (docs/re/text.md)
+1B81E2 打ち歩詰め: dead AI debug tag at arm9 0x1b41e0: DebugPrint is compiled out (docs/re/text.md)
+1B81F2 詰み: dead AI debug tag at arm9 0x1b41f0: DebugPrint is compiled out (docs/re/text.md)
+1B849F 真に無駄合いかチェック: dead AI debug tag at arm9 0x1b449c: DebugPrint is compiled out (docs/re/text.md)
+1B8917 真に無駄合いかチェック: dead AI debug tag at arm9 0x1b4914: DebugPrint is compiled out (docs/re/text.md)
+1B8931 連続: dead AI debug tag at arm9 0x1b4930: DebugPrint is compiled out (docs/re/text.md)
+1B8937 回捨て駒: dead AI debug tag at arm9 0x1b4930: DebugPrint is compiled out (docs/re/text.md)
+1B8BB1 自玉にも王手: dead AI debug tag at arm9 0x1b4bb0: DebugPrint is compiled out (docs/re/text.md)
+1B8BC1 不詰み: dead AI debug tag at arm9 0x1b4bc0: DebugPrint is compiled out (docs/re/text.md)
+1B8F97 手詰めはない: dead AI debug tag at arm9 0x1b4f94: DebugPrint is compiled out (docs/re/text.md)
+1ED1FF 瓠熨: not text: ARM instructions of the code copied to ITCM/DTCM at boot
+1ED2E5 緕箍: not text: ARM instructions of the code copied to ITCM/DTCM at boot

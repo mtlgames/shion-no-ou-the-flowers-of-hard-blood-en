@@ -6,7 +6,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 Set the skill path first: `SKILL=$(python tools/skill.py)`. The lines below expand it themselves, so they also run on their own.
 - Setup:    `git config core.hooksPath tools/hooks` (once per clone)
 - Build:    `python -X utf8 build.py`        -> build/shion-no-ou_en.nds (checks the dump against `rom.sha1` first)
-- Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
+- Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this; `--full` adds pictures, story pass, box gate, build and smoke)
 - Boxes:    `python -X utf8 tools/box_gate.py`  (measures every text box in game; 30 s when the renderer, font or boxes changed)
 - Pictures: `python -X utf8 tools/gfx.py GROUP`  (draws `gfx/GROUP.json` beside the original into `work/gfx/out/`; `--all --quiet` checks all)
 - Test text: `python -X utf8 build.py --marker` (ids), `--ruler` (full boxes), `--qa ID=TEXT`; fit one line: `tools/batches.py fit "TEXT" --box B`
