@@ -4,11 +4,17 @@ The user's rulings on scope, style and trade-offs, newest last. Read before aski
 decision replaces one, mark the old one "replaced by D<n>" instead of deleting it. Binding term spellings live in
 `glossary.md`; this file holds the why.
 
+D1-D9 come from the owner's standing answers in the harness prompt (one set for every game), not from a question about
+this game.
+
 | # | Date | Question | Options offered | Decision and reason |
 |---|---|---|---|---|
-| D1 | <yyyy-mm-dd> | Honorifics and name order | keep (-san), drop; JP or Western order | <...> |
-| D2 | <yyyy-mm-dd> | Romanization source for names | official art, earlier patch, Hepburn | <...> |
-| D3 | <yyyy-mm-dd> | Credits | stay Japanese, translate | <...> |
-| D4 | <yyyy-mm-dd> | Abbreviations | engine work first (default), abbreviate | <...> |
-| D5 | <yyyy-mm-dd> | Graphics text left in Japanese | none (default), list | <...> |
-| D6 | <yyyy-mm-dd> | Specs and plans | need approval, pre-approved | <...> |
+| D1 | 2026-12-22 | Honorifics and name order | keep (-san), drop; JP or Western order | Keep honorifics; Western name order (given name first). |
+| D2 | 2026-12-22 | Romanization source for names | official art, earlier patch, Hepburn | Official English names where they exist, else an earlier fan patch, else Hepburn without macrons. |
+| D3 | 2026-12-22 | Credits | stay Japanese, translate | English. |
+| D4 | 2026-12-22 | Abbreviations | engine work first (default), abbreviate | Skill default, not ruled on by the owner: full names and terms, engine work before shortening. |
+| D5 | 2026-12-22 | Graphics text left in Japanese | none (default), list | Translate all of it (titles, menus, banners, cards). The original Japanese logo stays only if it has no official English version. |
+| D6 | 2026-12-22 | Specs and plans | need approval, pre-approved | Pre-approved: go through every checkpoint without asking. Questions that don't block go in `docs/status.md`. |
+| D7 | 2026-12-22 | Review agent | claude, codex, opencode, antigravity | `antigravity:gemini-helium-high` through the skill's `review_agent.py` (the harness's setting, wins over this file). |
+| D8 | 2026-12-22 | Existing saves or savestates | - | None provided; build the debug tool as usual. |
+| D9 | 2026-12-22 | Publishing | - | Commit and push to main at each phase end. Never `gh release create`, never change the repo's visibility: the run ends at a built and verified release zip. |

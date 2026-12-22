@@ -1,0 +1,10 @@
+# Cold boot -> publisher logo -> opening (skipped with Start) -> title -> main menu.
+300 -
+6 start
+294 -
+6 start
+294 -
+6 start
+294 -
+6 start
+294 -
