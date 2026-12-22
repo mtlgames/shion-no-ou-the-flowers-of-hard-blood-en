@@ -11,14 +11,17 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path += [str(ROOT), str(ROOT / "tools")]
 import build  # noqa: E402
+import gfx  # noqa: E402
 import insert  # noqa: E402
 import pages  # noqa: E402
 import vwf  # noqa: E402
 
 pytestmark = pytest.mark.skipif(not build.ROM.is_file(), reason="needs the dump in rom/")
-CHANGED_FILES = {"data/FONT.DAT", "data/shion35.NSCR", "data/shion45.NSCR", "data/shion55.NSCR"}
+TEXT_FILES = {"data/FONT.DAT", "data/shion35.NSCR", "data/shion45.NSCR", "data/shion55.NSCR"}
+RESIZED = {"data/stuff.NCER"}  # the credits' cells need fewer sprites than the Japanese ones
 TEXT_DRAW = 0x02017E88
-GAME_ROUTINES = {0x020106FC, 0x0201079C, 0x0201220C, 0x0201824C, 0x0201B244}  # time, wait/tap, clear, refresh, move name
+# time, wait/tap, draw a tile block, clear, refresh, move name
+GAME_ROUTINES = {0x020106FC, 0x0201079C, 0x020120C4, 0x0201220C, 0x0201824C, 0x0201B244}
 
 
 @pytest.fixture(scope="module")
@@ -31,9 +34,16 @@ def old(orig):
     return ndspy.rom.NintendoDSRom(orig)
 
 
+@pytest.fixture(scope="module")
+def drawn():
+    return gfx.build()
+
+
 @pytest.fixture(scope="module", params=["en", "marker", "ruler"])
-def built(request, orig):
-    image, report = build.build(orig, request.param)
+def built(request, orig, drawn):
+    with pytest.MonkeyPatch.context() as patch:  # the pictures are the same in every mode: 13 s to draw, once
+        patch.setattr(gfx, "build", lambda: drawn)
+        image, report = build.build(orig, request.param)
     return image, report, ndspy.rom.NintendoDSRom(image)
 
 
@@ -41,13 +51,21 @@ def test_everything_fits(built):
     assert built[1]["errors"] == []
 
 
-def test_only_the_text_files_change(built, orig, old):
+@pytest.fixture(scope="module")
+def pictures(drawn):
+    files, _, errors = drawn
+    assert not errors
+    return {name if name.startswith("data/") else "data/" + name for name in files}
+
+
+def test_only_text_and_redrawn_files_change(built, orig, old, pictures):
     image, _, new = built
     assert len(image) == len(orig)
     assert image[:0x15C] == orig[:0x15C]  # title, offsets and sizes in the header, logo
     changed = {old.filenames.filenameOf(n) for n, (a, b) in enumerate(zip(old.files, new.files)) if a != b}
-    assert changed <= CHANGED_FILES
-    assert [len(f) for f in new.files] == [len(f) for f in old.files]
+    assert changed <= TEXT_FILES | pictures
+    resized = {old.filenames.filenameOf(n) for n, (a, b) in enumerate(zip(old.files, new.files)) if len(a) != len(b)}
+    assert resized <= RESIZED
     assert new.arm7 == old.arm7 and len(new.arm9) == len(old.arm9)
 
 
@@ -152,6 +170,47 @@ def test_hint_moves(jp, en, old):
     result = bytes(cpu.mem_read(out, 32))
     assert result[:result.index(0) + 1] == vwf.encode(en)
     assert result[24:] == b"\xEE" * 8  # the caller's buffer
+
+
+LIST = dict(enumerate("123456789abcdefghi")) | {
+    19: "-", 20: "x", 21: "+", 22: "=", 23: "*", 24: "P", 25: "L", 26: "N", 27: "S", 28: "G", 29: "B", 30: "R", 31: "K"}
+
+
+@pytest.mark.parametrize("jp, squares, en", [
+    ("７六歩", (7, 7, 7, 6), "P-7f"), ("同　銀", (4, 4, 3, 3), "Sx3c"), ("同銀成", (4, 4, 3, 3), "Sx3c+"),
+    ("５五角打", (0, 0, 5, 5), "B*5e"), ("３三桂不成", (4, 5, 3, 3), "N-3c="), ("５八金左上", (6, 9, 5, 8), "G6i-5h"),
+    ("９一龍", (9, 9, 9, 1), "+R-9a"), ("６七成銀直", (6, 8, 6, 7), "+S6h-6g"), ("８二と寄", (7, 2, 8, 2), "+P7b-8b")])
+def test_move_list_row(jp, squares, en, old):
+    """SUB_ROW in patch/text.s: the tiles it asks the game to draw for one move of the match screen and the replay."""
+    uc = pytest.importorskip("unicorn")
+    from unicorn import arm_const as reg
+    cpu = uc.Uc(uc.UC_ARCH_ARM, uc.UC_MODE_ARM)
+    cpu.mem_map(0x02000000, 0x400000)
+    cpu.mem_map(0x03000000, 0x10000)
+    cpu.mem_write(0x02000000, bytes(old.arm9))
+    blocks = insert.assemble()
+    for start, code, _ in blocks.values():
+        cpu.mem_write(start, code)
+    cpu.mem_write(0x020120C4, struct.pack("<I", 0xE12FFF1E))  # the tile drawing: bx lr, its arguments read below
+    move, stop = 3, 0x03000800
+    cpu.mem_write(0x0223DE94 + 20 * move, jp.encode("cp932").ljust(20, b"\0"))
+    cpu.mem_write(0x022440D4 + 32 * move, bytes(max(n - 1, 0) for n in squares))  # the game counts from 0
+    drawn = []
+
+    def tile(cpu, address, size, _):
+        if address == 0x020120C4:
+            column, row = struct.unpack("<2I", cpu.mem_read(cpu.reg_read(reg.UC_ARM_REG_SP) + 8, 8))
+            drawn.append((cpu.reg_read(reg.UC_ARM_REG_R1), column, row))
+    cpu.hook_add(uc.UC_HOOK_CODE, tile)
+    saved = {reg.UC_ARM_REG_R4 + n: 0x1000 + n for n in range(7)}
+    for r, value in {**saved, reg.UC_ARM_REG_R0: move, reg.UC_ARM_REG_R1: 20, reg.UC_ARM_REG_R2: 6,
+                     reg.UC_ARM_REG_R3: 0x022310AC, reg.UC_ARM_REG_SP: 0x03008000, reg.UC_ARM_REG_LR: stop}.items():
+        cpu.reg_write(r, value)
+    cpu.emu_start(blocks["moverow"][0] + 24, stop, count=20000)
+    assert cpu.reg_read(reg.UC_ARM_REG_PC) == stop and cpu.reg_read(reg.UC_ARM_REG_SP) == 0x03008000
+    assert {r: cpu.reg_read(r) for r in saved} == saved
+    assert "".join(LIST.get(t, f"<{t}>") for t, _, _ in drawn) == en
+    assert [(c, r) for _, c, r in drawn] == [(20 + n, 6) for n in range(len(en))] and len(en) <= 8
 
 
 def test_wrap():

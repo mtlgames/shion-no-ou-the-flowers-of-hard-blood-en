@@ -20,3 +20,6 @@ this game.
 | D9 | 2026-12-22 | Publishing | - | Commit and push to main at each phase end. Never `gh release create`, never change the repo's visibility: the run ends at a built and verified release zip. |
 | D10 | 2026-12-22 | Shogi move notation | `P-7f` (file digit, rank letter), `P-76` (two digits), Japanese | Default, not ruled on by the owner: `P-7f`, the usual English form. The hint screen converts the game's own move names (`docs/re/vwf.md`), so the script and graphics must match it. |
 | D11 | 2026-12-22 | Rank labels on the board | redraw as a-i, keep 一-九 | Default, not ruled on by the owner: redraw as a-i, or `P-7f` can't be found on the board. The kanji on the pieces stay. |
+| D12 | 2026-12-22 | Move list | origin square, words (`G-5h right`) | Default, not ruled on by the owner: `G6i-5h` where the Japanese says which piece moved; the list has 8 columns. The hint screen has room and keeps the words. |
+| D13 | 2026-12-22 | Staff names in the credits | Hepburn (default), Japanese | Default, not ruled on by the owner: no published romanization was found, so the usual readings are used. A wrong reading is possible. |
+| D14 | 2026-12-22 | Handicap names | `Two-Piece`, `Rook+Lance`, .. | Default, not ruled on by the owner: the usual English shogi names, short enough for the match screen. |

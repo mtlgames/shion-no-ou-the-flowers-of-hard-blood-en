@@ -1,0 +1,161 @@
+{
+  "defaults": {
+    "body": {"font": "vwf", "fill": "#ffffff", "outline": [["#202020", 1]], "align": "left", "leading": 12, "wrap": true},
+    "credit": {"font": "vwf", "fill": "#ffffff", "outline": [["#000000", 1]], "leading": 12},
+    "chapter": {"font": "KaushanScript-Regular.ttf", "size": 19, "fill": "#ffffff", "outline": [["#a048a8", 2]]},
+    "letter": {"font": "LiberationSansNarrow-Bold.ttf", "size": 17, "fill": "#101010", "align": "left", "leading": 24, "rotate": 13}
+  },
+  "screens": {
+    "op04": [
+      {"clear": [118, 90, 28, 80], "fill": "inpaint", "ink": ["#000000", "#404040", "#808080"], "tol": 90, "grow": 2},
+      {"text": "Cocoa", "box": [78, 108, 82, 36], "style": "hand", "size": 30},
+      {"text": "♡", "box": [158, 108, 20, 36], "font": "vwf", "scale": 2, "fill": "#202020"}
+    ],
+    "opmes": [
+      {"clear": [0, 0, 256, 192], "fill": "#000000"},
+      {"text": "The battles of", "box": [-1, 43, 256, 40], "style": "brush", "size": 15, "outline": [["#a048a8", 1]]},
+      {"text": "these lovely girls of shogi", "box": [0, 74, 256, 40], "style": "brush", "size": 15, "outline": [["#a048a8", 1]]},
+      {"text": "now begin...", "box": [-4, 104, 256, 40], "style": "brush", "size": 15, "outline": [["#a048a8", 1]]}
+    ],
+
+    "opb0b": [
+      {"clear": [0, 0, 256, 192], "fill": "@opb0"},
+      {"text": "Shion Yasuoka", "box": [92, 14, 162, 34], "style": "brush"},
+      {"text": "Lost her voice from the shock of seeing her parents murdered as a child. Follows her adoptive father, a shogi pro, onto the board.", "box": [114, 58, 138, 100], "style": "body"}
+    ],
+    "opb1b": [
+      {"clear": [0, 0, 256, 192], "fill": "@opb1"},
+      {"text": "Ayumi Saito", "box": [118, 74, 136, 40], "style": "brush"},
+      {"text": "Kamizono's pupil. Hides his true gender to play as a women's pro for his ailing mother.", "box": [134, 116, 120, 70], "style": "body"}
+    ],
+    "opb2b": [
+      {"clear": [0, 0, 256, 192], "fill": "@opb2"},
+      {"text": "Women's 1-dan. A young lady raised in a wealthy family.", "box": [138, 82, 110, 50], "style": "body"},
+      {"text": "Saori Nikaido", "box": [96, 136, 158, 36], "style": "brush"}
+    ],
+    "opb3b": [
+      {"clear": [0, 0, 256, 192], "fill": "@opb3"},
+      {"text": "The Meijin. Saori's senior fellow pupil.", "box": [134, 120, 118, 40], "style": "body"},
+      {"text": "Makoto Hani", "box": [116, 156, 136, 32], "style": "brush"}
+    ],
+
+    "opp0": [
+      {"clear": [148, 98, 90, 30], "fill": "inpaint", "ink": ["#ffffff", "#a048a8", "#d0a0d8"], "tol": 85, "grow": 4},
+      {"clear": [136, 126, 120, 54], "fill": "inpaint", "ink": ["#ffffff", "#c0c0c0"], "tol": 70, "grow": 2},
+      {"text": "Toru Hisatani", "box": [123, 103, 133, 34], "style": "brush"},
+      {"text": "Shion's senior fellow pupil. Always watching over her, like a big brother.", "box": [132, 130, 122, 50], "style": "body"}
+    ],
+    "opp1": [
+      {"clear": [146, 9, 100, 32], "fill": "inpaint", "ink": ["#ffffff", "#a048a8", "#d0a0d8"], "tol": 70, "grow": 4},
+      {"clear": [154, 139, 92, 48], "fill": "inpaint", "ink": ["#ffffff", "#c0c0c0"], "tol": 70, "grow": 2},
+      {"text": "Shinji Yasuoka", "box": [100, 8, 154, 40], "style": "brush"},
+      {"text": "Took in Shion after she lost her parents, and raised her.", "box": [146, 141, 108, 48], "style": "body"}
+    ],
+    "opp2": [
+      {"clear": [146, 139, 92, 30], "fill": "inpaint", "ink": ["#ffffff", "#a048a8", "#d0a0d8"], "tol": 85, "grow": 4},
+      {"clear": [164, 168, 64, 18], "fill": "inpaint", "ink": ["#ffffff", "#c0c0c0"], "tol": 70, "grow": 2},
+      {"text": "Osamu Kamizono", "box": [82, 138, 172, 32], "style": "brush"},
+      {"text": "Ayumi's master.", "box": [130, 170, 124, 18], "style": "body", "align": "center"}
+    ],
+    "opp3": [
+      {"clear": [146, 142, 92, 28], "fill": "inpaint", "ink": ["#ffffff", "#a048a8", "#d0a0d8"], "tol": 85, "grow": 4},
+      {"clear": [138, 168, 110, 20], "fill": "inpaint", "ink": ["#ffffff", "#c0c0c0"], "tol": 70, "grow": 2},
+      {"text": "Satoru Hani", "box": [116, 134, 138, 32], "style": "brush"},
+      {"text": "The Meijin's younger brother.\nA businessman.", "box": [96, 165, 158, 27],"style": "body", "align": "center", "wrap": false}
+    ],
+
+    "copy": [
+      {"clear": [0, 86, 256, 22], "fill": "#000000"},
+      {"text": "(C)Masaru Katori, Jiro Ando, Kodansha/\n\"Shion no Ou\" Production Committee", "box": [0, 82, 256, 30], "style": "credit"}
+    ],
+    "logo": [
+      {"clear": [0, 150, 256, 28], "fill": "#000000"},
+      {"text": "(C)Masaru Katori, Jiro Ando, Kodansha/\n\"Shion no Ou\" Production Committee", "box": [0, 154, 256, 30], "style": "credit"}
+    ],
+    "title": [
+      {"clear": [0, 149, 256, 20], "fill": "@titleb"},
+      {"text": "(C)Masaru Katori, Jiro Ando, Kodansha/\n\"Shion no Ou\" Production Committee", "box": [0, 147, 256, 25], "style": "credit", "leading": 11}
+    ],
+
+    "title2b": [
+      {"clear": [38, 127, 52, 56], "fill": "inpaint", "ink": ["#000000", "#404040", "#808080"], "tol": 75, "grow": 1},
+      {"text": "Touch the\nlower\nscreen", "box": [30, 130, 70, 50], "style": "hand", "size": 15, "leading": 14, "rotate": 13}
+    ],
+    "title2": "=title2b",
+
+    "mycom": [
+      {"clear": [80, 96, 100, 13], "fill": "#ffffff"},
+      {"text": "Mainichi Communications", "box": [50, 96, 156, 13], "font": "vwf", "fill": "#606060"}
+    ],
+    "next": [
+      {"clear": [170, 160, 86, 32], "fill": "#000000"},
+      {"text": "To Be Continued", "box": [111, 161, 134, 26], "style": "brush", "size": 15}
+    ],
+
+    "wasu01": [
+      {"clear": [0, 0, 256, 192], "fill": "#000000"},
+      {"text": "Game 1", "box": [-2, 47, 256, 40], "style": "chapter"},
+      {"text": "An Unfamiliar Mansion", "box": [-3, 95, 256, 40], "style": "chapter"}
+    ],
+    "wasu02": [
+      {"clear": [0, 0, 256, 192], "fill": "#000000"},
+      {"text": "Game 2", "box": [-2, 47, 256, 40], "style": "chapter"},
+      {"text": "Visitors", "box": [-3, 95, 256, 40], "style": "chapter"}
+    ],
+    "wasu03": [
+      {"clear": [0, 0, 256, 192], "fill": "#000000"},
+      {"text": "Game 3", "box": [-2, 47, 256, 40], "style": "chapter"},
+      {"text": "The Mysterious Tournament", "box": [-3, 95, 256, 40], "style": "chapter"}
+    ],
+    "wasu04": [
+      {"clear": [0, 0, 256, 192], "fill": "#000000"},
+      {"text": "Game 4", "box": [-2, 47, 256, 40], "style": "chapter"},
+      {"text": "Preliminary League:", "box": [-4, 87, 256, 40], "style": "chapter"},
+      {"text": "Day One", "box": [-3, 118, 256, 40], "style": "chapter"}
+    ],
+    "wasu05": [
+      {"clear": [0, 0, 256, 192], "fill": "#000000"},
+      {"text": "Game 5", "box": [-2, 47, 256, 40], "style": "chapter"},
+      {"text": "Preliminary League:", "box": [-4, 87, 256, 40], "style": "chapter"},
+      {"text": "Day Two", "box": [-3, 118, 256, 40], "style": "chapter"}
+    ],
+    "wasu06": [
+      {"clear": [0, 0, 256, 192], "fill": "#000000"},
+      {"text": "Game 6", "box": [-2, 47, 256, 40], "style": "chapter"},
+      {"text": "Preliminary League:", "box": [-4, 87, 256, 40], "style": "chapter"},
+      {"text": "Day Three", "box": [-3, 118, 256, 40], "style": "chapter"}
+    ],
+    "wasu07": [
+      {"clear": [0, 0, 256, 192], "fill": "#000000"},
+      {"text": "Game 7", "box": [-2, 47, 256, 40], "style": "chapter"},
+      {"text": "Preliminary League:", "box": [-4, 87, 256, 40], "style": "chapter"},
+      {"text": "Final Day", "box": [-3, 118, 256, 40], "style": "chapter"}
+    ],
+    "wasu08": [
+      {"clear": [0, 0, 256, 192], "fill": "#000000"},
+      {"text": "Game 8", "box": [-2, 47, 256, 40], "style": "chapter"},
+      {"text": "A Brief Rest", "box": [-3, 95, 256, 40], "style": "chapter"}
+    ],
+    "wasu09": [
+      {"clear": [0, 0, 256, 192], "fill": "#000000"},
+      {"text": "Game 9", "box": [-2, 47, 256, 40], "style": "chapter"},
+      {"text": "The Final Tournament", "box": [-3, 95, 256, 40], "style": "chapter"}
+    ],
+    "wasu10": [
+      {"clear": [0, 0, 256, 192], "fill": "#000000"},
+      {"text": "Final Game", "box": [-2, 47, 256, 40], "style": "chapter"},
+      {"text": "The Championship Game", "box": [-3, 95, 256, 40], "style": "chapter"}
+    ],
+
+    "bg19": [
+      {"clear": [54, 36, 202, 116], "fill": "inpaint", "ink": ["#000000", "#404040", "#808080", "#b0b0b0"], "tol": 75, "grow": 2},
+      {"text": "  We have Shion Yasuoka.\n  If you want to see her,\n  come to this place.", "box": [50, 38, 202, 116], "style": "letter"}
+    ],
+    "bg25": "=bg19",
+    "bg19w": [
+      {"clear": [54, 36, 202, 116], "fill": "inpaint", "ink": ["#b8b8b8", "#d0d0d0"], "tol": 50, "grow": 2},
+      {"text": "  We have Shion Yasuoka.\n  If you want to see her,\n  come to this place.", "box": [50, 38, 202, 116], "style": "letter", "fill": "#b8b8b8"}
+    ],
+    "bg25w": "=bg19w"
+  }
+}

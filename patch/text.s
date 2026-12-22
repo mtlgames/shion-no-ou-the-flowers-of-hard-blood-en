@@ -432,3 +432,166 @@ textwin:
 storymode:
         .word   0x022310CC
 @end
+
+; The move list (kifutext tiles). The game writes each move's name in Japanese (the opening book compares it) and drew it
+; two tiles a character. ROW draws move r0 (0 = the first) at tile r1, r2 of screen r3 in the eight columns that took:
+; "P-7f", "Sx3c+", "B*5e", "+R-2c"; where the Japanese says which piece it is (right, left ..), the square it came from:
+; "G6i-5h". Entries of the glyph table row: 0-9, a-i = 10-18, then - x + = * and P L N S G B R K = 24-31.
+@block moverow 020244A0 02024610
+        mov     r0, r10                 ; here from the ten-row list, r9 = column, r8 = row
+        add     r1, r9, #5
+        mov     r2, r8
+        ldr     r3, listscreen
+        bl      SUB_ROW
+        b       0x02024610
+row:                                    ; SUB_ROW = +24
+        push    {r4, r5, r6, r7, r8, r9, r10, r11, lr}
+        mov     r5, r1
+        mov     r6, r2
+        mov     r7, r3
+        ldr     r8, movenames           ; 20 bytes each
+        add     r1, r0, r0, lsl #2
+        add     r8, r8, r1, lsl #2
+        ldr     r9, moves               ; 32 bytes each: from file, from rank, to file, to rank ..
+        add     r9, r9, r0, lsl #5
+        mov     r10, #19
+        bl      SUB_NEXT
+        ldr     r1, rsame
+        cmp     r0, r1
+        bne     away
+        mov     r10, #20
+        ldrb    r0, [r8]
+        cmp     r0, #0x81               ; the blank after it
+        addeq   r8, r8, #2
+        b       man
+away:
+        bl      SUB_NEXT
+man:
+        bl      SUB_NEXT
+        cmp     r0, #0
+        beq     rowdone
+        ldr     r1, letters
+lfind:
+        ldrh    r2, [r1], #4
+        cmp     r2, #0
+        beq     rest
+        cmp     r2, r0
+        bne     lfind
+        mov     r4, r1
+        ldrb    r0, [r4, #-2]
+        bl      SUB_PUT
+        ldrb    r0, [r4, #-1]
+        cmp     r0, #0xFF
+        blne    SUB_PUT
+        ldrb    r0, [r4, #-2]           ; a lone "+" is the narikyo/narikei/narigin prefix: the piece follows
+        ldrb    r1, [r4, #-1]
+        cmp     r0, #21
+        cmpeq   r1, #0xFF
+        beq     man
+rest:
+        mov     r11, #0
+        mov     r4, #0
+rmark:
+        bl      SUB_NEXT
+        cmp     r0, #0
+        beq     rmarked
+        ldr     r1, rdrop
+        cmp     r0, r1
+        moveq   r10, #23
+        beq     rmark
+        ldr     r1, rnari
+        cmp     r0, r1
+        moveq   r11, #21
+        beq     rmark
+        ldr     r1, rfu
+        cmp     r0, r1
+        movne   r4, #1
+        moveq   r11, #22
+        addeq   r8, r8, #2
+        b       rmark
+rmarked:
+        cmp     r4, #0
+        beq     dest
+        ldrb    r0, [r9]
+        bl      SUB_PUT
+        ldrb    r0, [r9, #1]
+        add     r0, r0, #9
+        bl      SUB_PUT
+dest:
+        mov     r0, r10
+        bl      SUB_PUT
+        ldrb    r0, [r9, #2]
+        bl      SUB_PUT
+        ldrb    r0, [r9, #3]
+        add     r0, r0, #9
+        bl      SUB_PUT
+        movs    r0, r11
+        blne    SUB_PUT
+rowdone:
+        pop     {r4, r5, r6, r7, r8, r9, r10, r11, pc}
+listscreen:
+        .word   0x022310AC
+movenames:
+        .word   0x0223DE94
+moves:
+        .word   0x022440D4
+letters:
+        .word   LETTERS
+rsame:
+        .word   0x93AF
+rdrop:
+        .word   0x91C5
+rnari:
+        .word   0x90AC
+rfu:
+        .word   0x9573
+@end
+
+@block movelast 02024148 02024204
+        mov     r0, r8                  ; here from the last two moves, r5 = column, r4 = row, r6 = screen
+        add     r1, r5, #5
+        mov     r2, r4
+        mov     r3, r6
+        bl      SUB_ROW
+        b       0x02024204
+put:                                    ; SUB_PUT = +24: glyph r0 at tile r5, r6 of screen r7, then one column on
+        push    {r4, lr}
+        sub     sp, sp, #16
+        mov     r1, r0
+        mov     r2, #2
+        str     r2, [sp]
+        str     r7, [sp, #4]
+        str     r5, [sp, #8]
+        str     r6, [sp, #12]
+        add     r5, r5, #1
+        mov     r2, #4                  ; the glyph table row of kifutext
+        mov     r3, #1
+        ldr     r0, kifutext
+        bl      0x020120C4
+        add     sp, sp, #16
+        pop     {r4, pc}
+kifutext:
+        .word   0x02230D60
+lettertab:                              ; LETTERS = +88: u16 character, one or two glyphs (FF: none)
+        .word   0xFF1895E0              ; fu P
+        .word   0xFF198D81              ; kyo L
+        .word   0xFF1A8C6A              ; kei N
+        .word   0xFF1B8BE2              ; gin S
+        .word   0xFF1C8BE0              ; kin G
+        .word   0xFF1D8A70              ; kaku B
+        .word   0xFF1E94F2              ; hi R
+        .word   0x181582C6              ; to +P
+        .word   0x1D15946E              ; uma +B
+        .word   0x1E1597B4              ; ryu +R
+        .word   0xFF1F8BCA              ; gyoku K
+        .word   0xFF1590AC              ; nari +
+        .word   0
+next:                                   ; SUB_NEXT = +140: r0 = next double-byte character at r8 (0 at the end)
+        ldrb    r0, [r8]
+        cmp     r0, #0
+        bxeq    lr
+        ldrb    r1, [r8, #1]
+        orr     r0, r1, r0, lsl #8
+        add     r8, r8, #2
+        bx      lr
+@end

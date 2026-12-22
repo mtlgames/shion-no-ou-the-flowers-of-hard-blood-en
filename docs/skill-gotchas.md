@@ -10,3 +10,6 @@ One line each: the skill reference file it belongs in, then the fact.
 - `references/pipeline.md` (width gate): when matching dark ink in a frame, count extra dark pixels too: a black fade frame contains every glyph.
 - `references/emulator-qa.md`: DeSmuME ignores a raw 512-byte `.sav` given to `--sav`; add the 122-byte `.dsv` footer (`tools/box_gate.py` writes one).
 - `references/pipeline.md` (insert): strings the game copies and then patches at a fixed byte (a count digit) break when the encoding gets shorter: search for `strb` to a stack copy after each `strcpy`, and test the byte position in the built ROM.
+- `references/graphics.md` (re-import): packing redrawn tiles into a new order breaks screens whose map the code writes by tile number. Compare the map in VRAM with the NSCR, or keep the tile order of any sheet with labels that change at run time.
+- `references/graphics.md` (survey): a survey rendered through the screen maps misses labels that no map shows. List the inked tiles that no NSCR uses.
+- `references/graphics.md` (palettes): to find the palette of a sheet without its own, draw it with every NCLR and compare with a screenshot: the right one differs by 0.

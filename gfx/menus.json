@@ -1,0 +1,154 @@
+{
+ "defaults": {"gone": {"font": "MPLUSRounded1c-Black-latin.ttf", "size": 16, "fill": "#686868", "outline": [["#885088", 2]], "align": "left", "xscale": 0.92}},
+ "screens": {
+  "menu1": [
+   {"clear": [148, 27, 106, 101], "fill": "merge:menub2,menub1", "ink": ["#ffffff", "#a048a8", "#d8a0d8"], "tol": 45, "grow": 3},
+   {"text": "Story", "box": [156, 27, 98, 25], "style": "menu"},
+   {"text": "VS Mode", "box": [156, 53, 98, 25], "style": "menu"},
+   {"text": "Lessons", "box": [156, 79, 98, 25], "style": "menu"},
+   {"text": "Options", "box": [156, 105, 98, 25], "style": "menu"},
+   {"clear": [2, 166, 252, 20], "fill": "merge:menu4,menu3,menu2", "ink": ["#00ffff", "#000000"], "tol": 60, "grow": 1},
+   {"text": "Play as Shion and follow the story.", "box": [2, 166, 252, 20], "style": "help"}
+  ],
+  "menu2": [
+   {"clear": [148, 27, 106, 101], "fill": "merge:menub2,menub1", "ink": ["#ffffff", "#a048a8", "#d8a0d8"], "tol": 45, "grow": 3},
+   {"text": "Story", "box": [156, 27, 98, 25], "style": "menu"},
+   {"text": "VS Mode", "box": [156, 53, 98, 25], "style": "menu"},
+   {"text": "Lessons", "box": [156, 79, 98, 25], "style": "menu"},
+   {"text": "Options", "box": [156, 105, 98, 25], "style": "menu"},
+   {"clear": [2, 166, 252, 20], "fill": "merge:menu4,menu3,menu1", "ink": ["#00ffff", "#000000"], "tol": 60, "grow": 1},
+   {"text": "Play against any character you like.", "box": [2, 166, 252, 20], "style": "help"}
+  ],
+  "menu3": [
+   {"clear": [148, 27, 106, 101], "fill": "merge:menub2,menub1", "ink": ["#ffffff", "#a048a8", "#d8a0d8"], "tol": 45, "grow": 3},
+   {"text": "Story", "box": [156, 27, 98, 25], "style": "menu"},
+   {"text": "VS Mode", "box": [156, 53, 98, 25], "style": "menu"},
+   {"text": "Lessons", "box": [156, 79, 98, 25], "style": "menu"},
+   {"text": "Options", "box": [156, 105, 98, 25], "style": "menu"},
+   {"clear": [2, 166, 252, 20], "fill": "merge:menu4,menu2,menu1", "ink": ["#00ffff", "#000000"], "tol": 60, "grow": 1},
+   {"text": "Learn the rules and basics of shogi.", "box": [2, 166, 252, 20], "style": "help"}
+  ],
+  "menu4": [
+   {"clear": [148, 27, 106, 101], "fill": "merge:menub2,menub1", "ink": ["#ffffff", "#a048a8", "#d8a0d8"], "tol": 45, "grow": 3},
+   {"text": "Story", "box": [156, 27, 98, 25], "style": "menu"},
+   {"text": "VS Mode", "box": [156, 53, 98, 25], "style": "menu"},
+   {"text": "Lessons", "box": [156, 79, 98, 25], "style": "menu"},
+   {"text": "Options", "box": [156, 105, 98, 25], "style": "menu"},
+   {"clear": [2, 166, 252, 20], "fill": "merge:menu3,menu2,menu1", "ink": ["#00ffff", "#000000"], "tol": 60, "grow": 1},
+   {"text": "Change the game settings.", "box": [2, 166, 252, 20], "style": "help"}
+  ],
+  "menub1": [
+   {"clear": [170, 77, 80, 22], "fill": "merge:menub2,menu2", "ink": ["#686068", "#805080", "#905898"], "tol": 26, "grow": 2},
+   {"clear": [148, 27, 106, 101], "fill": "merge:menu2", "ink": ["#ffffff", "#a048a8", "#d8a0d8"], "tol": 45, "grow": 3},
+   {"text": "Story", "box": [156, 27, 98, 25], "style": "menu"},
+   {"text": "New Game", "box": [168, 55, 86, 22], "style": "menu2"},
+   {"text": "Continue", "box": [168, 77, 86, 22], "style": "gone"},
+   {"text": "Gallery", "box": [168, 98, 86, 24], "style": "menu2"},
+   {"button": "Back", "at": [193, 168]}
+  ],
+  "menub2": [
+   {"clear": [148, 27, 106, 101], "fill": "merge:menu2", "ink": ["#ffffff", "#a048a8", "#d8a0d8"], "tol": 45, "grow": 3},
+   {"text": "Story", "box": [156, 27, 98, 25], "style": "menu"},
+   {"text": "New Game", "box": [168, 55, 86, 22], "style": "menu2"},
+   {"text": "Continue", "box": [168, 77, 86, 22], "style": "menu2"},
+   {"text": "Gallery", "box": [168, 98, 86, 24], "style": "menu2"},
+   {"button": "Back", "at": [193, 168]}
+  ],
+  "menub3": [
+   {"clear": [170, 77, 80, 22], "fill": "merge:menub2,menu2", "ink": ["#686068", "#805080", "#905898"], "tol": 26, "grow": 2},
+   {"clear": [168, 122, 86, 44], "fill": "@menub1"},
+   {"clear": [148, 27, 106, 101], "fill": "merge:menub1,menu2", "ink": ["#ffffff", "#a048a8", "#d8a0d8"], "tol": 45, "grow": 3},
+   {"text": "Story", "box": [156, 27, 98, 25], "style": "menu"},
+   {"text": "New Game", "box": [168, 55, 86, 22], "style": "menu2"},
+   {"text": "Continue", "box": [168, 77, 86, 22], "style": "gone"},
+   {"text": "Gallery", "box": [168, 98, 86, 24], "style": "menu2"},
+   {"text": "Easy Problems", "box": [152, 121, 102, 22], "style": "menu2", "size": 15, "xscale": 0.82},
+   {"text": "Hard Problems", "box": [152, 143, 102, 22], "style": "menu2", "size": 15, "xscale": 0.82},
+   {"button": "Back", "at": [193, 168]}
+  ],
+  "menub4": [
+   {"clear": [168, 122, 86, 44], "fill": "@menub1"},
+   {"clear": [148, 27, 106, 101], "fill": "merge:menub1,menu2", "ink": ["#ffffff", "#a048a8", "#d8a0d8"], "tol": 45, "grow": 3},
+   {"text": "Story", "box": [156, 27, 98, 25], "style": "menu"},
+   {"text": "New Game", "box": [168, 55, 86, 22], "style": "menu2"},
+   {"text": "Continue", "box": [168, 77, 86, 22], "style": "menu2"},
+   {"text": "Gallery", "box": [168, 98, 86, 24], "style": "menu2"},
+   {"text": "Easy Problems", "box": [152, 121, 102, 22], "style": "menu2", "size": 15, "xscale": 0.82},
+   {"text": "Hard Problems", "box": [152, 143, 102, 22], "style": "menu2", "size": 15, "xscale": 0.82},
+   {"button": "Back", "at": [193, 168]}
+  ],
+  "button1": [
+   {"button": "Promote", "at": [88, 32], "w": 80},
+   {"button": "Don't Promote", "at": [88, 56], "w": 80}
+  ],
+  "button1b": [
+   {"button": "Promote", "at": [88, 112], "w": 80},
+   {"button": "Don't Promote", "at": [88, 136], "w": 80}
+  ],
+  "button2": [
+   {"button": "Resign", "at": [97, 16]},
+   {"button": "Take Back", "at": [97, 40]},
+   {"button": "Watch", "at": [97, 64]},
+   {"button": "Strength", "at": [97, 88]},
+   {"button": "Options", "at": [97, 112]},
+   {"button": "Record", "at": [97, 136]},
+   {"button": "Back", "at": [97, 160]}
+  ],
+  "button2b": [
+   {"button": "End", "at": [97, 24]},
+   {"button": "Play", "at": [97, 48]},
+   {"button": "Strength", "at": [97, 72]},
+   {"button": "Options", "at": [97, 96]},
+   {"button": "Record", "at": [97, 120]},
+   {"button": "Back", "at": [97, 144]}
+  ],
+  "button2c": [
+   {"button": "Resign", "at": [97, 16]},
+   {"button": "Take Back", "at": [97, 40]},
+   {"button": "Strength", "at": [97, 64]},
+   {"button": "Options", "at": [97, 88]},
+   {"button": "Problem", "at": [97, 112]},
+   {"button": "Record", "at": [97, 136]},
+   {"button": "Back", "at": [97, 160]}
+  ],
+  "button3": [
+   {"button": "Rematch", "at": [97, 48]},
+   {"button": "Take Back", "at": [97, 72]},
+   {"button": "Record", "at": [97, 96]},
+   {"button": "End", "at": [97, 120]}
+  ],
+  "button3b": [
+   {"button": "Try Again", "at": [97, 40]},
+   {"button": "Take Back", "at": [97, 64]},
+   {"button": "Problem", "at": [97, 88]},
+   {"button": "Record", "at": [97, 112]},
+   {"button": "Quit", "at": [97, 136]}
+  ],
+  "button3c": [
+   {"button": "Problem", "at": [97, 48]},
+   {"button": "Record", "at": [97, 72]},
+   {"button": "Solution", "at": [97, 96]},
+   {"button": "Back", "at": [97, 120]}
+  ],
+  "button4": [
+   {"button": "Next", "at": [97, 72]},
+   {"button": "Back", "at": [97, 96]}
+  ],
+  "button4b": [
+   {"button": "Back", "at": [97, 88]}
+  ],
+  "button5": [
+   {"button": "Weak", "at": [97, 64]},
+   {"button": "Normal", "at": [97, 88]},
+   {"button": "Strong", "at": [97, 112]}
+  ],
+  "button6": [
+   {"button": "Continue", "at": [97, 72]},
+   {"button": "Quit", "at": [97, 96]}
+  ],
+  "button7": [
+   {"button": "Yes", "at": [97, 72]},
+   {"button": "No", "at": [97, 96]}
+  ]
+ }
+}

@@ -57,5 +57,23 @@ All graphics use uncompressed standard Nitro 8bpp tiled formats (`RGCN`/`RAHC` +
 - `data/op00..03`, `op10..14`, `op20..24`, `op30..32`, `opa0..3`, `opb0..3` (base silhouettes without `b` NSCR), `opc0..3`: clean anime frames.
 - `data/ending0..10.NCGR`: clean sepia CGs (no text).
 - `data/bg00..bg18`, `bg20..bg24`, `bg26..bg41`: clean backgrounds/CGs (`bg29` apron already says "Bee"; `bg41` has shogi piece kanji).
-- **Not yet visually checked:** `bgXXchYY.NCGR` (148 character-on-background composite frames; expected to be `bgXX` + character portrait, verify with `ocr_jp.py` or spot-check during Phase 6/8), and `ocr_jp.py` run on `work/recon/gfx` (background backstop).
-- **Note on palettes:** Several shared sheets (`button`, `optcur`, `animf`, `kifubg`, `kifudata`, `kifutext`, `mentu`, `seiseki`, `chara`, `koma`, `stuff`) have no same-named `.NCLR`; confirm their exact runtime palettes via PPU dump / emulator in Phase 2/6 before redrawing.
+- `bgXXchYY.NCGR` (148 character-on-background frames): looked at one by one on contact sheets in phase 6; no text, the sketchbooks are blank.
+- **Palettes of the sheets without a same-named `.NCLR`:** in `PALETTES` of `tools/gfx.py`. `kifubg`, `kifudata` and `kifutext` use `tmenu` (verified: 0 difference from a screenshot, not `kifuw` as first guessed); the others looked right in game.
+
+## Redraws (phase 6)
+Every row of the survey is redrawn in English by a recipe in `gfx/*.json`, applied to the dump's art at build time by
+`tools/gfx.py` (`gfx.py GROUP` draws before/after sheets into `work/gfx/out/`, `--all --quiet` checks everything).
+
+**Kept Japanese:** the `しおんの王` logo (it carries the official English subtitle; `logo`, `logo2`, `title`), the
+`マイコミ` publisher logo (with "Mainichi Communications" under it), the kanji on the shogi pieces.
+
+- **Tiles written by number.** The code writes tiles of `mentu`, `seiseki`, `vsdata`, `kifudata`, `chara` and `kifutext`
+  into the screen map itself, so these keep their tile order (`LIVE` in `tools/gfx.py`, or a sheet recipe, name ending in
+  `!`). Moving tiles there garbled the W/L labels.
+- **Labels no map shows:** `mentu` (handicap names) and `seiseki` (records) hold some that only the code uses. Both are
+  redrawn as sheets.
+- **Credits:** `gfx/credits.json`, one line per cell of `stuff`; `store_lines()` rebuilds `stuff.NCER`/`NCGR`
+  (1,552 of 1,568 tiles used). The cast is checked against published lists; no romanized staff list was found, so staff
+  names use the usual Hepburn readings.
+- **Letter** (`bg42`, `bg42w`): the page shows the first lines of the letter the text box reads out (`fin_004` on).
+- `kmenu2` is garbage in the original as well; probably unused.

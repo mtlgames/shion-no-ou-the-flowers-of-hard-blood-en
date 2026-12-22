@@ -143,7 +143,7 @@ def test_story_coverage_and_ptrs(rom_arm9, all_docs):
     # Punctuation-only lines must remain translatable (not dropped/data)
     ellipses = [e for e in story_entries if e["jp"] == "……………………"]
     assert len(ellipses) == 45
-    assert all(e["status"] == "todo" for e in ellipses)
+    assert all(e["status"] != "data" for e in ellipses)
 
 
 def test_problems_layout_and_ptrs(rom_arm9, all_docs):

@@ -1,0 +1,71 @@
+{
+ "defaults": {
+  "glyph": {"font": "vwf", "fill": "#ffffff", "outline": [["#000000", 1]]},
+  "word": {"font": "vwf", "fill": "#ffffff", "outline": [["#000000", 1]]}
+ },
+ "screens": {
+  "kifutext!": [
+   {"clear": [128, 0, 112, 32], "fill": "key"},
+   {"clear": [16, 16, 224, 16], "fill": "key"},
+   {"clear": [0, 32, 256, 48], "fill": "key"},
+   {"text": "Black", "box": [192, 0, 32, 16], "style": "word"},
+   {"text": "White", "box": [192, 16, 32, 16], "style": "word"},
+   {"text": "0", "box": [0, 32, 8, 16], "style": "glyph"},
+   {"text": "1", "box": [8, 32, 8, 16], "style": "glyph"},
+   {"text": "2", "box": [16, 32, 8, 16], "style": "glyph"},
+   {"text": "3", "box": [24, 32, 8, 16], "style": "glyph"},
+   {"text": "4", "box": [32, 32, 8, 16], "style": "glyph"},
+   {"text": "5", "box": [40, 32, 8, 16], "style": "glyph"},
+   {"text": "6", "box": [48, 32, 8, 16], "style": "glyph"},
+   {"text": "7", "box": [56, 32, 8, 16], "style": "glyph"},
+   {"text": "8", "box": [64, 32, 8, 16], "style": "glyph"},
+   {"text": "9", "box": [72, 32, 8, 16], "style": "glyph"},
+   {"text": "a", "box": [80, 32, 8, 16], "style": "glyph"},
+   {"text": "b", "box": [88, 32, 8, 16], "style": "glyph"},
+   {"text": "c", "box": [96, 32, 8, 16], "style": "glyph"},
+   {"text": "d", "box": [104, 32, 8, 16], "style": "glyph"},
+   {"text": "e", "box": [112, 32, 8, 16], "style": "glyph"},
+   {"text": "f", "box": [120, 32, 8, 16], "style": "glyph"},
+   {"text": "g", "box": [128, 32, 8, 16], "style": "glyph"},
+   {"text": "h", "box": [136, 32, 8, 16], "style": "glyph"},
+   {"text": "i", "box": [144, 32, 8, 16], "style": "glyph"},
+   {"text": "-", "box": [152, 32, 8, 16], "style": "glyph"},
+   {"text": "x", "box": [160, 32, 8, 16], "style": "glyph"},
+   {"text": "+", "box": [168, 32, 8, 16], "style": "glyph"},
+   {"text": "=", "box": [176, 32, 8, 16], "style": "glyph"},
+   {"text": "*", "box": [184, 32, 8, 16], "style": "glyph"},
+   {"text": "P", "box": [192, 32, 8, 16], "style": "glyph"},
+   {"text": "L", "box": [200, 32, 8, 16], "style": "glyph"},
+   {"text": "N", "box": [208, 32, 8, 16], "style": "glyph"},
+   {"text": "S", "box": [216, 32, 8, 16], "style": "glyph"},
+   {"text": "G", "box": [224, 32, 8, 16], "style": "glyph"},
+   {"text": "B", "box": [232, 32, 8, 16], "style": "glyph"},
+   {"text": "R", "box": [240, 32, 8, 16], "style": "glyph"},
+   {"text": "K", "box": [248, 32, 8, 16], "style": "glyph"},
+   {"text": "Mate", "box": [0, 64, 32, 16], "style": "word"},
+   {"text": "Resign", "box": [0, 48, 40, 16], "style": "word"},
+   {"text": "Repetition", "box": [40, 48, 64, 16], "style": "word"},
+   {"text": "Impasse", "box": [112, 64, 48, 16], "style": "word"},
+   {"text": "Foul", "box": [160, 64, 48, 16], "style": "word"}
+  ],
+  "kifudata": [
+   {"clear": [72, 32, 64, 32], "fill": "key"},
+   {"clear": [72, 120, 64, 32], "fill": "key"},
+   {"clear": [144, 24, 112, 160], "fill": "key"},
+   {"text": "White", "box": [72, 32, 32, 16], "style": "word"},
+   {"text": "Black", "box": [72, 120, 32, 16], "style": "word"}
+  ],
+  "vsdata": [
+   {"clear": [80, 32, 176, 32], "fill": "key"},
+   {"clear": [80, 128, 176, 32], "fill": "key"},
+   {"text": "White", "box": [88, 48, 32, 16], "style": "word"},
+   {"text": "Black", "box": [88, 128, 32, 16], "style": "word"}
+  ],
+  "kifubg": [
+   {"clear": [8, 5, 62, 18], "fill": "inpaint", "ink": ["#ffffff", "#000000"], "tol": 70, "grow": 1},
+   {"clear": [180, 2, 30, 18], "fill": "inpaint", "ink": ["#ffff00", "#000000"], "tol": 90, "grow": 1},
+   {"text": "Game Replay", "box": [8, 6, 80, 16], "style": "label"},
+   {"text": "Moves", "box": [178, 3, 36, 16], "style": "label", "fill": "#ffff00", "align": "center"}
+  ]
+ }
+}

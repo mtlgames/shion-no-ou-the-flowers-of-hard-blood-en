@@ -1,0 +1,10 @@
+{
+ "button": {"font": "vwf", "fill": "#ffffff", "outline": [["#000000", 1]]},
+ "label": {"font": "vwf", "fill": "#ffffff", "outline": [["#000000", 1]], "align": "left", "leading": 16},
+ "help": {"font": "vwf", "fill": "#00ffff", "outline": [["#000000", 1]]},
+ "menu": {"font": "MPLUSRounded1c-Black-latin.ttf", "size": 19, "fill": "#ffffff", "outline": [["#a048a8", 2]], "align": "left", "xscale": 0.92},
+ "menu2": {"font": "MPLUSRounded1c-Black-latin.ttf", "size": 16, "fill": "#ffffff", "outline": [["#a048a8", 2]], "align": "left", "xscale": 0.92},
+ "brush": {"font": "KaushanScript-Regular.ttf", "size": 22, "fill": "#ffffff", "outline": [["#a048a8", 2]]},
+ "hand": {"font": "Schoolbell-Regular.ttf", "size": 18, "fill": "#202020"},
+ "marker": {"font": "PermanentMarker-Regular.ttf", "size": 18, "fill": "#101010"}
+}

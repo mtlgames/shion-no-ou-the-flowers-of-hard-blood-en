@@ -214,9 +214,39 @@ def glossary():
     return rows
 
 
+JP_FIXES = {  # mistakes in the Japanese, corrected before the English is compared with it ("*": in every line)
+    "ch03_052_1c2954": [("【安岡紫音】", "【安岡信次】")],  # Shinji's line under Shion's name; her answer follows it
+    "prob_33_s2_1defdc": [("２八角の利き", "角の利き")],  # not a move: the reach of the bishop on 2h
+    "prob_43_s2_1e0e54": [("３一と１一の", "３一や１一の")],  # "3a and 1a", と is no tokin
+    "prob_78_s2_1e78f8": [("▲１二飛", "△１二飛")],  # White's interposition
+    "*": [(f"久谷{no}お兄ちゃん", "お兄ちゃん") for no in ("の", "の{nl}", "")],  # one form of address in English: Onii-chan
+}
+PIECES = {"成香": "+L", "成桂": "+N", "成銀": "+S", "と金": "+P", "と": "+P", "馬": "+B", "龍": "+R", "竜": "+R", "歩": "P",
+          "香": "L", "桂": "N", "銀": "S", "金": "G", "角": "B", "飛": "R", "玉": "K", "王": "K"}
+JP_MOVE = re.compile(rf"([▲△]?)(?:([１-９])([一二三四五六七八九])(同?)|(同))[　 ]?({'|'.join(PIECES)})(?:[右左上引寄直]*)(打?)(不成|成(?!桂|香|銀))?")
+EN_MOVE = re.compile(r"([▲△]?)(\+?[PLNSGBRK])([-x*])([1-9][a-i])([+=]?)")
+
+
+def move_problems(jp, en):
+    """D10 notation: ▲７九角 -> ▲B-7i, △同歩 -> △Px<square>, 打 -> *, 成 -> +, 不成 -> =. Same moves, same order."""
+    want, have = [], []
+    for mark, file, rank, take, take2, piece, drop, end in JP_MOVE.findall(jp.replace("{nl}", "")):
+        square = f"{ord(file) - 0xFF10}{'abcdefghi'['一二三四五六七八九'.index(rank)]}" if file else None
+        how = "*" if drop else "x" if take or take2 else ""
+        want.append((mark, PIECES[piece], square, how, {"": "", "成": "+", "不成": "="}[end]))
+    for mark, piece, how, square, end in EN_MOVE.findall(en.replace("{nl}", " ")):
+        have.append((mark, piece, how, square, end))
+    if len(want) != len(have):
+        return [f"{len(want)} moves in the JP, {len(have)} in the English: {want}"]
+    return [f"move {i + 1}: JP {w}, English {''.join(h)}" for i, (w, h) in enumerate(zip(want, have))
+            if (w[0], w[1], w[4]) != (h[0], h[1], h[4]) or w[2] and w[2] != h[3] or w[3] and w[3] != h[2]]
+
+
 def problems(entry, en, terms):
     """Every rule, on one line of English."""
     jp = entry["jp"]
+    for old, new in JP_FIXES.get(entry["id"], []) + JP_FIXES["*"]:
+        jp = jp.replace(old, new)
     if not en.strip():
         return ["empty English"] if TOKEN.sub("", jp).strip(BLANK) else []  # blank padding stays blank
     out = []
@@ -228,7 +258,7 @@ def problems(entry, en, terms):
     padded = [TOKEN.sub(lambda m: " " if m[0] in PADS else m[0], t) for t in (jp, en)]
     # PADS count only as leading: a centring pad code; trailing pads of a fixed-width field are the build's job
     for side, cut, (j, e) in (("leading", str.lstrip, padded), ("trailing", str.rstrip, (jp, en))):
-        if cut(j, BLANK) != j and cut(e, BLANK) == e:  # a pad the layout needs was lost; an added one centres
+        if not entry.get("box", "").startswith(("sketch", "save")) and cut(j, BLANK) != j and cut(e, BLANK) == e:  # a pad the layout needs was lost; an added one centres
             out.append(f"{side} blank differs from the JP")
     if re.search(r"\\u[0-9a-fA-F]{4}", en) or "\t" in en:
         out.append("escape sequence or tab in the English")
@@ -244,6 +274,10 @@ def problems(entry, en, terms):
         out.append(f"printf conversions differ: JP {fmt} EN {[c[-1] for c in PRINTF.findall(en)]}")
     if re.search(VARIABLE + r"(st|nd|rd|th)\b", en):
         out.append('ordinal suffix after a variable (write "No. [var]")')
+    out += move_problems(jp, en)
+    for mark in "【】『』〔〕":  # they switch the text colour
+        if jp.count(mark) != en.count(mark):
+            out.append(f"{jp.count(mark)} {mark} in the JP, {en.count(mark)} in the English")
     jp_plain = TOKEN.sub("", jp)
     en_terms = " ".join(TOKEN.sub(lambda m: " " if free(m[0]) else m[0], en).replace(NEWLINE, " ").split()).lower()
     for jps, ens, avoid in terms:
@@ -315,14 +349,26 @@ def split(size):
     taken = {r[0] for p in existing() for r in read_tsv(p)}
     n = max((int(p.stem[1:]) for p in existing()), default=0)
     groups = {}
-    for _, _, entries in docs():
+    home, who = {}, {}  # home: group -> script file, a batch never spans two; who: the speaker column
+    for path, _, entries in docs():
+        page = speaker = None
         for e in entries:
+            if e.get("speaker"):
+                speaker = who[id(e)] = e["speaker"]
+            elif e.get("box") == "story":  # no name tag: on the same page the last speaker goes on
+                speaker = speaker if e.get("page") == page else "(narration or Shion's thought)"
+                who[id(e)] = speaker if speaker.startswith("(") else f"({speaker} goes on)"
+            elif e.get("box") == "sketch_story":
+                who[id(e)] = "(Shion's sketchbook)"
+            page = e.get("page") if e.get("box") == "story" else page
             if needs_english(e) and entry_key(e) not in taken:
                 groups.setdefault(group_of(e), []).append(e)
-    batches, cur, chars = [], [], 0
-    for group in groups.values():
+                home[group_of(e)] = path
+    batches, cur, chars, last = [], [], 0, None
+    for name, group in groups.items():
         c = sum(len(TOKEN.sub("", e["jp"])) for e in group)
-        if cur and (chars + c > size or len(cur) + len(group) > MAX_ENTRIES):
+        moved, last = last not in (None, home[name]), home[name]
+        if cur and (moved or chars + c > size or len(cur) + len(group) > MAX_ENTRIES):
             batches.append(cur)
             cur, chars = [], 0
         cur += group
@@ -336,7 +382,7 @@ def split(size):
         path = TL / f"{name}.tsv"
         if path.exists():
             sys.exit(f"{path} already exists")
-        rows = [f"{entry_key(e)}\t{e.get('speaker', '')}\t{e.get('box', '')}\t{limit_label(e)}\t{e['jp']}" for e in batch]
+        rows = [f"{entry_key(e)}\t{who.get(id(e), '')}\t{e.get('box', '')}\t{limit_label(e)}\t{e['jp']}" for e in batch]
         path.write_text("\n".join(rows) + "\n", encoding="utf-8", newline="\n")
         jps = " ".join(TOKEN.sub("", e["jp"]) for e in batch)
         used = [(j, ens[0]) for jpl, ens, _ in terms for j in jpl if has_term(jps, j)]

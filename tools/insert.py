@@ -5,7 +5,8 @@
   - every pointer slot holds 0C000000 + offset in the bank; a shogi problem's fixed slot holds 03 + the offset;
   - the strings the game copies or formats before drawing (ARM9_TEXT), and any the bank has no room for, go to
     arm9.bin, in the space the old story text left;
-  - the sketchbook's screen maps (5 characters down, columns right to left) become the save screen's 8x5 box.
+  - the sketchbook's screen maps (5 characters down, columns right to left) become the save screen's 8x5 box;
+  - the pictures gfx.py redraws replace their files, same size.
 """
 import functools
 import json
@@ -16,6 +17,7 @@ from pathlib import Path
 import capstone
 import keystone
 
+import gfx
 import pages
 import vwf
 
@@ -68,7 +70,9 @@ def assemble():
     blocks = {name: (int(start, 16), int(end, 16), body) for name, start, end, body in
               re.findall(r"^@block (\w+) (\w+) (\w+)\n(.*?)^@end", source, re.S | re.M)}
     subs, tab = blocks["subs"][0], blocks["tables"][0]
-    names = {"SUB_GLYPH": subs, "SUB_MEASURE": subs + 4, "SUB_BLIT": subs + 8, "PIECES": tab, "WORDS": tab + len(pieces)}
+    row, last = blocks["moverow"][0], blocks["movelast"][0]
+    names = {"SUB_GLYPH": subs, "SUB_MEASURE": subs + 4, "SUB_BLIT": subs + 8, "PIECES": tab, "WORDS": tab + len(pieces),
+             "SUB_ROW": row + 24, "SUB_PUT": last + 24, "LETTERS": last + 88, "SUB_NEXT": last + 140}
     out = {}
     for name, (start, end, body) in blocks.items():
         body = re.sub(r";.*", "", body)
@@ -77,6 +81,31 @@ def assemble():
         code = pieces + words if name == "tables" else bytes(ks.asm(body, start)[0])
         assert len(code) <= end - start, f"{name}: {len(code)} bytes, room for {end - start}"
         out[name] = (start, code, end - start)
+    return out
+
+
+def move_words():
+    """[(address, new word, old word)] for the move list's labels, drawn from tiles of kifutext (gfx/kifu.json).
+
+    Sente/gote (and the handicap game's shitate/uwate) were a 2-tile character each and a shared second one; Black and
+    White are 4 tiles in one go, so the second half's calls become nops. English moves never need a second row."""
+    out = [(0x0201BCF4, 0xEA000000, 0x9A000000)]
+    for at in (0x02017008, 0x0201703C, 0x02018D14, 0x02018D48, 0x02018E64, 0x02018E98):
+        out.append((at, 0xE1A00000, 0xEB000000 | (0x020120C4 - at - 8) // 4 & 0xFFFFFF))
+    labels = []
+    sente, gote, shitate, uwate =(0x18, 0), (0x1A, 0), (0x1C, 2), (0x12, 6)
+    for at, was in ((0x020170B4, sente), (0x020170E8, gote), (0x02017120, shitate), (0x02017154, uwate),
+                    (0x0201719C, gote), (0x020171D0, sente), (0x02017208, uwate), (0x0201723C, shitate),
+                    (0x02018C34, sente), (0x02018C68, gote), (0x02018CA0, uwate), (0x02018CD4, shitate),
+                    (0x02018D84, gote), (0x02018DB8, sente), (0x02018DF0, shitate), (0x02018E24, uwate)):
+        labels.append((at, ((0x18, 0) if was in (sente, shitate) else (0x18, 2)) + (4,), was + (2,)))  # Black, White
+    for at in (0x02024028, 0x02024368):  # how the game ended: Resign and Repetition are wider than the Japanese
+        labels.append((at, (0, 6, 5), (4, 8, 4)))
+    for at in (0x02024088, 0x020243D0):
+        labels.append((at, (5, 6, 8), (8, 8, 6)))
+    for at, now, was in labels:  # mov r1, column; mov r2, row; mov r3, width
+        for n, (new, old) in enumerate(zip(now, was)):
+            out.append((at + 4 * n, 0xE3A00000 | (n + 1) << 12 | new, 0xE3A00000 | (n + 1) << 12 | old))
     return out
 
 
@@ -165,7 +194,12 @@ def insert(rom, mode="en", override=None):
         if mode == "ruler" and e["id"] not in ARM9_TEXT and e["id"] not in override:
             text, problems = ruler(box), []
         else:
+            sketch = vwf.BOXES[box][1] == 5 and e["en"] and mode == "en" and e["id"] not in ARM9_TEXT
+            if sketch:  # the script's own blank rows placed the vertical Japanese
+                text = re.sub(r"^(?:\s*\{nl\})+", "", text).lstrip()
             text, used_rows[page], problems = vwf.fit(box, text, used_rows.get(page, 0))
+            if sketch:  # centred on the page; the renderer skips an empty line, not one with a space
+                text = f" {vwf.NL}" * ((5 - vwf.rows(text)) // 2) + text
         if e["en"] or e["id"] in override:  # the Japanese was never written for the English lines
             errors += [f"{e['id']}: {p}" for p in problems]
         if e["id"] in FURIGOMA and mode == "en" and not (e["en"] or e["id"] in override):  # the game's own bytes
@@ -190,6 +224,10 @@ def insert(rom, mode="en", override=None):
     old = struct.unpack_from("<I", patch.orig, HINT_CALL - BASE)[0]
     assert pages.bl_target(old, HINT_CALL) == 0x0201B244
     patch.put(HINT_CALL - BASE, struct.pack("<I", 0xEB000000 | (subs + 12 - HINT_CALL - 8) // 4 & 0xFFFFFF), "hint call")
+
+    for at, new, old in move_words():
+        assert struct.unpack_from("<I", patch.orig, at - BASE)[0] == old, f"{at:#x}: not the instruction expected"
+        patch.put(at - BASE, struct.pack("<I", new), "move list")
 
     room, there = bytearray(), {}
     for i in ARM9_TEXT:
@@ -227,4 +265,8 @@ def insert(rom, mode="en", override=None):
     box_map = rom.getFileByName("data/errmes.NSCR")
     for name in ("shion35", "shion45", "shion55"):
         rom.setFileByName(f"data/{name}.NSCR", box_map)
+    pictures, _, gfx_errors = gfx.build()
+    errors += gfx_errors
+    for name, data in pictures.items():
+        rom.setFileByName(f"data/{name}", data)
     return {"writes": patch.log, "bank": used, "arm9": len(room), "errors": errors, "text": {i: d[:2] for i, d in drawn.items()}}

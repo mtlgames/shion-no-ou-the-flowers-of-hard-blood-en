@@ -1,0 +1,31 @@
+{
+ "defaults": {
+  "letter": {"font": "Schoolbell-Regular.ttf", "size": 15, "fill": "#202020", "align": "left", "leading": 17, "rotate": -11}
+ },
+ "screens": {
+  "bg42": [
+   {"clear": [0, 18, 40, 174], "fill": "inpaint", "ink": ["#101010", "#404040", "#707070"], "tol": 75, "grow": 2},
+   {"clear": [40, 28, 50, 164], "fill": "inpaint", "ink": ["#101010", "#404040", "#707070"], "tol": 75, "grow": 2},
+   {"clear": [90, 38, 60, 154], "fill": "inpaint", "ink": ["#101010", "#404040", "#707070"], "tol": 75, "grow": 2},
+   {"clear": [150, 52, 42, 140], "fill": "inpaint", "ink": ["#101010", "#404040", "#707070"], "tol": 75, "grow": 2},
+   {"clear": [192, 60, 20, 60], "fill": "inpaint", "ink": ["#101010", "#404040", "#707070"], "tol": 75, "grow": 2},
+   {"clear": [28, 30, 24, 130], "fill": "#f8f8f8"},
+   {"clear": [78, 40, 24, 134], "fill": "#f8f8f8"},
+   {"clear": [138, 54, 24, 138], "fill": "#f8f8f8"},
+   {"clear": [180, 62, 24, 90], "fill": "#f8f8f8"},
+   {"text": "  Congratulations on your\n  victory, Shion, from the\n  bottom of our hearts.\n  These are presents from\n  Dad and Mom. The shogi\n  pieces are from Dad.\n  The kimono is from Mom.", "box": [0, 12, 222, 176], "style": "letter"}
+  ],
+  "bg42w": [
+   {"clear": [0, 18, 40, 174], "fill": "inpaint", "ink": ["#b0b0b0", "#c8c8c8", "#d8d8d8"], "tol": 26, "grow": 2},
+   {"clear": [40, 28, 50, 164], "fill": "inpaint", "ink": ["#b0b0b0", "#c8c8c8", "#d8d8d8"], "tol": 26, "grow": 2},
+   {"clear": [90, 38, 60, 154], "fill": "inpaint", "ink": ["#b0b0b0", "#c8c8c8", "#d8d8d8"], "tol": 26, "grow": 2},
+   {"clear": [150, 52, 42, 140], "fill": "inpaint", "ink": ["#b0b0b0", "#c8c8c8", "#d8d8d8"], "tol": 26, "grow": 2},
+   {"clear": [192, 60, 20, 60], "fill": "inpaint", "ink": ["#b0b0b0", "#c8c8c8", "#d8d8d8"], "tol": 26, "grow": 2},
+   {"clear": [28, 30, 24, 130], "fill": "#ffffff"},
+   {"clear": [78, 40, 24, 134], "fill": "#ffffff"},
+   {"clear": [138, 54, 24, 138], "fill": "#ffffff"},
+   {"clear": [180, 62, 24, 90], "fill": "#ffffff"},
+   {"text": "  Congratulations on your\n  victory, Shion, from the\n  bottom of our hearts.\n  These are presents from\n  Dad and Mom. The shogi\n  pieces are from Dad.\n  The kimono is from Mom.", "box": [0, 12, 222, 176], "style": "letter", "fill": "#c0c0c0"}
+  ]
+ }
+}

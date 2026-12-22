@@ -42,7 +42,7 @@ Needs Python 3.12+ and your own dump of the Japanese game.
 ```sh
 git clone https://github.com/mtlgames/shion-no-ou-the-flowers-of-hard-blood-en
 cd shion-no-ou-the-flowers-of-hard-blood-en
-pip install ndspy pytest
+pip install ndspy pytest numpy pillow opencv-python keystone-engine unicorn
 # copy your dump to: rom/Shion no Ou - The Flowers of Hard Blood (Japan).nds
 #   (33554432 bytes, SHA-1 16fc8d13e19c6130c1b2c7ce21f55ac51cf1ecbc; the build refuses any other dump, see rom.sha1)
 python -X utf8 build.py                                # -> build/shion-no-ou_en.nds

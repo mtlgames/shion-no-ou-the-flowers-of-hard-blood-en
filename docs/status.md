@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate, not started. Phase 5 (Engine spike and marker build) passed 2026-12-22.
+- **Phase:** 7. Insert, fit, check, not started. Phase 6 (Translate) passed 2026-12-22.
 - **Done:**
   - Phase 0 (Setup): repo wired (`rom.sha1`, DeSmuME qa-5, xdelta3), `tools/setup_check.py` passes, identity build `build/shion-no-ou_en.nds` byte-identical to dump (`tests/test_identity.py`).
   - Phase 1 (Research and recon): documented in `docs/re/README.md`, `docs/re/rom-and-memory.md`, `docs/re/text.md`, and `docs/re/graphics.md`.
@@ -23,10 +23,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `tools/box_gate.py` passes: 10 of 10 text groups (3,235 strings) measured in the running game, every ink pixel of a full box compared with the font, plus the torture page. The 55 non-text entries (`data`) are left alone.
     - `build.py --marker` reaches every scene in `scenes.tsv`; the only Japanese left in its ARM9 is the dead AI debug tags. `build/shion-no-ou_en.nds` (still Japanese text, in the new renderer) passes `--smoke`.
     - `tests/test_insert.py`: the changes stay in the old renderer, the text and 4 files; every string is reached through its slots; 13 hint moves run through the converter. In game, only plain pawn moves (`P-7f`, `P-3d`) have been seen.
-- **Next:** phase 6 (Translate). `tools/batches.py` checks pixels and rows per entry; `build.py` also adds up strings that share a page and fails when the page is full. Move notation and board ranks: D10, D11 (`ban1/ban2` ranks become a-i). Two source traps: the furigoma strings need 6 characters before `０`, the hint strings at most 14 bytes (`docs/re/vwf.md`). Still to verify in Phase 6: runtime palette matching for the 11 shared NCGR sheets (note: `NCLR` `PLTT` chunk size offset is `idx+4`, not `idx+16`; PPU dumps already captured cleanly in `work/qa/ppu_dumps/`).
+  - Phase 6 (Translate):
+    - All 3,290 entries: `batches.py check` and `lint` 0 problems. 33 batch reviews and 12 story-pass reports by the review agent; no Critical, every Important applied, nearly all Minor ones too (all of the story pass: `docs/polish.md`).
+    - 156 pictures redrawn (`gfx/*.json`, `tools/gfx.py`), credits included; what stays Japanese is listed in `docs/re/graphics.md`.
+    - The move list and game record show English moves (`docs/re/vwf.md`, D12).
+    - Seen in game on the finished build: all 28 scenes, VS mode, a watched match with its record, a resigned match.
+    - `tools/check.py` runs tests, text check and lint side by side (20 s); `--translate` adds the pictures and the story pass. The story verdicts are in `work/` (gitignored), so that check needs this folder. After a text change run `batches.py chapters` and `qa_gate.py init`; changed chapters then need a new verdict.
+- **Next:** phase 7 (Insert, fit, check): the build already inserts everything and passes `--smoke`; add the `romdiff.py` allowed-range check to `tools/check.py` and set the phase's check. For phase 8, not yet seen in game: the banners Check!, Checkmate!, Resigns, Repetition and Impasse, promoted and dropped pieces in the move list, the handicap names, the letter (`bg42`), the whole credits roll. Route to a watched match: scene `vs_select`, tap 32,64, then 96,64, then 30,180; X and tap 126,132 open the record.
 - **Open bugs:** none.
 - **Waiting on the user:**
   - Non-blocking (defaults in use): keep the stylized `しおんの王` logo (already has official English subtitle "The Flowers of Hard Blood.") or redraw it? (Default: keep stylized logo, translate copyright line.)
   - Non-blocking (defaults in use): keep the `マイコミ` publisher logo (`mycom.NCGR`) as-is or add "Mainichi Communications"? (Default: keep logo or add subtitle.)
   - Non-blocking (defaults in use): keep traditional kanji on shogi pieces (`koma.NCGR`, `banw.NCGR`, `bg41.NCGR`)? (Default: keep piece kanji as standard in English shogi.)
   - Non-blocking (defaults in use): moves are written `P-7f` and the board's rank labels become a-i to match (D10, D11). Fine, or two digits (`P-76`)?
+  - Non-blocking (defaults in use): the staff names in the credits are the usual readings of the kanji (D13); no published romanization was found. Any corrections?

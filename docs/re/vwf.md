@@ -67,3 +67,13 @@ Wrapping is done by the build (`vwf.fit`): the renderer only follows `*`. Boxes 
 `build.py --marker` (every string shows its id), `--ruler` (every row filled to its last pixel), `--qa ID=TEXT`.
 `tools/box_gate.py` boots the ruler build and compares the frames with the font, pixel by pixel.
 `tools/debug/solution.lua` shows a problem's solution without solving it.
+
+## Move list
+The match screen and the game record draw moves from tiles of `kifutext`. The Japanese names stay in RAM, because the
+opening book is compared with them; `moverow` and `movelast` in `patch/text.s` convert them while drawing.
+- `P-7f`, `Sx3c`, `B*5e`, `+` promotes, `=` does not. Where the Japanese adds 右左上引寄直, the row shows the square the
+  piece came from (`G6i-5h`), at most 8 columns.
+- Names: `0x0223DE94`, 20 bytes each. Moves: `0x022440D4`, 32 bytes each, starting with from file, from rank, to file,
+  to rank, counted from 0.
+- `move_words()` in `tools/insert.py` patches the Black/White labels and moves the Resign and Repetition tiles.
+- Tested by `test_move_list_row`; seen in game in a watched match and its record.
