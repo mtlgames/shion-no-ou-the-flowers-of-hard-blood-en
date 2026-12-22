@@ -12,7 +12,7 @@ from pathlib import Path
 from skill import SKILL
 
 ROOT = Path(__file__).resolve().parents[1]
-AGENT = "antigravity:gemini-4-neon-high"
+AGENT = "claude:claude-opus-5-6:high"
 
 
 def run(name, brief, docs, subject, out):

@@ -62,6 +62,8 @@ def check_inkbox():
 
 
 def main():
+    if "--inkbox" in sys.argv[1:]:  # release.py runs the other steps itself
+        return 1 if check_inkbox() else 0
     failed = []
     if run_step("full check", [*PY, "tools/check.py", "--full"]):
         failed.append("full check")

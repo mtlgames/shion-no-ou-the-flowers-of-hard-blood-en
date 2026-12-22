@@ -13,13 +13,31 @@ helps most.
 
 | Part | Status |
 |---|---|
-| <Dialogue / story> | <Translated> |
-| <Menus, items, skills, system messages> | <Translated> |
-| <Title screen, logos, graphics with text> | <Translated / Left in Japanese> |
-| <Name entry> | <Translated / Japanese kana only> |
-| <Songs, voiced lines, credits roll> | <Left in Japanese> |
+| Story: all ten chapters and the ending | Translated |
+| Menus, lessons, 86 shogi problems with solutions, VS mode, options, system messages | Translated |
+| Graphics with text: menus, chapter cards, match banners, player cards, letters | Redrawn in English |
+| Credits roll | Translated (staff names use the usual readings of their kanji) |
+| Title in the DS menu | Translated |
+| Title logo, publisher's logo, kanji on the shogi pieces | Left in Japanese on purpose (the title logo has its own English subtitle) |
 
-Known issues: <none known / see [Issues](../../issues)>.
+Shogi moves are written `P-7f` (pawn to file 7, rank f), and the board's ranks are labelled a to i to match.
+
+Known issues: see [Issues](../../issues). Tested in the DeSmuME emulator; not tested on a real DS or a flashcart. Start
+from a cold boot: savestates made on the Japanese ROM or an older patch show garbled text (in-game saves are fine).
+
+## Base ROM
+
+The patch needs a clean dump of the Japanese game:
+
+| | |
+|---|---|
+| Name | Shion no Ou - The Flowers of Hard Blood (Japan) |
+| Size | 33,554,432 bytes |
+| CRC32 | `E027DD17` |
+| MD5 | `7b1e7277848dae4d6d55ecd0af948c8e` |
+| SHA-1 | `16fc8d13e19c6130c1b2c7ce21f55ac51cf1ecbc` |
+
+The README in the release zip lists the patched ROM's hashes.
 
 ## What's here
 
