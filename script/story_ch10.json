@@ -1,0 +1,4024 @@
+{
+ "region": "story_ch10",
+ "range": "0x1d5854..0x1d8779",
+ "entries": [
+  {
+   "id": "ch10_000_1d5854",
+   "addr": "0x1d5854",
+   "ptr": [
+    "0x149b50"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "ありがとう{nl}ございます",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_001_1d586c",
+   "addr": "0x1d586c",
+   "ptr": [
+    "0x149b54"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『ありがとうございます』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_002_1d5894",
+   "addr": "0x1d5894",
+   "ptr": [
+    "0x149b58"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}よく頑張ったな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_003_1d58b4",
+   "addr": "0x1d58b4",
+   "ptr": [
+    "0x149b5c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（にこっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_004_1d58cc",
+   "addr": "0x1d58cc",
+   "ptr": [
+    "0x149b60"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}安岡先生もさぞかし{nl}鼻が高いでしょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_005_1d5900",
+   "addr": "0x1d5900",
+   "ptr": [
+    "0x149b64"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "愛弟子であり、お嬢さんである{nl}紫音さんが優勝されて。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_006_1d5934",
+   "addr": "0x1d5934",
+   "ptr": [
+    "0x149b68"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}……あ、いや、まあ…ははは。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_007_1d5960",
+   "addr": "0x1d5960",
+   "ptr": [
+    "0x149b6c"
+   ],
+   "box": "story",
+   "speaker": "鈴木俊男",
+   "max": 0,
+   "jp": "【鈴木俊男】{nl}――あの、羽仁名人。{nl}まだ優勝賞品のご説明が{nl}残っておりますが…。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_008_1d59b0",
+   "addr": "0x1d59b0",
+   "ptr": [
+    "0x149b70"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}ああ、すまん。{nl}そのために足を運んだんだった。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_009_1d59ec",
+   "addr": "0x1d59ec",
+   "ptr": [
+    "0x149b74"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}…………？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_010_1d5a04",
+   "addr": "0x1d5a04",
+   "ptr": [
+    "0x149b78"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}サプライズの優勝賞品は…。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_011_1d5a2c",
+   "addr": "0x1d5a2c",
+   "ptr": [
+    "0x149b7c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（ゴクっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_012_1d5a44",
+   "addr": "0x1d5a44",
+   "ptr": [
+    "0x149b80"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}俺への挑戦権だ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_013_1d5a64",
+   "addr": "0x1d5a64",
+   "ptr": [
+    "0x149b84"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}！！！！！！！！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_014_1d5a84",
+   "addr": "0x1d5a84",
+   "ptr": [
+    "0x149b88"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}なかなか面白い賞品だろ？{nl}気に入ってくれたかな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_015_1d5ac4",
+   "addr": "0x1d5ac4",
+   "ptr": [
+    "0x149b8c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "　{nl}はい！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_016_1d5ad0",
+   "addr": "0x1d5ad0",
+   "ptr": [
+    "0x149b90"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『はい！』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_017_1d5ae8",
+   "addr": "0x1d5ae8",
+   "ptr": [
+    "0x149b94"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}そうか、それならよかった。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_018_1d5b10",
+   "addr": "0x1d5b10",
+   "ptr": [
+    "0x149b98"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（にこっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_019_1d5b28",
+   "addr": "0x1d5b28",
+   "ptr": [
+    "0x149b9c"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}……羽仁名人と対局。{nl}すごいことだぞ、紫音！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_020_1d5b64",
+   "addr": "0x1d5b64",
+   "ptr": [
+    "0x149ba0"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "ドキドキ{nl}してます",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_021_1d5b78",
+   "addr": "0x1d5b78",
+   "ptr": [
+    "0x149ba4"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『ドキドキしてます』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_022_1d5b9c",
+   "addr": "0x1d5b9c",
+   "ptr": [
+    "0x149ba8"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_023_1d5bbc",
+   "addr": "0x1d5bbc",
+   "ptr": [
+    "0x149bac"
+   ],
+   "box": "story",
+   "speaker": "羽仁悟",
+   "max": 0,
+   "jp": "【羽仁悟】{nl}楽しそうだな、兄貴。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_024_1d5bdc",
+   "addr": "0x1d5bdc",
+   "ptr": [
+    "0x149bb0"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "兄貴の目的は、{nl}優勝者と指すことだったんだ？{nl}そのために{nl}この大会の主催者になった？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_025_1d5c30",
+   "addr": "0x1d5c30",
+   "ptr": [
+    "0x149bb4"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}…………？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_026_1d5c48",
+   "addr": "0x1d5c48",
+   "ptr": [
+    "0x149bb8"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}……フッ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_027_1d5c60",
+   "addr": "0x1d5c60",
+   "ptr": [
+    "0x149bbc"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "今の若い連中の中で、{nl}精鋭中の精鋭……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_028_1d5c88",
+   "addr": "0x1d5c88",
+   "ptr": [
+    "0x149bc0"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}そいつらを全部集めて、{nl}頂点に立ったヤツの実力が{nl}どの程度のものなのか……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_029_1d5ce0",
+   "addr": "0x1d5ce0",
+   "ptr": [
+    "0x149bc4"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "後ろから追いかけてくる{nl}ヤツらの力を、計りたかった。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_030_1d5d14",
+   "addr": "0x1d5d14",
+   "ptr": [
+    "0x149bc8"
+   ],
+   "box": "story",
+   "speaker": "羽仁悟",
+   "max": 0,
+   "jp": "【羽仁悟】{nl}プロもアマも男も女も関係なく、{nl}実力重視で？{nl}なんの思惑もなく？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_031_1d5d60",
+   "addr": "0x1d5d60",
+   "ptr": [
+    "0x149bcc"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}………ああ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_032_1d5d7c",
+   "addr": "0x1d5d7c",
+   "ptr": [
+    "0x149bd0"
+   ],
+   "box": "story",
+   "speaker": "羽仁悟",
+   "max": 0,
+   "jp": "【羽仁悟】{nl}それなら、兄貴。{nl}大会に係わる人間は、{nl}もうちょっと選んだほうが{nl}いいかもな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_033_1d5dd4",
+   "addr": "0x1d5dd4",
+   "ptr": [
+    "0x149bd4"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_034_1d5df4",
+   "addr": "0x1d5df4",
+   "ptr": [
+    "0x149bd8"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}悟さん、{nl}それはどういった意味ですか。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_035_1d5e28",
+   "addr": "0x1d5e28",
+   "ptr": [
+    "0x149bdc"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "娘の身に起きたことと、{nl}脅迫状のことに何か関係が？{nl}何がご存知なら話して頂きたい。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_036_1d5e7c",
+   "addr": "0x1d5e7c",
+   "ptr": [
+    "0x149be0"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}……お父さん…。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_037_1d5e9c",
+   "addr": "0x1d5e9c",
+   "ptr": [
+    "0x149be4"
+   ],
+   "box": "story",
+   "speaker": "羽仁悟",
+   "max": 0,
+   "jp": "【羽仁悟】{nl}話ならそこにいる鈴木さんに…。{nl}お聞きになったほうが{nl}早いと思いますよ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_038_1d5ef0",
+   "addr": "0x1d5ef0",
+   "ptr": [
+    "0x149be8"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}なっ！？{nl}どうして鈴木さんに…！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_039_1d5f20",
+   "addr": "0x1d5f20",
+   "ptr": [
+    "0x149bec"
+   ],
+   "box": "story",
+   "speaker": "羽仁悟",
+   "max": 0,
+   "jp": "【羽仁悟】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_040_1d5f3c",
+   "addr": "0x1d5f3c",
+   "ptr": [
+    "0x149bf0"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}……鈴木さん。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_041_1d5f58",
+   "addr": "0x1d5f58",
+   "ptr": [
+    "0x149bf4"
+   ],
+   "box": "story",
+   "speaker": "鈴木俊男",
+   "max": 0,
+   "jp": "【鈴木俊男】{nl}…………！？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_042_1d5f74",
+   "addr": "0x1d5f74",
+   "ptr": [
+    "0x149bf8"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}何かご存知なら、{nl}包み隠さず話したほうがいい。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_043_1d5fb0",
+   "addr": "0x1d5fb0",
+   "ptr": [
+    "0x149bfc"
+   ],
+   "box": "story",
+   "speaker": "鈴木俊男",
+   "max": 0,
+   "jp": "【鈴木俊男】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_044_1d5fd0",
+   "addr": "0x1d5fd0",
+   "ptr": [
+    "0x149c00"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "……わかりました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_045_1d5fe4",
+   "addr": "0x1d5fe4",
+   "ptr": [
+    "0x149c04"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}どういうことなんだ、鈴木さん。{nl}あんたいったい…！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_046_1d6024",
+   "addr": "0x1d6024",
+   "ptr": [
+    "0x149c08"
+   ],
+   "box": "story",
+   "speaker": "鈴木俊男",
+   "max": 0,
+   "jp": "【鈴木俊男】{nl}……私が手紙を出しました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_047_1d604c",
+   "addr": "0x1d604c",
+   "ptr": [
+    "0x149c0c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}！！！！！！！！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_048_1d606c",
+   "addr": "0x1d606c",
+   "ptr": [
+    "0x149c10"
+   ],
+   "box": "story",
+   "speaker": "鈴木俊男",
+   "max": 0,
+   "jp": "【鈴木俊男】{nl}……本来届ける招待状と{nl}脅迫状を入れ替えて…。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_049_1d60a8",
+   "addr": "0x1d60a8",
+   "ptr": [
+    "0x149c14"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "安岡八段のお嬢さんを{nl}置き去りにすることは簡単でした。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_050_1d60e0",
+   "addr": "0x1d60e0",
+   "ptr": [
+    "0x149c18"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_051_1d6100",
+   "addr": "0x1d6100",
+   "ptr": [
+    "0x149c1c"
+   ],
+   "box": "story",
+   "speaker": "鈴木俊男",
+   "max": 0,
+   "jp": "【鈴木俊男】{nl}安岡八段が出かけられた後、{nl}私の妻がご自宅まで車で迎えに{nl}行きました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_052_1d6154",
+   "addr": "0x1d6154",
+   "ptr": [
+    "0x149c20"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "妻はここで食事の支度を{nl}することになってましたので、{nl}一緒に行かないかと誘ったんです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_053_1d61ac",
+   "addr": "0x1d61ac",
+   "ptr": [
+    "0x149c24"
+   ],
+   "box": "story",
+   "speaker": "鈴木俊男",
+   "max": 0,
+   "jp": "【鈴木俊男】{nl}奥様と妻は面識があったので、{nl}その提案は{nl}すんなり受け入れられました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_054_1d6200",
+   "addr": "0x1d6200",
+   "ptr": [
+    "0x149c28"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_055_1d6220",
+   "addr": "0x1d6220",
+   "ptr": [
+    "0x149c2c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "そうだ……そうだった…。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_056_1d623c",
+   "addr": "0x1d623c",
+   "ptr": [
+    "0x149c30"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "出かける前にお茶を飲んで…。{nl}そのお茶を飲んだら眠くなって…。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_057_1d627c",
+   "addr": "0x1d627c",
+   "ptr": [
+    "0x149c34"
+   ],
+   "box": "story",
+   "speaker": "鈴木俊男",
+   "max": 0,
+   "jp": "【鈴木俊男】{nl}奥様に気づかれずに紫音さんに{nl}睡眠薬入りのお茶を飲ませました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_058_1d62c8",
+   "addr": "0x1d62c8",
+   "ptr": [
+    "0x149c38"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "薬のせいで紫音さんは{nl}ぐっすり眠ったそうです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_059_1d62f8",
+   "addr": "0x1d62f8",
+   "ptr": [
+    "0x149c3c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}……そうか。{nl}頭がボンヤリしてたのは{nl}薬のせいだったんだ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_060_1d6340",
+   "addr": "0x1d6340",
+   "ptr": [
+    "0x149c40"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "やっぱり、車で来たんだ……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_061_1d6360",
+   "addr": "0x1d6360",
+   "ptr": [
+    "0x149c44"
+   ],
+   "box": "story",
+   "speaker": "鈴木俊男",
+   "max": 0,
+   "jp": "【鈴木俊男】{nl}ここへ着いた妻は、自分が{nl}見ているから大丈夫だと言って{nl}眠っている紫音さんを置いて{nl}奥様に帰るように勧めました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_062_1d63dc",
+   "addr": "0x1d63dc",
+   "ptr": [
+    "0x149c48"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "もちろん、眠ったままの娘を{nl}人任せにして置いていくことに{nl}奥様は相当躊躇われたそうです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_063_1d6434",
+   "addr": "0x1d6434",
+   "ptr": [
+    "0x149c4c"
+   ],
+   "box": "story",
+   "speaker": "鈴木俊男",
+   "max": 0,
+   "jp": "【鈴木俊男】{nl}しかし、{nl}奥様に帰っていただけなければ、{nl}この計画は失敗です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_064_1d6480",
+   "addr": "0x1d6480",
+   "ptr": [
+    "0x149c50"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "妻は躊躇される奥様にあれこれ{nl}理由をつけて強引に押し切って、{nl}不承不承ですが納得させました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_065_1d64dc",
+   "addr": "0x1d64dc",
+   "ptr": [
+    "0x149c54"
+   ],
+   "box": "story",
+   "speaker": "鈴木俊男",
+   "max": 0,
+   "jp": "【鈴木俊男】{nl}奥様は妻にくれぐれも娘を頼むと{nl}強く言い残されて、{nl}ここを離れたそうです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_066_1d6534",
+   "addr": "0x1d6534",
+   "ptr": [
+    "0x149c58"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "そして、{nl}奥様が完全に帰られたことと、{nl}紫音さんに目覚める{nl}様子がないことを確認し、{nl}妻はこの屋敷を出ました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_067_1d65a0",
+   "addr": "0x1d65a0",
+   "ptr": [
+    "0x149c5c"
+   ],
+   "box": "story",
+   "speaker": "鈴木俊男",
+   "max": 0,
+   "jp": "【鈴木俊男】{nl}娘を心配する母親の気持ちに{nl}どれだけ心が揺らごうとも、{nl}妻は私の指示を{nl}遂行してくれたのです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_068_1d660c",
+   "addr": "0x1d660c",
+   "ptr": [
+    "0x149c60"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "妻はじつによくやってくれました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_069_1d6630",
+   "addr": "0x1d6630",
+   "ptr": [
+    "0x149c64"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}……鈴木さん、あんた…。{nl}何故そんな真似を…。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_070_1d666c",
+   "addr": "0x1d666c",
+   "ptr": [
+    "0x149c68"
+   ],
+   "box": "story",
+   "speaker": "鈴木俊男",
+   "max": 0,
+   "jp": "【鈴木俊男】{nl}名人の催される大会に女流が{nl}出るなど許されるべきではない。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_071_1d66b4",
+   "addr": "0x1d66b4",
+   "ptr": [
+    "0x149c6c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "私はそう思っております。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_072_1d66d0",
+   "addr": "0x1d66d0",
+   "ptr": [
+    "0x149c70"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}………！！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_073_1d66e8",
+   "addr": "0x1d66e8",
+   "ptr": [
+    "0x149c74"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_074_1d6708",
+   "addr": "0x1d6708",
+   "ptr": [
+    "0x149c78"
+   ],
+   "box": "story",
+   "speaker": "鈴木俊男",
+   "max": 0,
+   "jp": "【鈴木俊男】{nl}女流である斉藤歩さん、{nl}二階堂沙織さんを{nl}動揺させるために{nl}手紙を出しました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_075_1d6764",
+   "addr": "0x1d6764",
+   "ptr": [
+    "0x149c7c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "そのために安岡八段の{nl}お嬢さんを利用いたしました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_076_1d6798",
+   "addr": "0x1d6798",
+   "ptr": [
+    "0x149c80"
+   ],
+   "box": "story",
+   "speaker": "鈴木俊男",
+   "max": 0,
+   "jp": "【鈴木俊男】{nl}久谷徹さんにまで出したのは、{nl}女流棋士に対する嫌がらせだと{nl}悟らせないためでした。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_077_1d67f8",
+   "addr": "0x1d67f8",
+   "ptr": [
+    "0x149c84"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "すべて私の一存です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_078_1d6810",
+   "addr": "0x1d6810",
+   "ptr": [
+    "0x149c88"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}………くっ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_079_1d682c",
+   "addr": "0x1d682c",
+   "ptr": [
+    "0x149c8c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}……お父さん…。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_080_1d684c",
+   "addr": "0x1d684c",
+   "ptr": [
+    "0x149c90"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "そんなに{nl}強く拳握りしめちゃ痛いよ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_081_1d6870",
+   "addr": "0x1d6870",
+   "ptr": [
+    "0x149c94"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "でもそれって…。{nl}あたしのために{nl}怒ってくれてるんだね。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_082_1d68a8",
+   "addr": "0x1d68a8",
+   "ptr": [
+    "0x149c98"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "お父さん……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_083_1d68b8",
+   "addr": "0x1d68b8",
+   "ptr": [
+    "0x149c9c"
+   ],
+   "box": "story",
+   "speaker": "鈴木俊男",
+   "max": 0,
+   "jp": "【鈴木俊男】{nl}私の進退は、{nl}羽仁名人にお預けいたします。{nl}どのようにもご処分下さい。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_084_1d690c",
+   "addr": "0x1d690c",
+   "ptr": [
+    "0x149ca0"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_085_1d692c",
+   "addr": "0x1d692c",
+   "ptr": [
+    "0x149ca4"
+   ],
+   "box": "story",
+   "speaker": "羽仁悟",
+   "max": 0,
+   "jp": "【羽仁悟】{nl}鈴木さん、{nl}理由はそれだけですか？{nl}本当に…………？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_086_1d696c",
+   "addr": "0x1d696c",
+   "ptr": [
+    "0x149ca8"
+   ],
+   "box": "story",
+   "speaker": "鈴木俊男",
+   "max": 0,
+   "jp": "【鈴木俊男】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_087_1d698c",
+   "addr": "0x1d698c",
+   "ptr": [
+    "0x149cac"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "それだけです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_088_1d699c",
+   "addr": "0x1d699c",
+   "ptr": [
+    "0x149cb0"
+   ],
+   "box": "story",
+   "speaker": "羽仁悟",
+   "max": 0,
+   "jp": "【羽仁悟】{nl}そう言い切るなら、{nl}それでかまわないんですけど。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_089_1d69d8",
+   "addr": "0x1d69d8",
+   "ptr": [
+    "0x149cb4"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "ただ、もし僕なら……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_090_1d69f0",
+   "addr": "0x1d69f0",
+   "ptr": [
+    "0x149cb8"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "こんなことをしたのは、{nl}どうしても勝たせたい人が{nl}いるからだって言うかも{nl}しれませんね。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_091_1d6a48",
+   "addr": "0x1d6a48",
+   "ptr": [
+    "0x149cbc"
+   ],
+   "box": "story",
+   "speaker": "鈴木俊男",
+   "max": 0,
+   "jp": "【鈴木俊男】{nl}くっ……！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_092_1d6a60",
+   "addr": "0x1d6a60",
+   "ptr": [
+    "0x149cc0"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}……鈴木さん……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_093_1d6a80",
+   "addr": "0x1d6a80",
+   "ptr": [
+    "0x149cc4"
+   ],
+   "box": "story",
+   "speaker": "羽仁悟",
+   "max": 0,
+   "jp": "【羽仁悟】{nl}身内がこの大会に出ていたのは、{nl}安岡先生だけじゃなかった。{nl}……のかも、知れません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_094_1d6ae0",
+   "addr": "0x1d6ae0",
+   "ptr": [
+    "0x149cc8"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}……っ！！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_095_1d6af8",
+   "addr": "0x1d6af8",
+   "ptr": [
+    "0x149ccc"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "もしかして、予選初日の夕方に、{nl}鈴木さんと青山さんが{nl}一緒にいたのは……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_096_1d6b44",
+   "addr": "0x1d6b44",
+   "ptr": [
+    "0x149cd0"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}あの時、ふたりで何か{nl}話し込んでる感じだった。{nl}鈴木さんは青山さんの{nl}お祖父さん？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_097_1d6ba4",
+   "addr": "0x1d6ba4",
+   "ptr": [
+    "0x149cd4"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "あたし、そんな気がする……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_098_1d6bc4",
+   "addr": "0x1d6bc4",
+   "ptr": [
+    "0x149cd8"
+   ],
+   "box": "story",
+   "speaker": "羽仁悟",
+   "max": 0,
+   "jp": "【羽仁悟】{nl}いや、それを追求するのは{nl}よしましょう。{nl}棋士たちはみんな真剣に{nl}戦っていたんだから。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_099_1d6c24",
+   "addr": "0x1d6c24",
+   "ptr": [
+    "0x149cdc"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "それでいいですね、安岡先生。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_100_1d6c44",
+   "addr": "0x1d6c44",
+   "ptr": [
+    "0x149ce0"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}……父親としては{nl}納得しかねますが…。{nl}この場は名人にお任せします。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_101_1d6c94",
+   "addr": "0x1d6c94",
+   "ptr": [
+    "0x149ce4"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "紫音、それでいいな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_102_1d6cac",
+   "addr": "0x1d6cac",
+   "ptr": [
+    "0x149ce8"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（こくっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_103_1d6cc4",
+   "addr": "0x1d6cc4",
+   "ptr": [
+    "0x149cec"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}……わかった。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_104_1d6ce0",
+   "addr": "0x1d6ce0",
+   "ptr": [
+    "0x149cf0"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "大会委員に不適切な人物を{nl}選んでしまったのは、{nl}俺の不徳の致すところだ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_105_1d6d28",
+   "addr": "0x1d6d28",
+   "ptr": [
+    "0x149cf4"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "すべての責任は、俺にある。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_106_1d6d44",
+   "addr": "0x1d6d44",
+   "ptr": [
+    "0x149cf8"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}………！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_107_1d6d5c",
+   "addr": "0x1d6d5c",
+   "ptr": [
+    "0x149cfc"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}申し訳なかった。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_108_1d6d7c",
+   "addr": "0x1d6d7c",
+   "ptr": [
+    "0x149d00"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}……あ、頭を上げて下さい、名人。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_109_1d6dac",
+   "addr": "0x1d6dac",
+   "ptr": [
+    "0x149d04"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（おろおろっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_110_1d6dc8",
+   "addr": "0x1d6dc8",
+   "ptr": [
+    "0x149d08"
+   ],
+   "box": "story",
+   "speaker": "羽仁悟",
+   "max": 0,
+   "jp": "【羽仁悟】{nl}実質的な被害はなかったわけだし、{nl}警察沙汰は避けるべきだと思うな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_111_1d6e18",
+   "addr": "0x1d6e18",
+   "ptr": [
+    "0x149d0c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "兄貴もそのつもりだろ？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_112_1d6e30",
+   "addr": "0x1d6e30",
+   "ptr": [
+    "0x149d10"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}………悟。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_113_1d6e48",
+   "addr": "0x1d6e48",
+   "ptr": [
+    "0x149d14"
+   ],
+   "box": "story",
+   "speaker": "羽仁悟",
+   "max": 0,
+   "jp": "【羽仁悟】{nl}二階堂さんには兄貴から{nl}上手く言えばいい。{nl}久谷さんには安岡先生が{nl}説明すればいい。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_114_1d6ea8",
+   "addr": "0x1d6ea8",
+   "ptr": [
+    "0x149d18"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "斉藤さんには…{nl}やっぱり兄貴が話せばいい。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_115_1d6ed4",
+   "addr": "0x1d6ed4",
+   "ptr": [
+    "0x149d1c"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_116_1d6ef4",
+   "addr": "0x1d6ef4",
+   "ptr": [
+    "0x149d20"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "……悟、口を挟みすぎだ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_117_1d6f10",
+   "addr": "0x1d6f10",
+   "ptr": [
+    "0x149d24"
+   ],
+   "box": "story",
+   "speaker": "羽仁悟",
+   "max": 0,
+   "jp": "【羽仁悟】{nl}はいはい、黙ってるよ。{nl}兄貴の意見を{nl}代弁しただけなのにな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_118_1d6f58",
+   "addr": "0x1d6f58",
+   "ptr": [
+    "0x149d28"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_119_1d6f78",
+   "addr": "0x1d6f78",
+   "ptr": [
+    "0x149d2c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "もう{nl}忘れます",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_120_1d6f88",
+   "addr": "0x1d6f88",
+   "ptr": [
+    "0x149d30"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『もう忘れます』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_121_1d6fa8",
+   "addr": "0x1d6fa8",
+   "ptr": [
+    "0x149d34"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}……そうだな。{nl}それがいい。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_122_1d6fd4",
+   "addr": "0x1d6fd4",
+   "ptr": [
+    "0x149d38"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（にこっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_123_1d6fec",
+   "addr": "0x1d6fec",
+   "ptr": [
+    "0x149d3c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "いつに{nl}なり{nl}ますか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_124_1d7004",
+   "addr": "0x1d7004",
+   "ptr": [
+    "0x149d40"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『いつになりますか？』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_125_1d7028",
+   "addr": "0x1d7028",
+   "ptr": [
+    "0x149d44"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}俺との対局か？{nl}本当はこのあと指せればと{nl}思ってたんだが…。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_126_1d7070",
+   "addr": "0x1d7070",
+   "ptr": [
+    "0x149d48"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "　{nl}大丈夫です",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_127_1d7080",
+   "addr": "0x1d7080",
+   "ptr": [
+    "0x149d4c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『大丈夫です』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_128_1d709c",
+   "addr": "0x1d709c",
+   "ptr": [
+    "0x149d50"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}それでかまわないんだな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_129_1d70c4",
+   "addr": "0x1d70c4",
+   "ptr": [
+    "0x149d54"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "よろしく{nl}お願い{nl}します",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_130_1d70dc",
+   "addr": "0x1d70dc",
+   "ptr": [
+    "0x149d58"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『よろしくお願いします』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_131_1d7104",
+   "addr": "0x1d7104",
+   "ptr": [
+    "0x149d5c"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}わかった。{nl}支度させよう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_132_1d712c",
+   "addr": "0x1d712c",
+   "ptr": [
+    "0x149d60"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（にこっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_133_1d7144",
+   "addr": "0x1d7144",
+   "ptr": [
+    "0x149d64"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}安岡さん、{nl}すまないが一緒にきてくれ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_134_1d7178",
+   "addr": "0x1d7178",
+   "ptr": [
+    "0x149d68"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "使いたい部屋があるんだ。{nl}案内するから、準備を頼む。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_135_1d71ac",
+   "addr": "0x1d71ac",
+   "ptr": [
+    "0x149d6c"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}わかりました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_136_1d71c8",
+   "addr": "0x1d71c8",
+   "ptr": [
+    "0x149d70"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "鈴木さん、あんたも手伝ってくれ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_137_1d71ec",
+   "addr": "0x1d71ec",
+   "ptr": [
+    "0x149d74"
+   ],
+   "box": "story",
+   "speaker": "鈴木俊男",
+   "max": 0,
+   "jp": "【鈴木俊男】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_138_1d720c",
+   "addr": "0x1d720c",
+   "ptr": [
+    "0x149d78"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "……はい。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_139_1d7218",
+   "addr": "0x1d7218",
+   "ptr": [
+    "0x149d7c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "羽仁名人たちは対局の準備のため、{nl}部屋から出ていった。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_140_1d7250",
+   "addr": "0x1d7250",
+   "ptr": [
+    "0x149d80"
+   ],
+   "box": "story",
+   "speaker": "羽仁悟",
+   "max": 0,
+   "jp": "【羽仁悟】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_141_1d726c",
+   "addr": "0x1d726c",
+   "ptr": [
+    "0x149d84"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "どうか{nl}したん{nl}ですか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_142_1d7284",
+   "addr": "0x1d7284",
+   "ptr": [
+    "0x149d88"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『どうかしたんですか？』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_143_1d72ac",
+   "addr": "0x1d72ac",
+   "ptr": [
+    "0x149d8c"
+   ],
+   "box": "story",
+   "speaker": "羽仁悟",
+   "max": 0,
+   "jp": "【羽仁悟】{nl}兄貴らしくないな…と思って。{nl}鈴木さんのわだかまりを{nl}見抜けないわけないのに。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_144_1d7304",
+   "addr": "0x1d7304",
+   "ptr": [
+    "0x149d90"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "招待状の配達もこの屋敷の手配も{nl}任せて、この不始末だ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_145_1d733c",
+   "addr": "0x1d733c",
+   "ptr": [
+    "0x149d94"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "兄貴は鈴木さんの{nl}何を信頼したんだろう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_146_1d7364",
+   "addr": "0x1d7364",
+   "ptr": [
+    "0x149d98"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_147_1d7384",
+   "addr": "0x1d7384",
+   "ptr": [
+    "0x149d9c"
+   ],
+   "box": "story",
+   "speaker": "羽仁悟",
+   "max": 0,
+   "jp": "【羽仁悟】{nl}――――ああ、そうか。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_148_1d73a8",
+   "addr": "0x1d73a8",
+   "ptr": [
+    "0x149da0"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "女流を快く思わない存在に結果を{nl}見せて思い知らせたかったのかな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_149_1d73e8",
+   "addr": "0x1d73e8",
+   "ptr": [
+    "0x149da4"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "兄貴は君たち女流棋士の力を{nl}買ってるし。{nl}心ない嫌がらせくらいで{nl}君たちは揺るがないと{nl}確信していた。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_150_1d744c",
+   "addr": "0x1d744c",
+   "ptr": [
+    "0x149dac"
+   ],
+   "box": "story",
+   "speaker": "羽仁悟",
+   "max": 0,
+   "jp": "【羽仁悟】{nl}だから、{nl}鈴木さんの暴挙もあえて見逃した。{nl}そう考えれば、つじつまは合うか。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_151_1d74a4",
+   "addr": "0x1d74a4",
+   "ptr": [
+    "0x149db0"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "――――兄貴も人が悪い。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_152_1d74c0",
+   "addr": "0x1d74c0",
+   "ptr": [
+    "0x149db4"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_153_1d74e0",
+   "addr": "0x1d74e0",
+   "ptr": [
+    "0x149db8"
+   ],
+   "box": "story",
+   "speaker": "羽仁悟",
+   "max": 0,
+   "jp": "【羽仁悟】{nl}おっと…これは紫音さんには{nl}関係ない話でした。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_154_1d751c",
+   "addr": "0x1d751c",
+   "ptr": [
+    "0x149dbc"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "謎はすべて解けて、{nl}あとは兄貴との対局だけですね。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_155_1d7550",
+   "addr": "0x1d7550",
+   "ptr": [
+    "0x149dc0"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "時間までのんびりしてると{nl}いいですよ。{nl}邪魔者は退散しますから。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_156_1d7590",
+   "addr": "0x1d7590",
+   "ptr": [
+    "0x149dc4"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "悟も部屋から出ていった。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_157_1d75ac",
+   "addr": "0x1d75ac",
+   "ptr": [
+    "0x149dc8"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_158_1d75cc",
+   "addr": "0x1d75cc",
+   "ptr": [
+    "0x149dcc"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "いろんなことがわかった。{nl}もう何も気にしない。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_159_1d75fc",
+   "addr": "0x1d75fc",
+   "ptr": [
+    "0x149dd0"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "願ってもいないチャンスだ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_160_1d7618",
+   "addr": "0x1d7618",
+   "ptr": [
+    "0x149dd4"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}羽仁名人との対局――。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_161_1d763c",
+   "addr": "0x1d763c",
+   "ptr": [
+    "0x149dd8"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "あたしはどこまでやれるだろう。{nl}ううん、{nl}やれるところまでやるだけ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_162_1d7680",
+   "addr": "0x1d7680",
+   "ptr": [
+    "0x149ddc"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "頑張る…！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_163_1d768c",
+   "addr": "0x1d768c",
+   "ptr": [
+    "0x149de0"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}この場所は……。{nl}このお屋敷に来て{nl}初めて指した部屋だ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_164_1d76d0",
+   "addr": "0x1d76d0",
+   "ptr": [
+    "0x149de4"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "あの時の相手は、沙織さん。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_165_1d76ec",
+   "addr": "0x1d76ec",
+   "ptr": [
+    "0x149de8"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "最後に指すのは、羽仁名人。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_166_1d7708",
+   "addr": "0x1d7708",
+   "ptr": [
+    "0x149dec"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_167_1d7728",
+   "addr": "0x1d7728",
+   "ptr": [
+    "0x149df0"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "なにも恐れる必要は、ない。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_168_1d7744",
+   "addr": "0x1d7744",
+   "ptr": [
+    "0x149df4"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "手の震えは…止まった。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_169_1d775c",
+   "addr": "0x1d775c",
+   "ptr": [
+    "0x149df8"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "障子がそっと開き、{nl}羽仁名人が現れた。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_170_1d7784",
+   "addr": "0x1d7784",
+   "ptr": [
+    "0x149dfc"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}……立てつづけの対局になって{nl}悪いな。{nl}しっかり指せそうか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_171_1d77cc",
+   "addr": "0x1d77cc",
+   "ptr": [
+    "0x149e00"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（にこっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_172_1d77e4",
+   "addr": "0x1d77e4",
+   "ptr": [
+    "0x149e04"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}優勝決定戦を終えたばかりだと{nl}言うのに、素晴らしい回復力だ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_173_1d7830",
+   "addr": "0x1d7830",
+   "ptr": [
+    "0x149e08"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "……俺も、{nl}うかうかしてられないな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_174_1d7854",
+   "addr": "0x1d7854",
+   "ptr": [
+    "0x149e0c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_175_1d7874",
+   "addr": "0x1d7874",
+   "ptr": [
+    "0x149e10"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}では…始めようか。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_176_1d7894",
+   "addr": "0x1d7894",
+   "ptr": [
+    "0x149e14"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "よろしく{nl}お願い{nl}します",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_177_1d78ac",
+   "addr": "0x1d78ac",
+   "ptr": [
+    "0x149e18"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『よろしくお願いします』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_178_1d78d4",
+   "addr": "0x1d78d4",
+   "ptr": [
+    "0x149e24"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}………フウ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_179_1d78f0",
+   "addr": "0x1d78f0",
+   "ptr": [
+    "0x149e28"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "まいったな、これは。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_180_1d7908",
+   "addr": "0x1d7908",
+   "ptr": [
+    "0x149e2c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}…………？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_181_1d7920",
+   "addr": "0x1d7920",
+   "ptr": [
+    "0x149e30"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}俺が思うよりずっと、{nl}後ろから来る足音は{nl}近づいていたってわけだ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_182_1d7970",
+   "addr": "0x1d7970",
+   "ptr": [
+    "0x149e34"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "こいつは、全力でもって{nl}振り払わなければいけない。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_183_1d79a4",
+   "addr": "0x1d79a4",
+   "ptr": [
+    "0x149e38"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "……ふっ、楽しくなりそうだ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_184_1d79c4",
+   "addr": "0x1d79c4",
+   "ptr": [
+    "0x149e3c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_185_1d79e4",
+   "addr": "0x1d79e4",
+   "ptr": [
+    "0x149e40"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}……久しぶりに、{nl}身が引き締まる思いだった。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_186_1d7a20",
+   "addr": "0x1d7a20",
+   "ptr": [
+    "0x149e44"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "ありがとう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_187_1d7a30",
+   "addr": "0x1d7a30",
+   "ptr": [
+    "0x149e48"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "そう言い残し、{nl}名人は部屋を出た。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_188_1d7a54",
+   "addr": "0x1d7a54",
+   "ptr": [
+    "0x149e4c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}勝った……？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_189_1d7a70",
+   "addr": "0x1d7a70",
+   "ptr": [
+    "0x149e50"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "あたし…勝ったの？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_190_1d7a84",
+   "addr": "0x1d7a84",
+   "ptr": [
+    "0x149e54"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "羽仁名人に……？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_191_1d7a98",
+   "addr": "0x1d7a98",
+   "ptr": [
+    "0x149e58"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}紫音………。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_192_1d7ab4",
+   "addr": "0x1d7ab4",
+   "ptr": [
+    "0x149e5c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}お父さん………。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_193_1d7ad4",
+   "addr": "0x1d7ad4",
+   "ptr": [
+    "0x149e60"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}頑張ったな、紫音。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_194_1d7af4",
+   "addr": "0x1d7af4",
+   "ptr": [
+    "0x149e64"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "自分の将棋を指したな。{nl}名人相手に一歩も引かずに。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_195_1d7b28",
+   "addr": "0x1d7b28",
+   "ptr": [
+    "0x149e68"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "ほんとに{nl}勝ったの？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_196_1d7b3c",
+   "addr": "0x1d7b3c",
+   "ptr": [
+    "0x149e6c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『ほんとに勝ったの？』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_197_1d7b60",
+   "addr": "0x1d7b60",
+   "ptr": [
+    "0x149e70"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}夢じゃないぞ。{nl}お前はいまここで勝ったんだ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_198_1d7b9c",
+   "addr": "0x1d7b9c",
+   "ptr": [
+    "0x149e74"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "羽仁名人に勝てたんだ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_199_1d7bb4",
+   "addr": "0x1d7bb4",
+   "ptr": [
+    "0x149e78"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_200_1d7bd4",
+   "addr": "0x1d7bd4",
+   "ptr": [
+    "0x149e7c"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}おめでとう、紫音。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_201_1d7bf4",
+   "addr": "0x1d7bf4",
+   "ptr": [
+    "0x149e80"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（にこっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_202_1d7c0c",
+   "addr": "0x1d7c0c",
+   "ptr": [
+    "0x149e84"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "お父さんの{nl}おかげだよ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_203_1d7c24",
+   "addr": "0x1d7c24",
+   "ptr": [
+    "0x149e88"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『お父さんのおかげだよ』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_204_1d7c4c",
+   "addr": "0x1d7c4c",
+   "ptr": [
+    "0x149e8c"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}………紫音。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_205_1d7c68",
+   "addr": "0x1d7c68",
+   "ptr": [
+    "0x149e90"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "そばに{nl}いてくれて{nl}ありがとう",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_206_1d7c88",
+   "addr": "0x1d7c88",
+   "ptr": [
+    "0x149e94"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『そばにいてくれてありがとう』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_207_1d7cb4",
+   "addr": "0x1d7cb4",
+   "ptr": [
+    "0x149e98"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}親として当然だ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_208_1d7cd4",
+   "addr": "0x1d7cd4",
+   "ptr": [
+    "0x149e9c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "ま、バカがつく父親だけどな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_209_1d7cf4",
+   "addr": "0x1d7cf4",
+   "ptr": [
+    "0x149ea0"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "ははははっ！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_210_1d7d04",
+   "addr": "0x1d7d04",
+   "ptr": [
+    "0x149ea4"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（くすくす）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_211_1d7d20",
+   "addr": "0x1d7d20",
+   "ptr": [
+    "0x149ea8"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}今回はいろいろ迷惑かけて{nl}すまなかったな。{nl}悟のことや……鈴木さんのことで。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_212_1d7d78",
+   "addr": "0x1d7d78",
+   "ptr": [
+    "0x149eac"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（ふるふる）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_213_1d7d94",
+   "addr": "0x1d7d94",
+   "ptr": [
+    "0x149eb0"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "楽しかった{nl}です",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_214_1d7da4",
+   "addr": "0x1d7da4",
+   "ptr": [
+    "0x149eb4"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『楽しかったです』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_215_1d7dc4",
+   "addr": "0x1d7dc4",
+   "ptr": [
+    "0x149eb8"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}………そうか。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_216_1d7de0",
+   "addr": "0x1d7de0",
+   "ptr": [
+    "0x149ebc"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（にこっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_217_1d7df8",
+   "addr": "0x1d7df8",
+   "ptr": [
+    "0x149ec0"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}俺も十分楽しませてもらった。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_218_1d7e24",
+   "addr": "0x1d7e24",
+   "ptr": [
+    "0x149ec4"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "ありがとう{nl}ござい{nl}ました",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_219_1d7e40",
+   "addr": "0x1d7e40",
+   "ptr": [
+    "0x149ec8"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『ありがとうございました』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_220_1d7e68",
+   "addr": "0x1d7e68",
+   "ptr": [
+    "0x149ecc"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}……気をつけて帰れよ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_221_1d7e8c",
+   "addr": "0x1d7e8c",
+   "ptr": [
+    "0x149ed0"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "　{nl}　はい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_222_1d7e98",
+   "addr": "0x1d7e98",
+   "ptr": [
+    "0x149ed4"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『はい』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_223_1d7eb0",
+   "addr": "0x1d7eb0",
+   "ptr": [
+    "0x149ed8"
+   ],
+   "box": "story",
+   "speaker": "羽仁名人",
+   "max": 0,
+   "jp": "【羽仁名人】{nl}それじゃあ、またな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_224_1d7ed4",
+   "addr": "0x1d7ed4",
+   "ptr": [
+    "0x149edc"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "ああ、今度クッキーを{nl}ご馳走してくれ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_225_1d7efc",
+   "addr": "0x1d7efc",
+   "ptr": [
+    "0x149ee0"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（にこっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_226_1d7f14",
+   "addr": "0x1d7f14",
+   "ptr": [
+    "0x149ee4"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}……ほんとに全部終わった。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_227_1d7f3c",
+   "addr": "0x1d7f3c",
+   "ptr": [
+    "0x149ee8"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "あたし、優勝したんだ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_228_1d7f54",
+   "addr": "0x1d7f54",
+   "ptr": [
+    "0x149eec"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}――待たせたな、紫音。{nl}俺に任された仕事は片付いたぞ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_229_1d7f98",
+   "addr": "0x1d7f98",
+   "ptr": [
+    "0x149ef0"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "あとはお前と家に帰るだけだ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_230_1d7fb8",
+   "addr": "0x1d7fb8",
+   "ptr": [
+    "0x149ef4"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（にこっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_231_1d7fd0",
+   "addr": "0x1d7fd0",
+   "ptr": [
+    "0x149ef8"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}色々あったが……。{nl}本当に、本当によく頑張ったな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_232_1d8010",
+   "addr": "0x1d8010",
+   "ptr": [
+    "0x149efc"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "本当に強くなった。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_233_1d8024",
+   "addr": "0x1d8024",
+   "ptr": [
+    "0x149f00"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "お前は俺の自慢の娘だ、紫音。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_234_1d8044",
+   "addr": "0x1d8044",
+   "ptr": [
+    "0x149f04"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（にこっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_235_1d805c",
+   "addr": "0x1d805c",
+   "ptr": [
+    "0x149f08"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "自慢の{nl}お父さん{nl}です",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_236_1d8074",
+   "addr": "0x1d8074",
+   "ptr": [
+    "0x149f0c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『自慢のお父さんです』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_237_1d8098",
+   "addr": "0x1d8098",
+   "ptr": [
+    "0x149f10"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}……泣かせることを言うな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_238_1d80c0",
+   "addr": "0x1d80c0",
+   "ptr": [
+    "0x149f14"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（くすくす）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_239_1d80dc",
+   "addr": "0x1d80dc",
+   "ptr": [
+    "0x149f18"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}さあ、帰るぞ！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_240_1d80f8",
+   "addr": "0x1d80f8",
+   "ptr": [
+    "0x149f1c"
+   ],
+   "box": "story",
+   "speaker": "安岡幸子",
+   "max": 0,
+   "jp": "【安岡幸子】{nl}――おかえりなさい、紫音。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_241_1d8120",
+   "addr": "0x1d8120",
+   "ptr": [
+    "0x149f20"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "　{nl}ただいま！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_242_1d8130",
+   "addr": "0x1d8130",
+   "ptr": [
+    "0x149f24"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『ただいま！』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_243_1d814c",
+   "addr": "0x1d814c",
+   "ptr": [
+    "0x149f28"
+   ],
+   "box": "story",
+   "speaker": "安岡幸子",
+   "max": 0,
+   "jp": "【安岡幸子】{nl}それから、優勝おめでとう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_244_1d8174",
+   "addr": "0x1d8174",
+   "ptr": [
+    "0x149f2c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（にこっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_245_1d818c",
+   "addr": "0x1d818c",
+   "ptr": [
+    "0x149f30"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}おい、母さん。話は後だ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_246_1d81b4",
+   "addr": "0x1d81b4",
+   "ptr": [
+    "0x149f34"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "まずはゆっくり風呂に入らせて…。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_247_1d81d8",
+   "addr": "0x1d81d8",
+   "ptr": [
+    "0x149f38"
+   ],
+   "box": "story",
+   "speaker": "安岡幸子",
+   "max": 0,
+   "jp": "【安岡幸子】{nl}はいはい、あなたは黙ってて。{nl}そんなことわかってます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_248_1d821c",
+   "addr": "0x1d821c",
+   "ptr": [
+    "0x149f3c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "まずあなたはご自分の荷物を{nl}部屋に置いてきて下さい。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_249_1d8250",
+   "addr": "0x1d8250",
+   "ptr": [
+    "0x149f40"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "すべてはそこからです。{nl}さあ、早く行って。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_250_1d827c",
+   "addr": "0x1d827c",
+   "ptr": [
+    "0x149f44"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}……わかったよ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_251_1d829c",
+   "addr": "0x1d829c",
+   "ptr": [
+    "0x149f48"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（くすくす）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_252_1d82b8",
+   "addr": "0x1d82b8",
+   "ptr": [
+    "0x149f4c"
+   ],
+   "box": "story",
+   "speaker": "安岡幸子",
+   "max": 0,
+   "jp": "【安岡幸子】{nl}もう紫音が優勝したからって、{nl}お父さんまで{nl}はしゃぐことないのにね。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_253_1d8308",
+   "addr": "0x1d8308",
+   "ptr": [
+    "0x149f50"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "でも、{nl}あの人らしくて笑えちゃうわね。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_254_1d8330",
+   "addr": "0x1d8330",
+   "ptr": [
+    "0x149f54"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "自慢の{nl}お父さん{nl}です",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_255_1d8348",
+   "addr": "0x1d8348",
+   "ptr": [
+    "0x149f58"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『自慢のお父さんです』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_256_1d836c",
+   "addr": "0x1d836c",
+   "ptr": [
+    "0x149f5c"
+   ],
+   "box": "story",
+   "speaker": "安岡幸子",
+   "max": 0,
+   "jp": "【安岡幸子】{nl}あらあら、{nl}お父さんが見たら泣くわね。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_257_1d83a0",
+   "addr": "0x1d83a0",
+   "ptr": [
+    "0x149f60"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "もう{nl}泣きました",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_258_1d83b0",
+   "addr": "0x1d83b0",
+   "ptr": [
+    "0x149f64"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『もう泣きました』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_259_1d83d0",
+   "addr": "0x1d83d0",
+   "ptr": [
+    "0x149f68"
+   ],
+   "box": "story",
+   "speaker": "安岡幸子",
+   "max": 0,
+   "jp": "【安岡幸子】{nl}やあね、もう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_260_1d83ec",
+   "addr": "0x1d83ec",
+   "ptr": [
+    "0x149f6c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（にこっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_261_1d8404",
+   "addr": "0x1d8404",
+   "ptr": [
+    "0x149f70"
+   ],
+   "box": "story",
+   "speaker": "安岡幸子",
+   "max": 0,
+   "jp": "【安岡幸子】{nl}――紫音。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_262_1d841c",
+   "addr": "0x1d841c",
+   "ptr": [
+    "0x149f74"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}…………？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_263_1d8434",
+   "addr": "0x1d8434",
+   "ptr": [
+    "0x149f78"
+   ],
+   "box": "story",
+   "speaker": "安岡幸子",
+   "max": 0,
+   "jp": "【安岡幸子】{nl}本当に大変だったわね。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_264_1d8458",
+   "addr": "0x1d8458",
+   "ptr": [
+    "0x149f7c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "でも、そんな中で優勝したのよね。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_265_1d847c",
+   "addr": "0x1d847c",
+   "ptr": [
+    "0x149f80"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_266_1d849c",
+   "addr": "0x1d849c",
+   "ptr": [
+    "0x149f84"
+   ],
+   "box": "story",
+   "speaker": "安岡幸子",
+   "max": 0,
+   "jp": "【安岡幸子】{nl}紫音が誰と戦おうが、{nl}それがどんな結果だろうが、{nl}それはいいの。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_267_1d84e8",
+   "addr": "0x1d84e8",
+   "ptr": [
+    "0x149f88"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "あなたが満足できれば、{nl}それが一番だって思う。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_268_1d8518",
+   "addr": "0x1d8518",
+   "ptr": [
+    "0x149f8c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}お母さん……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_269_1d8534",
+   "addr": "0x1d8534",
+   "ptr": [
+    "0x149f90"
+   ],
+   "box": "story",
+   "speaker": "安岡幸子",
+   "max": 0,
+   "jp": "【安岡幸子】{nl}あなたは将棋が好きなのよね。{nl}本当にただそれだけ…。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_270_1d8578",
+   "addr": "0x1d8578",
+   "ptr": [
+    "0x149f94"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（にこっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_271_1d8590",
+   "addr": "0x1d8590",
+   "ptr": [
+    "0x149f98"
+   ],
+   "box": "story",
+   "speaker": "安岡幸子",
+   "max": 0,
+   "jp": "【安岡幸子】{nl}お疲れさま、紫音。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_272_1d85b0",
+   "addr": "0x1d85b0",
+   "ptr": [
+    "0x149f9c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "そして、優勝おめでとう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_273_1d85cc",
+   "addr": "0x1d85cc",
+   "ptr": [
+    "0x149fa0"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "　{nl}はい！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_274_1d85d8",
+   "addr": "0x1d85d8",
+   "ptr": [
+    "0x149fa4"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『はい！』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_275_1d85f0",
+   "addr": "0x1d85f0",
+   "ptr": [
+    "0x149fa8"
+   ],
+   "box": "story",
+   "speaker": "安岡幸子",
+   "max": 0,
+   "jp": "【安岡幸子】{nl}あたしとお父さんからの{nl}優勝のご褒美。{nl}あなたの部屋に置いてあるわ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_276_1d8640",
+   "addr": "0x1d8640",
+   "ptr": [
+    "0x149fac"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}！！！！！！！！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_277_1d8660",
+   "addr": "0x1d8660",
+   "ptr": [
+    "0x149fb0"
+   ],
+   "box": "story",
+   "speaker": "安岡幸子",
+   "max": 0,
+   "jp": "【安岡幸子】{nl}見てらっしゃい。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_278_1d8680",
+   "addr": "0x1d8680",
+   "ptr": [
+    "0x149fb4"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "お母さん{nl}ありが{nl}とう！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_279_1d8698",
+   "addr": "0x1d8698",
+   "ptr": [
+    "0x149fb8"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『お母さん、ありがとう！』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_280_1d86c0",
+   "addr": "0x1d86c0",
+   "ptr": [
+    "0x149fbc"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}……ご褒美って…。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_281_1d86e0",
+   "addr": "0x1d86e0",
+   "ptr": [
+    "0x149fc0"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_282_1d86f4",
+   "addr": "0x1d86f4",
+   "ptr": [
+    "0x149fc4"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "………あ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_283_1d8700",
+   "addr": "0x1d8700",
+   "ptr": [
+    "0x149fc8"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "将棋の駒と……着物だ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_284_1d8718",
+   "addr": "0x1d8718",
+   "ptr": [
+    "0x149fcc"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "この駒、新しい。{nl}これって……！！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_285_1d873c",
+   "addr": "0x1d873c",
+   "ptr": [
+    "0x149fd0"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "決勝進出が決まった夜、{nl}部屋にあった……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch10_286_1d8768",
+   "addr": "0x1d8768",
+   "ptr": [
+    "0x149fd4"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

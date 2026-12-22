@@ -1,0 +1,482 @@
+{
+ "region": "ui",
+ "range": "0x158b8c..0x15bcc7",
+ "entries": [
+  {
+   "id": "ui_158b8c",
+   "addr": "0x158b8c",
+   "ptr": [
+    "0x01630c"
+   ],
+   "box": "ui_prompt",
+   "speaker": "",
+   "max": 0,
+   "jp": "挑戦する{nl}コ｜スを{nl}選んで{nl}ください",
+   "en": "",
+   "status": "todo",
+   "notes": "Course selection prompt"
+  },
+  {
+   "id": "ui_158d84",
+   "addr": "0x158d84",
+   "ptr": [
+    "0x0184e0"
+   ],
+   "box": "ui_save",
+   "speaker": "",
+   "max": 0,
+   "jp": "　データを読め{nl}ませんでした。{nl}　電源を切って{nl}カードを差し込み直して下さい。",
+   "en": "",
+   "status": "todo",
+   "notes": "Save read error (leading fullwidth space)"
+  },
+  {
+   "id": "ui_158dd0",
+   "addr": "0x158dd0",
+   "ptr": [
+    "0x0184e4"
+   ],
+   "box": "ui_save",
+   "speaker": "",
+   "max": 0,
+   "jp": "　データを書け{nl}ませんでした。{nl}　電源を切って{nl}カードを差し込み直して下さい。",
+   "en": "",
+   "status": "todo",
+   "notes": "Save write error (leading fullwidth space)"
+  },
+  {
+   "id": "ui_158e1c",
+   "addr": "0x158e1c",
+   "ptr": [
+    "0x0184e8"
+   ],
+   "box": "ui_save",
+   "speaker": "",
+   "max": 0,
+   "jp": "　{nl}　データが壊れ{nl}ていますので、{nl}削除しました。",
+   "en": "",
+   "status": "todo",
+   "notes": "Corrupted save deleted message"
+  },
+  {
+   "id": "ui_1590a4",
+   "addr": "0x1590a4",
+   "ptr": [
+    "0x01afc4"
+   ],
+   "box": "ui_save",
+   "speaker": "",
+   "max": 0,
+   "jp": "デ｜タを{nl}消去しますよろしい{nl}ですか？",
+   "en": "",
+   "status": "todo",
+   "notes": "Delete save confirmation 1"
+  },
+  {
+   "id": "ui_1590d4",
+   "addr": "0x1590d4",
+   "ptr": [
+    "0x01afd0"
+   ],
+   "box": "ui_save",
+   "speaker": "",
+   "max": 0,
+   "jp": "本当に{nl}よろしい{nl}ですか？",
+   "en": "",
+   "status": "todo",
+   "notes": "Delete save confirmation 2"
+  },
+  {
+   "id": "ui_1590f8",
+   "addr": "0x1590f8",
+   "ptr": [
+    "0x01afdc"
+   ],
+   "box": "ui_save",
+   "speaker": "",
+   "max": 0,
+   "jp": "デ｜タを{nl}消去{nl}しました",
+   "en": "",
+   "status": "todo",
+   "notes": "Delete save complete"
+  },
+  {
+   "id": "ui_1595b0",
+   "addr": "0x1595b0",
+   "ptr": [
+    "0x01d79c"
+   ],
+   "box": "ui_turn",
+   "speaker": "",
+   "max": 0,
+   "jp": "歩・が０枚あなたの{nl}先番で{nl}お願い{nl}します",
+   "en": "",
+   "status": "todo",
+   "notes": "Furigoma result: 0 pawns, player first (check digit slot ０)"
+  },
+  {
+   "id": "ui_1595d8",
+   "addr": "0x1595d8",
+   "ptr": [
+    "0x01d7a0"
+   ],
+   "box": "ui_turn",
+   "speaker": "",
+   "max": 0,
+   "jp": "と・が０枚相手の{nl}先番で{nl}お願い{nl}します",
+   "en": "",
+   "status": "todo",
+   "notes": "Furigoma result: 0 tokin, opponent first (check digit slot ０)"
+  },
+  {
+   "id": "ui_159600",
+   "addr": "0x159600",
+   "ptr": [
+    "0x01d7a4"
+   ],
+   "box": "ui_turn",
+   "speaker": "",
+   "max": 0,
+   "jp": "歩・が０枚相手の{nl}先番で{nl}お願い{nl}します",
+   "en": "",
+   "status": "todo",
+   "notes": "Furigoma result: 0 pawns, opponent first (check digit slot ０)"
+  },
+  {
+   "id": "ui_159628",
+   "addr": "0x159628",
+   "ptr": [
+    "0x01d7a8"
+   ],
+   "box": "ui_turn",
+   "speaker": "",
+   "max": 0,
+   "jp": "と・が０枚あなたの{nl}先番で{nl}お願い{nl}します",
+   "en": "",
+   "status": "todo",
+   "notes": "Furigoma result: 0 tokin, player first (check digit slot ０)"
+  },
+  {
+   "id": "ui_159664",
+   "addr": "0x159664",
+   "ptr": [
+    "0x01d800"
+   ],
+   "box": "ui_prompt",
+   "speaker": "",
+   "max": 0,
+   "jp": "将棋の{nl}強さを{nl}設定して{nl}ください",
+   "en": "",
+   "status": "todo",
+   "notes": "Set shogi strength prompt (copy 1)"
+  },
+  {
+   "id": "ui_159684",
+   "addr": "0x159684",
+   "ptr": [
+    "0x01d804"
+   ],
+   "box": "ui_result",
+   "speaker": "",
+   "max": 0,
+   "jp": "　{nl}詰みです",
+   "en": "",
+   "status": "todo",
+   "notes": "Checkmate"
+  },
+  {
+   "id": "ui_1596a0",
+   "addr": "0x1596a0",
+   "ptr": [
+    "0x01e798"
+   ],
+   "box": "ui_result",
+   "speaker": "",
+   "max": 0,
+   "jp": "　{nl}投了です",
+   "en": "",
+   "status": "todo",
+   "notes": "Resignation"
+  },
+  {
+   "id": "ui_159b24",
+   "addr": "0x159b24",
+   "ptr": [
+    "0x01f880"
+   ],
+   "box": "ui_result",
+   "speaker": "",
+   "max": 0,
+   "jp": "打ち歩{nl}詰めの{nl}反則手です",
+   "en": "",
+   "status": "todo",
+   "notes": "Illegal pawn-drop mate (uchifuzume)"
+  },
+  {
+   "id": "ui_159b40",
+   "addr": "0x159b40",
+   "ptr": [
+    "0x01f888"
+   ],
+   "box": "ui_result",
+   "speaker": "",
+   "max": 0,
+   "jp": "　{nl}千日手です",
+   "en": "",
+   "status": "todo",
+   "notes": "Repetition draw (sennichite)"
+  },
+  {
+   "id": "ui_15aea0",
+   "addr": "0x15aea0",
+   "ptr": [
+    "0x02178c"
+   ],
+   "box": "ui_result",
+   "speaker": "",
+   "max": 0,
+   "jp": "ありがとうござい{nl}ました",
+   "en": "",
+   "status": "todo",
+   "notes": "Thank you for the game"
+  },
+  {
+   "id": "ui_15aeb8",
+   "addr": "0x15aeb8",
+   "ptr": [
+    "0x021790"
+   ],
+   "box": "ui_result",
+   "speaker": "",
+   "max": 0,
+   "jp": "あなたの{nl}勝ちです",
+   "en": "",
+   "status": "todo",
+   "notes": "You win"
+  },
+  {
+   "id": "ui_15aecc",
+   "addr": "0x15aecc",
+   "ptr": [
+    "0x021794"
+   ],
+   "box": "ui_result",
+   "speaker": "",
+   "max": 0,
+   "jp": "　{nl}負けました",
+   "en": "",
+   "status": "todo",
+   "notes": "I lost / opponent resigns"
+  },
+  {
+   "id": "ui_15aedc",
+   "addr": "0x15aedc",
+   "ptr": [
+    "0x021798"
+   ],
+   "box": "ui_result",
+   "speaker": "",
+   "max": 0,
+   "jp": "あなたの{nl}負けです",
+   "en": "",
+   "status": "todo",
+   "notes": "You lose"
+  },
+  {
+   "id": "ui_15aef0",
+   "addr": "0x15aef0",
+   "ptr": [
+    "0x02179c"
+   ],
+   "box": "ui_result",
+   "speaker": "",
+   "max": 0,
+   "jp": "引き分け{nl}です",
+   "en": "",
+   "status": "todo",
+   "notes": "Draw"
+  },
+  {
+   "id": "ui_15b6a8",
+   "addr": "0x15b6a8",
+   "ptr": [
+    "0x0235a8"
+   ],
+   "box": "ui_result",
+   "speaker": "",
+   "max": 0,
+   "jp": "玉が{nl}取られます",
+   "en": "",
+   "status": "todo",
+   "notes": "King will be captured"
+  },
+  {
+   "id": "ui_15b6c0",
+   "addr": "0x15b6c0",
+   "ptr": [
+    "0x024bd0"
+   ],
+   "box": "ui_result",
+   "speaker": "",
+   "max": 0,
+   "jp": "　{nl}ありません",
+   "en": "",
+   "status": "todo",
+   "notes": "None / not available"
+  },
+  {
+   "id": "ui_15b6d0",
+   "addr": "0x15b6d0",
+   "ptr": [
+    "0x024be0"
+   ],
+   "box": "ui_turn",
+   "speaker": "",
+   "max": 0,
+   "jp": "先手{nl}%s",
+   "en": "",
+   "status": "todo",
+   "notes": "Sente player format (%s)"
+  },
+  {
+   "id": "ui_15b6d8",
+   "addr": "0x15b6d8",
+   "ptr": [
+    "0x024be4"
+   ],
+   "box": "ui_turn",
+   "speaker": "",
+   "max": 0,
+   "jp": "後手{nl}%s",
+   "en": "",
+   "status": "todo",
+   "notes": "Gote player format (%s)"
+  },
+  {
+   "id": "ui_15b6e0",
+   "addr": "0x15b6e0",
+   "ptr": [
+    "0x024be8"
+   ],
+   "box": "ui_turn",
+   "speaker": "",
+   "max": 0,
+   "jp": "下手{nl}%s",
+   "en": "",
+   "status": "todo",
+   "notes": "Shitate (handicap lower) format (%s)"
+  },
+  {
+   "id": "ui_15b6e8",
+   "addr": "0x15b6e8",
+   "ptr": [
+    "0x024bec"
+   ],
+   "box": "ui_turn",
+   "speaker": "",
+   "max": 0,
+   "jp": "上手{nl}%s",
+   "en": "",
+   "status": "todo",
+   "notes": "Uwate (handicap upper) format (%s)"
+  },
+  {
+   "id": "ui_15bc98",
+   "addr": "0x15bc98",
+   "ptr": [
+    "0x027c94"
+   ],
+   "box": "ui_prompt",
+   "speaker": "",
+   "max": 0,
+   "jp": "投了{nl}しますか？",
+   "en": "",
+   "status": "todo",
+   "notes": "Resign confirmation"
+  },
+  {
+   "id": "ui_15bca8",
+   "addr": "0x15bca8",
+   "ptr": [
+    "0x027ccc"
+   ],
+   "box": "ui_prompt",
+   "speaker": "",
+   "max": 0,
+   "jp": "将棋の{nl}強さを{nl}設定して{nl}ください",
+   "en": "",
+   "status": "todo",
+   "notes": "Set shogi strength prompt (copy 2)"
+  },
+  {
+   "id": "ui_data_150fc8",
+   "addr": "0x150fc8",
+   "ptr": [
+    "0x0294a4"
+   ],
+   "box": "kifu_table",
+   "speaker": "",
+   "max": 0,
+   "jp": "成  不成上引寄直打",
+   "en": "",
+   "status": "data",
+   "notes": "Kifu promotion/direction lookup string (code indexes +0/+8)"
+  },
+  {
+   "id": "ui_data_150fdc",
+   "addr": "0x150fdc",
+   "ptr": [
+    "0x029480"
+   ],
+   "box": "kifu_table",
+   "speaker": "",
+   "max": 0,
+   "jp": "１２３４５６７８９",
+   "en": "",
+   "status": "data",
+   "notes": "Kifu fullwidth file digits 1-9 (indexed by code)"
+  },
+  {
+   "id": "ui_data_150ff0",
+   "addr": "0x150ff0",
+   "ptr": [
+    "0x029484"
+   ],
+   "box": "kifu_table",
+   "speaker": "",
+   "max": 0,
+   "jp": "一二三四五六七八九",
+   "en": "",
+   "status": "data",
+   "notes": "Kifu kanji rank digits 1-9 (indexed by code)"
+  },
+  {
+   "id": "ui_data_151004",
+   "addr": "0x151004",
+   "ptr": [
+    "0x029498"
+   ],
+   "box": "kifu_table",
+   "speaker": "",
+   "max": 0,
+   "jp": "歩  香  桂  銀  金  角  飛  と  成香成桂成銀    馬  龍  玉  [80]@ [10][08][04][02][01]Jouseki",
+   "en": "",
+   "status": "data",
+   "notes": "Kifu piece names table (stride 4, indexed by piece id)"
+  },
+  {
+   "id": "ui_data_1596ac",
+   "addr": "0x1596ac",
+   "ptr": [
+    "0x01e7b4"
+   ],
+   "box": "kifu_table",
+   "speaker": "",
+   "max": 0,
+   "jp": "同",
+   "en": "",
+   "status": "data",
+   "notes": "Kifu 'same square' (同) token"
+  }
+ ]
+}

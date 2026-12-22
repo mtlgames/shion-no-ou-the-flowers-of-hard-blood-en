@@ -1,0 +1,3520 @@
+{
+ "region": "story_ch03",
+ "range": "0x1c1edc..0x1c4a08",
+ "entries": [
+  {
+   "id": "ch03_000_1c1edc",
+   "addr": "0x1c1edc",
+   "ptr": [
+    "0x14143c"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}俺だって、参加しますよ。{nl}――紫音たちには負けられない。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_001_1c1f20",
+   "addr": "0x1c1f20",
+   "ptr": [
+    "0x141440"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_002_1c1f3c",
+   "addr": "0x1c1f3c",
+   "ptr": [
+    "0x141444"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}……斉藤さん？{nl}あなたも参加するわよね？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_003_1c1f74",
+   "addr": "0x1c1f74",
+   "ptr": [
+    "0x141448"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_004_1c1f90",
+   "addr": "0x1c1f90",
+   "ptr": [
+    "0x14144c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}………！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_005_1c1fa8",
+   "addr": "0x1c1fa8",
+   "ptr": [
+    "0x141450"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "歩のしぐさから紫音は{nl}ハッと思いついた。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_006_1c1fd0",
+   "addr": "0x1c1fd0",
+   "ptr": [
+    "0x141454"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}どうした紫音？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_007_1c1fec",
+   "addr": "0x1c1fec",
+   "ptr": [
+    "0x141458"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "優勝者に{nl}賞金は{nl}出ますか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_008_1c2008",
+   "addr": "0x1c2008",
+   "ptr": [
+    "0x14145c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『優勝者に賞金は出ますか？』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_009_1c2034",
+   "addr": "0x1c2034",
+   "ptr": [
+    "0x141460"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}……っ！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_010_1c2048",
+   "addr": "0x1c2048",
+   "ptr": [
+    "0x141464"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}賞金？{nl}紫音はしっかりしてるな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_011_1c2078",
+   "addr": "0x1c2078",
+   "ptr": [
+    "0x141468"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "ご褒美は{nl}大事です！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_012_1c208c",
+   "addr": "0x1c208c",
+   "ptr": [
+    "0x14146c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『ご褒美は大事です！』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_013_1c20b0",
+   "addr": "0x1c20b0",
+   "ptr": [
+    "0x141470"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}はは…そりゃそうだ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_014_1c20d4",
+   "addr": "0x1c20d4",
+   "ptr": [
+    "0x141474"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}もちろん、{nl}優勝者には優勝賞金が出る。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_015_1c2108",
+   "addr": "0x1c2108",
+   "ptr": [
+    "0x141478"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "それと、もうひとつサプライズな{nl}ご褒美があるらしいぞ。{nl}それは決勝が終わった時点で{nl}明らかになる。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_016_1c2168",
+   "addr": "0x1c2168",
+   "ptr": [
+    "0x14147c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "紫音は思わず歩の方へ振り返った。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_017_1c218c",
+   "addr": "0x1c218c",
+   "ptr": [
+    "0x141480"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_018_1c21a8",
+   "addr": "0x1c21a8",
+   "ptr": [
+    "0x141484"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}どうした紫音？{nl}ずいぶん斉藤さんを気にしてるな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_019_1c21e8",
+   "addr": "0x1c21e8",
+   "ptr": [
+    "0x141488"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "紫音は心配そうに歩を見つめた。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_020_1c2208",
+   "addr": "0x1c2208",
+   "ptr": [
+    "0x14148c"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}ああ、参加表明を{nl}きちんとしていないからか。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_021_1c2244",
+   "addr": "0x1c2244",
+   "ptr": [
+    "0x141490"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "……えーと、斉藤さんは？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_022_1c2260",
+   "addr": "0x1c2260",
+   "ptr": [
+    "0x141494"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}――ぜひ参加させていただきます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_023_1c228c",
+   "addr": "0x1c228c",
+   "ptr": [
+    "0x141498"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（にこっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_024_1c22a4",
+   "addr": "0x1c22a4",
+   "ptr": [
+    "0x14149c"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}よし、{nl}ではＡブロックも辞退者なしか。{nl}ふーっ、一安心だな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_025_1c22ec",
+   "addr": "0x1c22ec",
+   "ptr": [
+    "0x1414a0"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}師匠、{nl}予選リーグはいつからですか？{nl}まさか今日これから？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_026_1c2330",
+   "addr": "0x1c2330",
+   "ptr": [
+    "0x1414a4"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}いや、明日からの開催だ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_027_1c2358",
+   "addr": "0x1c2358",
+   "ptr": [
+    "0x1414a8"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "参加者には各個室を割り当てる。{nl}対局以外の時間は、各自そこで{nl}好きに過ごしてくれ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_028_1c23ac",
+   "addr": "0x1c23ac",
+   "ptr": [
+    "0x1414ac"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "部屋割り表と屋敷の見取り図は、{nl}これだ。{nl}各自に渡しておく。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_029_1c23e8",
+   "addr": "0x1c23e8",
+   "ptr": [
+    "0x1414b0"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}見取り図……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_030_1c2404",
+   "addr": "0x1c2404",
+   "ptr": [
+    "0x1414b4"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}見取り図は、各自あとでしっかり{nl}見ておいてくれ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_031_1c2444",
+   "addr": "0x1c2444",
+   "ptr": [
+    "0x1414b8"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "シークレットな大会だから、{nl}こんな場所で行われる。{nl}不便だから若い者たちには何かと{nl}苦労もあるだろう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_032_1c24a8",
+   "addr": "0x1c24a8",
+   "ptr": [
+    "0x1414c0"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}だが、将棋には集中できるはずだ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_033_1c24d8",
+   "addr": "0x1c24d8",
+   "ptr": [
+    "0x1414c4"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "大会開催中の生活面は不自由の{nl}ないように心がけるつもりだ。{nl}食事等、{nl}主催側がすべて引き受ける。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_034_1c2538",
+   "addr": "0x1c2538",
+   "ptr": [
+    "0x1414c8"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}ここからの連絡手段には電話機を{nl}持ち込んでいる。{nl}回線はあるから、本体をつなげば{nl}外への連絡はできる。{nl}必要ならそれを使って欲しい。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_035_1c25c8",
+   "addr": "0x1c25c8",
+   "ptr": [
+    "0x1414cc"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}……はあ、{nl}なんだか緊張してきたな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_036_1c25f8",
+   "addr": "0x1c25f8",
+   "ptr": [
+    "0x1414d0"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}しっかりしろ、久谷。{nl}まだ説明は終わってないぞ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_037_1c2638",
+   "addr": "0x1c2638",
+   "ptr": [
+    "0x1414d4"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}は、はいっ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_038_1c2650",
+   "addr": "0x1c2650",
+   "ptr": [
+    "0x1414d8"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}明日の対局は、午後から一局。{nl}２日目から４日目まで、{nl}午前午後に一局ずつ。合計７回、{nl}戦ってもらうことになる。{nl}持ち時間は、一時間。{nl}――概要はこんなところだ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_039_1c26fc",
+   "addr": "0x1c26fc",
+   "ptr": [
+    "0x1414dc"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "質問は…ないようだな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_040_1c2714",
+   "addr": "0x1c2714",
+   "ptr": [
+    "0x1414e0"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}……ええ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_041_1c272c",
+   "addr": "0x1c272c",
+   "ptr": [
+    "0x1414e4"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}おふたりも、大丈夫かな？{nl}何かわからないことが出てきたら、{nl}大会委員に{nl}いつでも聞いてください。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_042_1c2798",
+   "addr": "0x1c2798",
+   "ptr": [
+    "0x1414e8"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}わかりました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_043_1c27b8",
+   "addr": "0x1c27b8",
+   "ptr": [
+    "0x1414ec"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}よろしくお願いします。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_044_1c27dc",
+   "addr": "0x1c27dc",
+   "ptr": [
+    "0x1414f0"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}それではみなさん、{nl}頑張って下さい。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_045_1c2810",
+   "addr": "0x1c2810",
+   "ptr": [
+    "0x1414f4"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（にこっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_046_1c2828",
+   "addr": "0x1c2828",
+   "ptr": [
+    "0x1414f8"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}紫音……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_047_1c2840",
+   "addr": "0x1c2840",
+   "ptr": [
+    "0x1414fc"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}師匠、ほのぼのした笑顔は{nl}やめたほうが…。{nl}今回は大会委員として{nl}来てるんですから。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_048_1c28a0",
+   "addr": "0x1c28a0",
+   "ptr": [
+    "0x141500"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}うるさいぞ久谷、{nl}もう説明は終わった。{nl}今から父親に戻るんだから、{nl}いいんだ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_049_1c28fc",
+   "addr": "0x1c28fc",
+   "ptr": [
+    "0x141504"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（くすっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_050_1c2914",
+   "addr": "0x1c2914",
+   "ptr": [
+    "0x141508"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}じゃあ、あとは頼んだぞ久谷。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_051_1c2940",
+   "addr": "0x1c2940",
+   "ptr": [
+    "0x14150c"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}はい。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_052_1c2954",
+   "addr": "0x1c2954",
+   "ptr": [
+    "0x141510"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}――紫音も、またあとでな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_053_1c297c",
+   "addr": "0x1c297c",
+   "ptr": [
+    "0x141514"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "　{nl}はい！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_054_1c2988",
+   "addr": "0x1c2988",
+   "ptr": [
+    "0x141518"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『はい！』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_055_1c29a0",
+   "addr": "0x1c29a0",
+   "ptr": [
+    "0x14151c"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_056_1c29c0",
+   "addr": "0x1c29c0",
+   "ptr": [
+    "0x141520"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "信次は照れくさそうに{nl}屋敷の中へ入っていった。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_057_1c29f0",
+   "addr": "0x1c29f0",
+   "ptr": [
+    "0x141524"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}――紫音ちゃん、{nl}部屋割り表を見ましょう。{nl}お隣だと楽しそうだけど、{nl}どうかしら…。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_058_1c2a54",
+   "addr": "0x1c2a54",
+   "ptr": [
+    "0x141528"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}えーと……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_059_1c2a70",
+   "addr": "0x1c2a70",
+   "ptr": [
+    "0x14152c"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}……あら、ちょっと離れてるわ。{nl}残念ね。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_060_1c2aa8",
+   "addr": "0x1c2aa8",
+   "ptr": [
+    "0x141530"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "あとで{nl}遊びにいってもいいかしら？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_061_1c2acc",
+   "addr": "0x1c2acc",
+   "ptr": [
+    "0x141534"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（にこっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_062_1c2ae4",
+   "addr": "0x1c2ae4",
+   "ptr": [
+    "0x141538"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}それじゃまたあとでね。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_063_1c2b0c",
+   "addr": "0x1c2b0c",
+   "ptr": [
+    "0x14153c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "沙織も屋敷の中へ戻っていった。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_064_1c2b2c",
+   "addr": "0x1c2b2c",
+   "ptr": [
+    "0x141540"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_065_1c2b48",
+   "addr": "0x1c2b48",
+   "ptr": [
+    "0x141544"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}歩くん……？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_066_1c2b64",
+   "addr": "0x1c2b64",
+   "ptr": [
+    "0x141548"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}……参加するからには頑張るから。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_067_1c2b90",
+   "addr": "0x1c2b90",
+   "ptr": [
+    "0x14154c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（にこっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_068_1c2ba8",
+   "addr": "0x1c2ba8",
+   "ptr": [
+    "0x141550"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}それじゃ、またあとで。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_069_1c2bcc",
+   "addr": "0x1c2bcc",
+   "ptr": [
+    "0x141554"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "　{nl}はい！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_070_1c2bd8",
+   "addr": "0x1c2bd8",
+   "ptr": [
+    "0x141558"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『はい！』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_071_1c2bf0",
+   "addr": "0x1c2bf0",
+   "ptr": [
+    "0x14155c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "歩も自分の部屋へ戻っていった。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_072_1c2c10",
+   "addr": "0x1c2c10",
+   "ptr": [
+    "0x141560"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}さて、俺たちは…と。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_073_1c2c30",
+   "addr": "0x1c2c30",
+   "ptr": [
+    "0x141564"
+   ],
+   "box": "story",
+   "speaker": "？？？",
+   "max": 0,
+   "jp": "【？？？】{nl}紫音ちゃーん！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_074_1c2c4c",
+   "addr": "0x1c2c4c",
+   "ptr": [
+    "0x141568"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}……ん？　誰の声だ？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_075_1c2c6c",
+   "addr": "0x1c2c6c",
+   "ptr": [
+    "0x14156c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}？？？？？？？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_076_1c2c88",
+   "addr": "0x1c2c88",
+   "ptr": [
+    "0x141570"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}あ……！？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_077_1c2ca0",
+   "addr": "0x1c2ca0",
+   "ptr": [
+    "0x141574"
+   ],
+   "box": "story",
+   "speaker": "本間素生",
+   "max": 0,
+   "jp": "【本間素生】{nl}あ、ここにいたんだ紫音ちゃん。{nl}僕のこと覚えてる？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_078_1c2ce0",
+   "addr": "0x1c2ce0",
+   "ptr": [
+    "0x141578"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "もちろん{nl}だよ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_079_1c2cf0",
+   "addr": "0x1c2cf0",
+   "ptr": [
+    "0x14157c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『もちろんだよ』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_080_1c2d10",
+   "addr": "0x1c2d10",
+   "ptr": [
+    "0x141580"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "彼は本間素生（ほんますお）くん、{nl}あたしより年下の男の子です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_081_1c2d50",
+   "addr": "0x1c2d50",
+   "ptr": [
+    "0x141584"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "ネットで{nl}ずっと将棋を指していた小学生。{nl}それなのに九段のプロを{nl}倒したりして、すごく強い。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_082_1c2dac",
+   "addr": "0x1c2dac",
+   "ptr": [
+    "0x141588"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "まえに一度だけ対局して、{nl}その時はあたしが勝ったけど…。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_083_1c2de4",
+   "addr": "0x1c2de4",
+   "ptr": [
+    "0x14158c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "油断しちゃいけない相手だ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_084_1c2e00",
+   "addr": "0x1c2e00",
+   "ptr": [
+    "0x141590"
+   ],
+   "box": "story",
+   "speaker": "本間素生",
+   "max": 0,
+   "jp": "【本間素生】{nl}僕も招待選手なんだ。{nl}この大会リーグ戦だから、{nl}全員と指せるよね。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_085_1c2e50",
+   "addr": "0x1c2e50",
+   "ptr": [
+    "0x141594"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "ってことは、紫音ちゃんと{nl}また対局できるね。{nl}すっごく楽しみ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_086_1c2e90",
+   "addr": "0x1c2e90",
+   "ptr": [
+    "0x141598"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "あたしも{nl}楽しみ{nl}です",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_087_1c2ea8",
+   "addr": "0x1c2ea8",
+   "ptr": [
+    "0x14159c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『あたしも楽しみです』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_088_1c2ecc",
+   "addr": "0x1c2ecc",
+   "ptr": [
+    "0x1415a0"
+   ],
+   "box": "story",
+   "speaker": "本間素生",
+   "max": 0,
+   "jp": "【本間素生】{nl}そっか、紫音ちゃんもなんだ！{nl}嬉しいなあ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_089_1c2f04",
+   "addr": "0x1c2f04",
+   "ptr": [
+    "0x1415a4"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "でも、今度は負けないよ！{nl}ああ、{nl}早く紫音ちゃんと指したいな！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_090_1c2f44",
+   "addr": "0x1c2f44",
+   "ptr": [
+    "0x1415a8"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（にこっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_091_1c2f5c",
+   "addr": "0x1c2f5c",
+   "ptr": [
+    "0x1415ac"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}……本間くん、嬉しいのはわかる。{nl}だけど{nl}もう少し落ち着いたらどうだい。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_092_1c2fb0",
+   "addr": "0x1c2fb0",
+   "ptr": [
+    "0x1415b0"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "今からそんな勢い込んでると、{nl}本番で息切れしちゃうよ。{nl}紫音もそう思うだろ？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_093_1c2ffc",
+   "addr": "0x1c2ffc",
+   "ptr": [
+    "0x1415b4"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（くすっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_094_1c3014",
+   "addr": "0x1c3014",
+   "ptr": [
+    "0x1415b8"
+   ],
+   "box": "story",
+   "speaker": "本間素生",
+   "max": 0,
+   "jp": "【本間素生】{nl}そんなことないって。{nl}おじさんは何もわかってないなあ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_095_1c3058",
+   "addr": "0x1c3058",
+   "ptr": [
+    "0x1415bc"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "そんなんじゃ女の子にモテないよ、{nl}久谷さん。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_096_1c3084",
+   "addr": "0x1c3084",
+   "ptr": [
+    "0x1415c0"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}おいおい…。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_097_1c309c",
+   "addr": "0x1c309c",
+   "ptr": [
+    "0x1415c4"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（くすくす）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_098_1c30b8",
+   "addr": "0x1c30b8",
+   "ptr": [
+    "0x1415c8"
+   ],
+   "box": "story",
+   "speaker": "本間素生",
+   "max": 0,
+   "jp": "【本間素生】{nl}紫音ちゃんにも会えたし、{nl}そろそろ部屋に行くか。{nl}えーっと、僕の部屋は……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_099_1c3110",
+   "addr": "0x1c3110",
+   "ptr": [
+    "0x1415cc"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}あ、俺が案内するよ。{nl}安岡先生に小さい子の{nl}面倒みてくれって頼まれたんだ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_100_1c3164",
+   "addr": "0x1c3164",
+   "ptr": [
+    "0x1415d0"
+   ],
+   "box": "story",
+   "speaker": "本間素生",
+   "max": 0,
+   "jp": "【本間素生】{nl}ちぇっ……。{nl}ガキ扱いは{nl}好きじゃないんだけどな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_101_1c31a4",
+   "addr": "0x1c31a4",
+   "ptr": [
+    "0x1415d4"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}君が最年少なのは事実なんだ。{nl}ガキじゃないなら拗ねるなよ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_102_1c31ec",
+   "addr": "0x1c31ec",
+   "ptr": [
+    "0x1415d8"
+   ],
+   "box": "story",
+   "speaker": "本間素生",
+   "max": 0,
+   "jp": "【本間素生】{nl}ちぇっ……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_103_1c3208",
+   "addr": "0x1c3208",
+   "ptr": [
+    "0x1415dc"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（くすっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_104_1c3220",
+   "addr": "0x1c3220",
+   "ptr": [
+    "0x1415e0"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}あっと、{nl}紫音はひとりで大丈夫か？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_105_1c3250",
+   "addr": "0x1c3250",
+   "ptr": [
+    "0x1415e4"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（こくり）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_106_1c3268",
+   "addr": "0x1c3268",
+   "ptr": [
+    "0x1415e8"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}そうか。{nl}じゃあ本間くん、行くぞ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_107_1c3298",
+   "addr": "0x1c3298",
+   "ptr": [
+    "0x1415ec"
+   ],
+   "box": "story",
+   "speaker": "本間素生",
+   "max": 0,
+   "jp": "【本間素生】{nl}紫音ちゃん、またねー！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_108_1c32bc",
+   "addr": "0x1c32bc",
+   "ptr": [
+    "0x1415f0"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "本間を連れて久谷も屋敷の中へ{nl}姿を消した。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_109_1c32e8",
+   "addr": "0x1c32e8",
+   "ptr": [
+    "0x1415f4"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "みんな、行っちゃった――",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_110_1c3304",
+   "addr": "0x1c3304",
+   "ptr": [
+    "0x1415f8"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_111_1c3318",
+   "addr": "0x1c3318",
+   "ptr": [
+    "0x1415fc"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "さっきお父さんの顔を見て、{nl}すごくほっとした。{nl}よかった、怖いことがなくて。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_112_1c3364",
+   "addr": "0x1c3364",
+   "ptr": [
+    "0x141600"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "お母さんのことが{nl}ちょっと心配だけど…。{nl}でも今は大会のことを考えよう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_113_1c33ac",
+   "addr": "0x1c33ac",
+   "ptr": [
+    "0x141604"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "出るからには……勝ちたい！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_114_1c33c8",
+   "addr": "0x1c33c8",
+   "ptr": [
+    "0x141608"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_115_1c33e8",
+   "addr": "0x1c33e8",
+   "ptr": [
+    "0x14160c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}昨日からいろんなことがあった。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_116_1c3414",
+   "addr": "0x1c3414",
+   "ptr": [
+    "0x141610"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "お父さんが説明してくれたけど、{nl}全部が解決できたわけじゃない。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_117_1c3454",
+   "addr": "0x1c3454",
+   "ptr": [
+    "0x141614"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_118_1c3468",
+   "addr": "0x1c3468",
+   "ptr": [
+    "0x141618"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}でも、{nl}明日からは予選リーグが始まる。{nl}気を引き締めなくちゃ…。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_119_1c34b4",
+   "addr": "0x1c34b4",
+   "ptr": [
+    "0x14161c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}……あ、この部屋の隅、{nl}将棋盤がある。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_120_1c34e8",
+   "addr": "0x1c34e8",
+   "ptr": [
+    "0x141620"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_121_1c34fc",
+   "addr": "0x1c34fc",
+   "ptr": [
+    "0x141624"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "大丈夫、あたしはちゃんと指せる。{nl}心は折れてない…。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_122_1c3530",
+   "addr": "0x1c3530",
+   "ptr": [
+    "0x141628"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "トントンと誰かが紫音の{nl}部屋の襖を叩いた。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_123_1c355c",
+   "addr": "0x1c355c",
+   "ptr": [
+    "0x14162c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}………？？？？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_124_1c3578",
+   "addr": "0x1c3578",
+   "ptr": [
+    "0x141630"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}――斉藤だけど、{nl}入ってもいいかな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_125_1c35a8",
+   "addr": "0x1c35a8",
+   "ptr": [
+    "0x141634"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}………！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_126_1c35c0",
+   "addr": "0x1c35c0",
+   "ptr": [
+    "0x141638"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}お邪魔します。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_127_1c35dc",
+   "addr": "0x1c35dc",
+   "ptr": [
+    "0x14163c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（にこっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_128_1c35f4",
+   "addr": "0x1c35f4",
+   "ptr": [
+    "0x141640"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}……部屋、隣なんだ。{nl}それで、ちょっと気になって。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_129_1c3634",
+   "addr": "0x1c3634",
+   "ptr": [
+    "0x141644"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（にこにこ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_130_1c3650",
+   "addr": "0x1c3650",
+   "ptr": [
+    "0x141648"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}あ、ここにも将棋盤あるんだ。{nl}じゃあ、{nl}全員の部屋に置いてあるんだな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_131_1c36a0",
+   "addr": "0x1c36a0",
+   "ptr": [
+    "0x14164c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "……ひょっとして棋譜、{nl}並べようとしてた？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_132_1c36cc",
+   "addr": "0x1c36cc",
+   "ptr": [
+    "0x141650"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "明日に{nl}そなえて",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_133_1c36dc",
+   "addr": "0x1c36dc",
+   "ptr": [
+    "0x141654"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『明日にそなえて』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_134_1c36fc",
+   "addr": "0x1c36fc",
+   "ptr": [
+    "0x141658"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}それなら、俺と一局指さないか？{nl}……大会前の腕ならしに。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_135_1c3740",
+   "addr": "0x1c3740",
+   "ptr": [
+    "0x14165c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}…………！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_136_1c3758",
+   "addr": "0x1c3758",
+   "ptr": [
+    "0x141660"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}昨日から、{nl}なんかバタバタしてただろ？{nl}せっかくの大会だし、{nl}ベストの君と戦いたいからな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_137_1c37bc",
+   "addr": "0x1c37bc",
+   "ptr": [
+    "0x141664"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（こくっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_138_1c37d4",
+   "addr": "0x1c37d4",
+   "ptr": [
+    "0x141668"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}じゃあ、一局。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_139_1c37f0",
+   "addr": "0x1c37f0",
+   "ptr": [
+    "0x14166c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "よろしく{nl}お願い{nl}します",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_140_1c3808",
+   "addr": "0x1c3808",
+   "ptr": [
+    "0x141670"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『よろしくお願いします』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_141_1c3830",
+   "addr": "0x1c3830",
+   "ptr": [
+    "0x14167c"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}……うん、だいぶ堅さが{nl}とれたんじゃないか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_142_1c3868",
+   "addr": "0x1c3868",
+   "ptr": [
+    "0x141680"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "これなら、{nl}明日からの予選も大丈夫だな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_143_1c3890",
+   "addr": "0x1c3890",
+   "ptr": [
+    "0x141684"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}歩くん、{nl}あたしの緊張をといてくれたんだ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_144_1c38c8",
+   "addr": "0x1c38c8",
+   "ptr": [
+    "0x141688"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "歩くん……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_145_1c38d8",
+   "addr": "0x1c38d8",
+   "ptr": [
+    "0x14168c"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}俺に付き合ってくれてありがとう。{nl}きちんと指せるか{nl}確かめたかったんだ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_146_1c392c",
+   "addr": "0x1c392c",
+   "ptr": [
+    "0x141690"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "俺まだ…{nl}状況がよく飲み込めてないんだ。{nl}謎が残ったままで、{nl}気持ちの整理がついてない。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_147_1c3984",
+   "addr": "0x1c3984",
+   "ptr": [
+    "0x141694"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}こんな状況で明日から予選だろ？{nl}気持ちが揺らいで、自分の将棋が{nl}指せないのは嫌だからな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_148_1c39e8",
+   "addr": "0x1c39e8",
+   "ptr": [
+    "0x141698"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "　{nl}はい！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_149_1c39f4",
+   "addr": "0x1c39f4",
+   "ptr": [
+    "0x14169c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『はい！』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_150_1c3a0c",
+   "addr": "0x1c3a0c",
+   "ptr": [
+    "0x1416a0"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}絶対優勝狙いたいし。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_151_1c3a2c",
+   "addr": "0x1c3a2c",
+   "ptr": [
+    "0x1416a4"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "ライバル{nl}ですね！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_152_1c3a40",
+   "addr": "0x1c3a40",
+   "ptr": [
+    "0x1416a8"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『ライバルですね！』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_153_1c3a64",
+   "addr": "0x1c3a64",
+   "ptr": [
+    "0x1416ac"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}……うん、そうだな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_154_1c3a84",
+   "addr": "0x1c3a84",
+   "ptr": [
+    "0x1416b0"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "間違っても、{nl}予選敗退なんてことにはなるなよ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_155_1c3ab4",
+   "addr": "0x1c3ab4",
+   "ptr": [
+    "0x1416b4"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "予選と決勝{nl}両方で{nl}戦おうね",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_156_1c3ad0",
+   "addr": "0x1c3ad0",
+   "ptr": [
+    "0x1416b8"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『予選と決勝、両方で戦おうね』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_157_1c3afc",
+   "addr": "0x1c3afc",
+   "ptr": [
+    "0x1416bc"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}俺も、そのつもり。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_158_1c3b1c",
+   "addr": "0x1c3b1c",
+   "ptr": [
+    "0x1416c0"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（にこっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_159_1c3b34",
+   "addr": "0x1c3b34",
+   "ptr": [
+    "0x1416c4"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}……じゃあ、そろそろ行くよ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_160_1c3b5c",
+   "addr": "0x1c3b5c",
+   "ptr": [
+    "0x1416c8"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "あんまりここで話してると、{nl}他の人と話してるときも{nl}「素」に戻りそうで怖いし。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_161_1c3bac",
+   "addr": "0x1c3bac",
+   "ptr": [
+    "0x1416cc"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（くすくす）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_162_1c3bc8",
+   "addr": "0x1c3bc8",
+   "ptr": [
+    "0x1416d0"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}あんまり笑うなよ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_163_1c3be8",
+   "addr": "0x1c3be8",
+   "ptr": [
+    "0x1416d4"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "それじゃあ、また明日。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_164_1c3c00",
+   "addr": "0x1c3c00",
+   "ptr": [
+    "0x1416d8"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "　{nl}はい！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_165_1c3c0c",
+   "addr": "0x1c3c0c",
+   "ptr": [
+    "0x1416dc"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『はい！』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_166_1c3c24",
+   "addr": "0x1c3c24",
+   "ptr": [
+    "0x1416e0"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}――夕食、美味しかったな。{nl}みんな自分の部屋に戻ったし…。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_167_1c3c6c",
+   "addr": "0x1c3c6c",
+   "ptr": [
+    "0x1416e4"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "ちょっと早いけど、明日に備えて{nl}眠ったほうがいいのかな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_168_1c3ca4",
+   "addr": "0x1c3ca4",
+   "ptr": [
+    "0x1416e8"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_169_1c3cb8",
+   "addr": "0x1c3cb8",
+   "ptr": [
+    "0x1416ec"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "軽く襖をたたく音がする。{nl}誰か来たみたいだ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_170_1c3ce4",
+   "addr": "0x1c3ce4",
+   "ptr": [
+    "0x1416f0"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}紫音、入るぞ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_171_1c3d00",
+   "addr": "0x1c3d00",
+   "ptr": [
+    "0x1416f4"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}あー…その、元気か？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_172_1c3d24",
+   "addr": "0x1c3d24",
+   "ptr": [
+    "0x1416f8"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（にこっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_173_1c3d3c",
+   "addr": "0x1c3d3c",
+   "ptr": [
+    "0x1416fc"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}いや、おまえがどうしてるか{nl}気になってな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_174_1c3d74",
+   "addr": "0x1c3d74",
+   "ptr": [
+    "0x141700"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "それと、話しておくことがあって。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_175_1c3d98",
+   "addr": "0x1c3d98",
+   "ptr": [
+    "0x141704"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（こくっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_176_1c3db0",
+   "addr": "0x1c3db0",
+   "ptr": [
+    "0x141708"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}いきなり{nl}こんな場所に連れてこられて、{nl}わけもわからず大会…。{nl}これじゃおまえが戸惑っても{nl}仕方ないと思ってな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_177_1c3e2c",
+   "addr": "0x1c3e2c",
+   "ptr": [
+    "0x14170c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "事前に知らせなくて、わるかった。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_178_1c3e50",
+   "addr": "0x1c3e50",
+   "ptr": [
+    "0x141710"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（ふるふる）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_179_1c3e6c",
+   "addr": "0x1c3e6c",
+   "ptr": [
+    "0x141714"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "紫音は頭を左右に振った。{nl}言葉を発せない紫音の{nl}「ちがう」という意思表示なのだ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_180_1c3ebc",
+   "addr": "0x1c3ebc",
+   "ptr": [
+    "0x141718"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}それと、お母さんのことなら{nl}心配いらないぞ。{nl}ちゃんと連絡は取れた。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_181_1c3f0c",
+   "addr": "0x1c3f0c",
+   "ptr": [
+    "0x14171c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}………！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_182_1c3f24",
+   "addr": "0x1c3f24",
+   "ptr": [
+    "0x141720"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}やっぱり{nl}昨日のうちに家へ帰ってたよ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_183_1c3f58",
+   "addr": "0x1c3f58",
+   "ptr": [
+    "0x141724"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "余計な心配させたくないから、{nl}嘘ついておいた。{nl}俺は{nl}昨夜のうちにここについたって。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_184_1c3fac",
+   "addr": "0x1c3fac",
+   "ptr": [
+    "0x141728"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}明日から大会だし、今は…{nl}そうしておいたほうがいいだろう。{nl}今回の件は、{nl}俺の方でも調べておくよ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_185_1c401c",
+   "addr": "0x1c401c",
+   "ptr": [
+    "0x14172c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（こくっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_186_1c4034",
+   "addr": "0x1c4034",
+   "ptr": [
+    "0x141730"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}紫音…本当に大丈夫か？{nl}戸惑ってないか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_187_1c406c",
+   "addr": "0x1c406c",
+   "ptr": [
+    "0x141734"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "心配し{nl}すぎると{nl}ハゲるよ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_188_1c4088",
+   "addr": "0x1c4088",
+   "ptr": [
+    "0x141738"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『心配しすぎるとハゲるよ』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_189_1c40b0",
+   "addr": "0x1c40b0",
+   "ptr": [
+    "0x14173c"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}おいおいっ…！{nl}ひどいな、紫音は。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_190_1c40e0",
+   "addr": "0x1c40e0",
+   "ptr": [
+    "0x141740"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "明日から{nl}頑張ります",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_191_1c40f4",
+   "addr": "0x1c40f4",
+   "ptr": [
+    "0x141744"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『明日から頑張ります』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_192_1c4118",
+   "addr": "0x1c4118",
+   "ptr": [
+    "0x141748"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}……いい目だ、紫音。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_193_1c413c",
+   "addr": "0x1c413c",
+   "ptr": [
+    "0x14174c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "これなら安心だ。{nl}ベストの状態で大会に挑めるな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_194_1c416c",
+   "addr": "0x1c416c",
+   "ptr": [
+    "0x141750"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "　{nl}はい！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_195_1c4178",
+   "addr": "0x1c4178",
+   "ptr": [
+    "0x141754"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『はい！』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_196_1c4190",
+   "addr": "0x1c4190",
+   "ptr": [
+    "0x141758"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}ところで紫音、{nl}まだ寝ないだろう？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_197_1c41c0",
+   "addr": "0x1c41c0",
+   "ptr": [
+    "0x14175c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}……？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_198_1c41d4",
+   "addr": "0x1c41d4",
+   "ptr": [
+    "0x141760"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}寝るにはまだ早いぞ。{nl}一局どうだ？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_199_1c4204",
+   "addr": "0x1c4204",
+   "ptr": [
+    "0x141764"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "お父さんと{nl}指しても{nl}いいの？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_200_1c4224",
+   "addr": "0x1c4224",
+   "ptr": [
+    "0x141768"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『お父さんと指してもいいの？』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_201_1c4250",
+   "addr": "0x1c4250",
+   "ptr": [
+    "0x14176c"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}ああ、それは構わないさ。{nl}よそでも、大会委員が{nl}今回の参加者に指導してる。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_202_1c42a8",
+   "addr": "0x1c42a8",
+   "ptr": [
+    "0x141770"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "こんな場所じゃ、{nl}ほかにすることもないからな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_203_1c42d8",
+   "addr": "0x1c42d8",
+   "ptr": [
+    "0x141774"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "――手加減はなしだ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_204_1c42f0",
+   "addr": "0x1c42f0",
+   "ptr": [
+    "0x141778"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "よろしく{nl}お願い{nl}します！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_205_1c430c",
+   "addr": "0x1c430c",
+   "ptr": [
+    "0x14177c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『よろしくお願いします！』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_206_1c4334",
+   "addr": "0x1c4334",
+   "ptr": [
+    "0x141780"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}うーん、この調子なら{nl}明日からの対局は心配ないな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_207_1c4374",
+   "addr": "0x1c4374",
+   "ptr": [
+    "0x141784"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "立場上、{nl}あからさまには応援できんが――",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_208_1c439c",
+   "addr": "0x1c439c",
+   "ptr": [
+    "0x141788"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "心の中で{nl}コッソリ応援してるからな。{nl}頑張れよ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_209_1c43cc",
+   "addr": "0x1c43cc",
+   "ptr": [
+    "0x14178c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（にこにこ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_210_1c43e8",
+   "addr": "0x1c43e8",
+   "ptr": [
+    "0x141790"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "頑張り{nl}ます！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_211_1c43f8",
+   "addr": "0x1c43f8",
+   "ptr": [
+    "0x141794"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『頑張ります！』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_212_1c4418",
+   "addr": "0x1c4418",
+   "ptr": [
+    "0x141798"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}じゃあ、今日はゆっくり休め。{nl}また、明日な。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_213_1c4454",
+   "addr": "0x1c4454",
+   "ptr": [
+    "0x14179c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "おやすみ{nl}なさい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_214_1c4464",
+   "addr": "0x1c4464",
+   "ptr": [
+    "0x1417a0"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『おやすみなさい』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_215_1c4484",
+   "addr": "0x1c4484",
+   "ptr": [
+    "0x1417a4"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}ああ、おやすみ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_216_1c44a4",
+   "addr": "0x1c44a4",
+   "ptr": [
+    "0x1417a8"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "そう言うと信次は{nl}そっと部屋から出て行った。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_217_1c44d0",
+   "addr": "0x1c44d0",
+   "ptr": [
+    "0x1417ac"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}……お父さん、ありがとう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_218_1c44f8",
+   "addr": "0x1c44f8",
+   "ptr": [
+    "0x1417b0"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "明日からの大会……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_219_1c4510",
+   "addr": "0x1c4510",
+   "ptr": [
+    "0x1417b4"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}大丈夫、{nl}ちゃんといつも通り指せる。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_220_1c4544",
+   "addr": "0x1c4544",
+   "ptr": [
+    "0x1417b8"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "――――あたしの将棋を。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_221_1c4560",
+   "addr": "0x1c4560",
+   "ptr": [
+    "0x1417bc"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_222_1c4580",
+   "addr": "0x1c4580",
+   "ptr": [
+    "0x1417c0"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "これから始まるんだ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_223_1c4598",
+   "addr": "0x1c4598",
+   "ptr": [
+    "0x1417c4"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}それでは、{nl}これより大会を開催いたします。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_224_1c45d0",
+   "addr": "0x1c45d0",
+   "ptr": [
+    "0x1417c8"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}それぞれの対局部屋に{nl}移動しますので、大会役員の{nl}指示に従って移動してください。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_225_1c462c",
+   "addr": "0x1c462c",
+   "ptr": [
+    "0x1417cc"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_226_1c464c",
+   "addr": "0x1c464c",
+   "ptr": [
+    "0x1417d0"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "あたし、緊張してる……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_227_1c4668",
+   "addr": "0x1c4668",
+   "ptr": [
+    "0x1417d4"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "障子がひらき、{nl}対戦相手の棋士が入ってきた。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_228_1c4694",
+   "addr": "0x1c4694",
+   "ptr": [
+    "0x1417d8"
+   ],
+   "box": "story",
+   "speaker": "青山勇二",
+   "max": 0,
+   "jp": "【青山勇二】{nl}初戦はあなたですか。{nl}対局ははじめてですね。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_229_1c46d0",
+   "addr": "0x1c46d0",
+   "ptr": [
+    "0x1417dc"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}この人が初戦の相手……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_230_1c46f8",
+   "addr": "0x1c46f8",
+   "ptr": [
+    "0x1417e0"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}ううん、何も考えずやるだけ。{nl}……歩くんと約束したとおり。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_231_1c4740",
+   "addr": "0x1c4740",
+   "ptr": [
+    "0x1417e4"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "よろしく{nl}お願い{nl}します",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_232_1c4758",
+   "addr": "0x1c4758",
+   "ptr": [
+    "0x1417e8"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『よろしくお願いします』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_233_1c4780",
+   "addr": "0x1c4780",
+   "ptr": [
+    "0x1417ec"
+   ],
+   "box": "story",
+   "speaker": "青山勇二",
+   "max": 0,
+   "jp": "【青山勇二】{nl}よろしくお願いします。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_234_1c47a4",
+   "addr": "0x1c47a4",
+   "ptr": [
+    "0x1417f0"
+   ],
+   "box": "story",
+   "speaker": "青山勇二",
+   "max": 0,
+   "jp": "【青山勇二】{nl}……負けました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_235_1c47c4",
+   "addr": "0x1c47c4",
+   "ptr": [
+    "0x1417f4"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "ありがとう{nl}ござい{nl}ました",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_236_1c47e0",
+   "addr": "0x1c47e0",
+   "ptr": [
+    "0x1417f8"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『ありがとうございました』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_237_1c4808",
+   "addr": "0x1c4808",
+   "ptr": [
+    "0x1417fc"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_238_1c4828",
+   "addr": "0x1c4828",
+   "ptr": [
+    "0x141800"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "……勝った。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_239_1c4838",
+   "addr": "0x1c4838",
+   "ptr": [
+    "0x141804"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}………！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_240_1c4850",
+   "addr": "0x1c4850",
+   "ptr": [
+    "0x141808"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}――紫音ちゃんも終わったのね？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_241_1c4880",
+   "addr": "0x1c4880",
+   "ptr": [
+    "0x14180c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "勝ったって、顔に書いてあるわよ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_242_1c48a4",
+   "addr": "0x1c48a4",
+   "ptr": [
+    "0x141810"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（にこっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_243_1c48bc",
+   "addr": "0x1c48bc",
+   "ptr": [
+    "0x141814"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}私も勝ったわよ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_244_1c48dc",
+   "addr": "0x1c48dc",
+   "ptr": [
+    "0x141818"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "大事な初戦だから、{nl}落としたくなかったの。{nl}このまま、{nl}勢いに乗りましょうね！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_245_1c4928",
+   "addr": "0x1c4928",
+   "ptr": [
+    "0x14181c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "　{nl}はい！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_246_1c4934",
+   "addr": "0x1c4934",
+   "ptr": [
+    "0x141820"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『はい！』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_247_1c494c",
+   "addr": "0x1c494c",
+   "ptr": [
+    "0x141824"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}ところで、斉藤さんはいないの？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_248_1c497c",
+   "addr": "0x1c497c",
+   "ptr": [
+    "0x141828"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}…………？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_249_1c4994",
+   "addr": "0x1c4994",
+   "ptr": [
+    "0x14182c"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}紫音ちゃんの様子を見に来ると{nl}思ったんだけど。{nl}まだ対局中なのかしら？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch03_250_1c49e8",
+   "addr": "0x1c49e8",
+   "ptr": [
+    "0x141830"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}あたしも勝ちました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

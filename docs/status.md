@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract, not started. Phase 3 (Identity build) passed 2026-12-22.
+- **Phase:** 5. Engine spike and marker build, not started. Phase 4 (Extract) passed 2026-12-22.
 - **Done:**
   - Phase 0 (Setup): repo wired (`rom.sha1`, DeSmuME qa-5, xdelta3), `tools/setup_check.py` passes, identity build `build/shion-no-ou_en.nds` byte-identical to dump (`tests/test_identity.py`).
   - Phase 1 (Research and recon): documented in `docs/re/README.md`, `docs/re/rom-and-memory.md`, `docs/re/text.md`, and `docs/re/graphics.md`.
@@ -17,7 +17,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - **Save format verified** against game-written 634 B DeSmuME `.dsv` (512 B EEPROM + 122 B footer): magic `0x12345678` at `+0x1E8`, additive 32-bit word sum at `+0x1EC`.
     - **String viewer verified** (`--debugger --var "VIEW_ADDR=0x021BBF48"` / `VIEW_LIST={...}`): swaps `arm9.r1` at `0x02017E88`, logs `TEXT 0x...`, and renders inside the game's own text box.
   - Phase 3 (Identity build): verified `build.py` produces `build/shion-no-ou_en.nds` byte-identical to the dump (33,554,432 B, SHA-1 `16fc8d13e19c6130c1b2c7ce21f55ac51cf1ecbc`); `tools/ndsrom.py` printed `identical`, `python -X utf8 -m pytest -q tests/test_identity.py` passed (`1 passed`), and `emu.py --smoke` passed (`smoke ok: final frame has content`). No nested archives or compressed NCGR/NCLR/NSCR files exist (Phase 1).
-- **Next:** phase 4 (Extract all 4 text regions + roundtrip tests + `batches.py check`). Still to verify in Phase 6: runtime palette matching for the 11 shared NCGR sheets (note: `NCLR` `PLTT` chunk size offset is `idx+4`, not `idx+16`; PPU dumps already captured cleanly in `work/qa/ppu_dumps/`).
+  - Phase 4 (Extract): copied `tools/tbl.py` and `tools/batches.py` (adapted ADAPTER + `_selftest` ok), generated `tbl/jp.tbl` (6,953 CP932 `FONT.DAT` glyphs, 0/1,108 missing used codes), wrote `tools/extract.py` (no-clobber default), extracted all **3,290** entries across 14 JSON files (`script/ui.json` 34, `script/tutorial.json` 436 [386 JP + 50 `data`], `script/story_ch01..10.json` + `script/story_finale.json` 2,648 incl. 45 `……………………` lines, `script/problems.json` 172 = 86×2 fixed 319-byte slots). Verified all 38 AI debug tags are dead code, corrected Tutorial end bound to `0x1BA07C`, added `tests/test_extract.py` (7/7 passed: byte-exact roundtrip, zero `[XX]` escapes, zero unexplained gaps, pointer integrity, full ARM9 sweep) and wired `batches.py check` into `tools/check.py` (8 passed, `3290 entries, 0 problems`).
+- **Next:** phase 5 (Engine spike and marker build: resident autoload RAM reservation + write watch, 1-byte VWF ASCII hook in `0x02017E88`/`0x02017D10`, check furigoma digit slot `0x1595B0..0x15964F` & kifu tables `0x150FC8`/`0x1593A8`, marker ROM + `docs/boxes.tsv` width gate with `boxes.py`). Still to verify in Phase 6: runtime palette matching for the 11 shared NCGR sheets (note: `NCLR` `PLTT` chunk size offset is `idx+4`, not `idx+16`; PPU dumps already captured cleanly in `work/qa/ppu_dumps/`).
 - **Open bugs:** none.
 - **Waiting on the user:**
   - Non-blocking (defaults in use): keep the stylized `しおんの王` logo (already has official English subtitle "The Flowers of Hard Blood.") or redraw it? (Default: keep stylized logo, translate copyright line.)

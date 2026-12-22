@@ -1,0 +1,3604 @@
+{
+ "region": "story_ch02",
+ "range": "0x1bea40..0x1c1edc",
+ "entries": [
+  {
+   "id": "ch02_000_1bea40",
+   "addr": "0x1bea40",
+   "ptr": [
+    "0x13f7dc"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}そういえば紫音ちゃんの{nl}ご両親に連絡は？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_001_1bea78",
+   "addr": "0x1bea78",
+   "ptr": [
+    "0x13f7e0"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}それが…{nl}ご自宅には誰も居なかったんだ。{nl}ここへ向かう途中で{nl}何度も電話したんだが……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_002_1beadc",
+   "addr": "0x1beadc",
+   "ptr": [
+    "0x13f7e4"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}ご両親には、{nl}この手紙が送られてない？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_003_1beb10",
+   "addr": "0x1beb10",
+   "ptr": [
+    "0x13f7e8"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}どうやら、そのようだ。{nl}やっぱり誘拐じゃなかったのか。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_004_1beb54",
+   "addr": "0x1beb54",
+   "ptr": [
+    "0x13f7ec"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}だとしても、{nl}とても悪質な悪戯だわ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_005_1beb88",
+   "addr": "0x1beb88",
+   "ptr": [
+    "0x13f7f0"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}狙われたのは、{nl}あたしたち４人……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_006_1bebb8",
+   "addr": "0x1bebb8",
+   "ptr": [
+    "0x13f7f4"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_007_1bebd4",
+   "addr": "0x1bebd4",
+   "ptr": [
+    "0x13f7f8"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_008_1bebf4",
+   "addr": "0x1bebf4",
+   "ptr": [
+    "0x13f7fc"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_009_1bec10",
+   "addr": "0x1bec10",
+   "ptr": [
+    "0x13f800"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_010_1bec30",
+   "addr": "0x1bec30",
+   "ptr": [
+    "0x13f804"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}いや、考えるのはあとだ。{nl}とりあえず師匠に連絡しよう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_011_1bec74",
+   "addr": "0x1bec74",
+   "ptr": [
+    "0x13f808"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}……ここ、携帯圏外です。{nl}家の電話もありませんよ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_012_1becb4",
+   "addr": "0x1becb4",
+   "ptr": [
+    "0x13f80c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "さっき探したけど{nl}見つかりませんでした。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_013_1becdc",
+   "addr": "0x1becdc",
+   "ptr": [
+    "0x13f810"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}えっ？{nl}だ、だったら、{nl}連絡は後回しにしてすぐに帰ろう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_014_1bed20",
+   "addr": "0x1bed20",
+   "ptr": [
+    "0x13f814"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}あなたたち、{nl}車でここまで来たんですか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_015_1bed54",
+   "addr": "0x1bed54",
+   "ptr": [
+    "0x13f818"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}いや、電車とバスで来た。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_016_1bed78",
+   "addr": "0x1bed78",
+   "ptr": [
+    "0x13f81c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "……バスを待ってたら、{nl}たまたま次の電車で着いた{nl}沙織さんと一緒になって。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_017_1bedc4",
+   "addr": "0x1bedc4",
+   "ptr": [
+    "0x13f820"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}あのバス、{nl}ずいぶん待ったわよねえ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_018_1bedf8",
+   "addr": "0x1bedf8",
+   "ptr": [
+    "0x13f824"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}たぶん、{nl}それが最後のバスだと思う。{nl}駅で時刻表見てこなかった？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_019_1bee44",
+   "addr": "0x1bee44",
+   "ptr": [
+    "0x13f828"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}……そんな。うかつだったわ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_020_1bee70",
+   "addr": "0x1bee70",
+   "ptr": [
+    "0x13f82c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "こんなに不便な場所だと{nl}わかってたら、{nl}うちの車で来たのに。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_021_1beeac",
+   "addr": "0x1beeac",
+   "ptr": [
+    "0x13f830"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}まいったなあ。{nl}こうなったら、根性で流しの{nl}タクシーを拾って…！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_022_1beef8",
+   "addr": "0x1beef8",
+   "ptr": [
+    "0x13f834"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}ここ、タクシーが通ってるような{nl}場所かしら？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_023_1bef34",
+   "addr": "0x1bef34",
+   "ptr": [
+    "0x13f838"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}……すいません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_024_1bef50",
+   "addr": "0x1bef50",
+   "ptr": [
+    "0x13f83c"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_025_1bef6c",
+   "addr": "0x1bef6c",
+   "ptr": [
+    "0x13f840"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_026_1bef8c",
+   "addr": "0x1bef8c",
+   "ptr": [
+    "0x13f844"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_027_1befa8",
+   "addr": "0x1befa8",
+   "ptr": [
+    "0x13f848"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}歩くん、沙織さん、{nl}お兄ちゃん……。{nl}あたしがしっかりしないと…！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_028_1beff8",
+   "addr": "0x1beff8",
+   "ptr": [
+    "0x13f84c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "みんなで{nl}いれば{nl}ヘッチャラ{nl}です！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_029_1bf01c",
+   "addr": "0x1bf01c",
+   "ptr": [
+    "0x13f850"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『みんなでいれば{nl}ヘッチャラです！』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_030_1bf050",
+   "addr": "0x1bf050",
+   "ptr": [
+    "0x13f854"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}……紫音ちゃん…。{nl}なんて健気なのっ！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_031_1bf088",
+   "addr": "0x1bf088",
+   "ptr": [
+    "0x13f858"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}紫音はいつでも前向きだな。{nl}現実をしっかり受け止めて{nl}行動しないとな！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_032_1bf0d8",
+   "addr": "0x1bf0d8",
+   "ptr": [
+    "0x13f85c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "みんなで{nl}お泊まり{nl}ですね",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_033_1bf0f4",
+   "addr": "0x1bf0f4",
+   "ptr": [
+    "0x13f860"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『みんなでお泊まりですね』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_034_1bf11c",
+   "addr": "0x1bf11c",
+   "ptr": [
+    "0x13f864"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}そうね……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_035_1bf134",
+   "addr": "0x1bf134",
+   "ptr": [
+    "0x13f868"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}……ふう、そうなるわね。{nl}今夜はここにいて、{nl}明日のバスを待った方が確実ね。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_036_1bf190",
+   "addr": "0x1bf190",
+   "ptr": [
+    "0x13f86c"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}たしかに…{nl}もう暗くなってしまったし、{nl}下手に動く方が危険かもしれない。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_037_1bf1e4",
+   "addr": "0x1bf1e4",
+   "ptr": [
+    "0x13f870"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "そうと決まれば、安心して{nl}寝られる場所を調べないとな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_038_1bf21c",
+   "addr": "0x1bf21c",
+   "ptr": [
+    "0x13f878"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}誰かがここに、俺たちを{nl}誘い出したことは間違いないんだ。{nl}油断はできない。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_039_1bf270",
+   "addr": "0x1bf270",
+   "ptr": [
+    "0x13f87c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "危険がないとも限らないからな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_040_1bf290",
+   "addr": "0x1bf290",
+   "ptr": [
+    "0x13f880"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "久谷が小声でつぶやいた。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_041_1bf2ac",
+   "addr": "0x1bf2ac",
+   "ptr": [
+    "0x13f884"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}（女の子が３人もいるんだ。{nl}俺がしっかりしないと…！）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_042_1bf2f0",
+   "addr": "0x1bf2f0",
+   "ptr": [
+    "0x13f888"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "ぐう～～っ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_043_1bf2fc",
+   "addr": "0x1bf2fc",
+   "ptr": [
+    "0x13f88c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "突然、久谷の腹の虫が鳴った。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_044_1bf31c",
+   "addr": "0x1bf31c",
+   "ptr": [
+    "0x13f890"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}……あー…それに…食料の確保も{nl}大事だ。ちょっと…腹も{nl}空いた…かな…ハハ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_045_1bf374",
+   "addr": "0x1bf374",
+   "ptr": [
+    "0x13f894"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（くすくす）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_046_1bf390",
+   "addr": "0x1bf390",
+   "ptr": [
+    "0x13f898"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}食べ物なら、台所にありましたよ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_047_1bf3bc",
+   "addr": "0x1bf3bc",
+   "ptr": [
+    "0x13f89c"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}そうか…！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_048_1bf3d4",
+   "addr": "0x1bf3d4",
+   "ptr": [
+    "0x13f8a0"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "あ、いや待て。{nl}食料も、安全かどうかわからない。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_049_1bf404",
+   "addr": "0x1bf404",
+   "ptr": [
+    "0x13f8a4"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}ずいぶん慎重なのね。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_050_1bf428",
+   "addr": "0x1bf428",
+   "ptr": [
+    "0x13f8a8"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}安全性の問題なら{nl}心配ないと思います。{nl}封を切ってないインスタント{nl}製品とか缶詰類がありましたから。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_051_1bf498",
+   "addr": "0x1bf498",
+   "ptr": [
+    "0x13f8ac"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "電気やガスも普通に通ってます。{nl}かんたんなものなら、{nl}料理もできそうです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_052_1bf4e4",
+   "addr": "0x1bf4e4",
+   "ptr": [
+    "0x13f8b0"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "　{nl}大丈夫です",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_053_1bf4f4",
+   "addr": "0x1bf4f4",
+   "ptr": [
+    "0x13f8b4"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『大丈夫です』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_054_1bf510",
+   "addr": "0x1bf510",
+   "ptr": [
+    "0x13f8b8"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}それなら、飢えて死ぬ{nl}心配はないな。{nl}……ああ、よかった。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_055_1bf554",
+   "addr": "0x1bf554",
+   "ptr": [
+    "0x13f8bc"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}明日までなんだから、{nl}死ぬわけないでしょ？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_056_1bf590",
+   "addr": "0x1bf590",
+   "ptr": [
+    "0x13f8c0"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}いや、食事は大切です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_057_1bf5b4",
+   "addr": "0x1bf5b4",
+   "ptr": [
+    "0x13f8c4"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（くすくす）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_058_1bf5d0",
+   "addr": "0x1bf5d0",
+   "ptr": [
+    "0x13f8c8"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_059_1bf5f0",
+   "addr": "0x1bf5f0",
+   "ptr": [
+    "0x13f8cc"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "私、ちょっとこの屋敷の中を{nl}調べてみたいわ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_060_1bf61c",
+   "addr": "0x1bf61c",
+   "ptr": [
+    "0x13f8d0"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "紫音ちゃん、一緒に行きましょう。{nl}いいわよね？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_061_1bf64c",
+   "addr": "0x1bf64c",
+   "ptr": [
+    "0x13f8d4"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "　{nl}はい！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_062_1bf658",
+   "addr": "0x1bf658",
+   "ptr": [
+    "0x13f8d8"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『はい！』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_063_1bf670",
+   "addr": "0x1bf670",
+   "ptr": [
+    "0x13f8dc"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}――あ、ちょっと！{nl}一緒に行動しないと危ないから！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_064_1bf6b0",
+   "addr": "0x1bf6b0",
+   "ptr": [
+    "0x13f8e0"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}じゃあ、みんなで探検しましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_065_1bf6e0",
+   "addr": "0x1bf6e0",
+   "ptr": [
+    "0x13f8e4"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}……そうね、行きましょうか。{nl}一応屋敷の中は見て回ったけど、{nl}見落としがあるかもしれないわ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_066_1bf748",
+   "addr": "0x1bf748",
+   "ptr": [
+    "0x13f8e8"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}……その前に{nl}腹ごしらえとか…は？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_067_1bf778",
+   "addr": "0x1bf778",
+   "ptr": [
+    "0x13f8ec"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}だったらお先にどうぞ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_068_1bf7a0",
+   "addr": "0x1bf7a0",
+   "ptr": [
+    "0x13f8f0"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "別行動でも問題ないでしょう？{nl}私たち３人いるし。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_069_1bf7d0",
+   "addr": "0x1bf7d0",
+   "ptr": [
+    "0x13f8f4"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}い、いや、一緒に行くよ！{nl}女の子たちだけじゃ危ないって！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_070_1bf814",
+   "addr": "0x1bf814",
+   "ptr": [
+    "0x13f8f8"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}――おや？{nl}この部屋の奥にも部屋があるぞ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_071_1bf84c",
+   "addr": "0x1bf84c",
+   "ptr": [
+    "0x13f8fc"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "裏庭に面してるのかな…？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_072_1bf868",
+   "addr": "0x1bf868",
+   "ptr": [
+    "0x13f900"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}……この部屋……。{nl}さっき見落としてたわ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_073_1bf8a0",
+   "addr": "0x1bf8a0",
+   "ptr": [
+    "0x13f904"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}奥座敷かしらね。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_074_1bf8c0",
+   "addr": "0x1bf8c0",
+   "ptr": [
+    "0x13f908"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "和風の家だから入り組んでて{nl}わかりにくいわ。{nl}入口の襖、押入れかと思ったもの。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_075_1bf910",
+   "addr": "0x1bf910",
+   "ptr": [
+    "0x13f90c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "――あら。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_076_1bf91c",
+   "addr": "0x1bf91c",
+   "ptr": [
+    "0x13f910"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}こんなところに、将棋盤？{nl}いったい誰が――…",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_077_1bf958",
+   "addr": "0x1bf958",
+   "ptr": [
+    "0x13f914"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}あたしたちをここに{nl}呼びつけた人しかいないでしょ。{nl}……疑いようがないわ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_078_1bf9ac",
+   "addr": "0x1bf9ac",
+   "ptr": [
+    "0x13f918"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}やっぱりそう思う？{nl}でも、こんなにきちんと{nl}セッティングしてあるなんて…。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_079_1bfa04",
+   "addr": "0x1bfa04",
+   "ptr": [
+    "0x13f91c"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}もしかして、私たちにここで{nl}対局させたいのかしら。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_080_1bfa48",
+   "addr": "0x1bfa48",
+   "ptr": [
+    "0x13f920"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}……っ！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_081_1bfa5c",
+   "addr": "0x1bfa5c",
+   "ptr": [
+    "0x13f924"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}まさか……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_082_1bfa74",
+   "addr": "0x1bfa74",
+   "ptr": [
+    "0x13f928"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}……そうだわ、紫音ちゃん！{nl}せっかくだし、{nl}ここで一局指さない？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_083_1bfac4",
+   "addr": "0x1bfac4",
+   "ptr": [
+    "0x13f92c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}……？？？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_084_1bfadc",
+   "addr": "0x1bfadc",
+   "ptr": [
+    "0x13f930"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}明日までただじっと待つのは{nl}耐えられないわ。{nl}これって、いい機会だと思うし。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_085_1bfb38",
+   "addr": "0x1bfb38",
+   "ptr": [
+    "0x13f934"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_086_1bfb58",
+   "addr": "0x1bfb58",
+   "ptr": [
+    "0x13f938"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}沙織さん、{nl}そんな悠長なことを――",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_087_1bfb88",
+   "addr": "0x1bfb88",
+   "ptr": [
+    "0x13f93c"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}私は紫音ちゃんを誘ってるんです。{nl}紫音ちゃん、{nl}私の誘い受けてくれるかしら？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_088_1bfbe4",
+   "addr": "0x1bfbe4",
+   "ptr": [
+    "0x13f940"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "　{nl}はい！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_089_1bfbf0",
+   "addr": "0x1bfbf0",
+   "ptr": [
+    "0x13f944"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『はい！』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_090_1bfc08",
+   "addr": "0x1bfc08",
+   "ptr": [
+    "0x13f948"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}ちょ、紫音まで！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_091_1bfc24",
+   "addr": "0x1bfc24",
+   "ptr": [
+    "0x13f94c"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}……いいんじゃないですか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_092_1bfc4c",
+   "addr": "0x1bfc4c",
+   "ptr": [
+    "0x13f950"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "別に、将棋盤に仕掛けが{nl}してあるわけでもなさそうだし。{nl}心配はいりませんよ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_093_1bfc98",
+   "addr": "0x1bfc98",
+   "ptr": [
+    "0x13f954"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}いや、まあ、それはそうだけど。{nl}……はあ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_094_1bfcd0",
+   "addr": "0x1bfcd0",
+   "ptr": [
+    "0x13f958"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}それじゃあ、紫音ちゃん。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_095_1bfcf8",
+   "addr": "0x1bfcf8",
+   "ptr": [
+    "0x13f95c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "よろしく{nl}お願い{nl}します",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_096_1bfd10",
+   "addr": "0x1bfd10",
+   "ptr": [
+    "0x13f960"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『よろしくお願いします』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_097_1bfd38",
+   "addr": "0x1bfd38",
+   "ptr": [
+    "0x13f964"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}お願いします。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_098_1bfd58",
+   "addr": "0x1bfd58",
+   "ptr": [
+    "0x13f970"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}紫音ちゃん、強くなったわね。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_099_1bfd84",
+   "addr": "0x1bfd84",
+   "ptr": [
+    "0x13f974"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "沙織さんと{nl}対局{nl}するのは{nl}とっても{nl}楽しいです",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_100_1bfdb4",
+   "addr": "0x1bfdb4",
+   "ptr": [
+    "0x13f978"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『沙織さんと対局するのは、{nl}とっても楽しいです』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_101_1bfdf4",
+   "addr": "0x1bfdf4",
+   "ptr": [
+    "0x13f97c"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}そういってくれるのは{nl}嬉しいけど…。{nl}今度は負けないわよ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_102_1bfe3c",
+   "addr": "0x1bfe3c",
+   "ptr": [
+    "0x13f980"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "次も{nl}負け{nl}ません！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_103_1bfe50",
+   "addr": "0x1bfe50",
+   "ptr": [
+    "0x13f984"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『次も負けません！』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_104_1bfe74",
+   "addr": "0x1bfe74",
+   "ptr": [
+    "0x13f988"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}……ふふ。{nl}うん、お互い頑張ろうね。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_105_1bfea8",
+   "addr": "0x1bfea8",
+   "ptr": [
+    "0x13f98c"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}ほんと{nl}昨夜は何もなくてよかったわ。{nl}紫音ちゃん、よく眠れた？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_106_1bfef4",
+   "addr": "0x1bfef4",
+   "ptr": [
+    "0x13f990"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "　{nl}はい！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_107_1bff00",
+   "addr": "0x1bff00",
+   "ptr": [
+    "0x13f994"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『はい！』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_108_1bff18",
+   "addr": "0x1bff18",
+   "ptr": [
+    "0x13f998"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}――しっかり朝食も食べたし。{nl}あとはバスの時間を間違えないで、{nl}停留所に行けば問題ない。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_109_1bff7c",
+   "addr": "0x1bff7c",
+   "ptr": [
+    "0x13f99c"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}問題なのは、久谷さんが{nl}少し寝不足なことくらいかしら。{nl}昨夜、{nl}見張り番しててくれたみたいよ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_110_1bffe4",
+   "addr": "0x1bffe4",
+   "ptr": [
+    "0x13f9a0"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}……気づかなかったわ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_111_1c000c",
+   "addr": "0x1c000c",
+   "ptr": [
+    "0x13f9a4"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}いや、当然のことだよ。{nl}沙織さんたちに何かあったら……{nl}その…大変だしな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_112_1c0060",
+   "addr": "0x1c0060",
+   "ptr": [
+    "0x13f9a8"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}ありがとう…。{nl}少し、見直したわ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_113_1c0094",
+   "addr": "0x1c0094",
+   "ptr": [
+    "0x13f9ac"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}いやっ……！{nl}そんな、それほどでもっ…。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_114_1c00c8",
+   "addr": "0x1c00c8",
+   "ptr": [
+    "0x13f9b0"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "さすが{nl}大人です",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_115_1c00d8",
+   "addr": "0x1c00d8",
+   "ptr": [
+    "0x13f9b4"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『さすが大人です』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_116_1c00f8",
+   "addr": "0x1c00f8",
+   "ptr": [
+    "0x13f9b8"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "屋敷の外から大勢の人たちの{nl}ざわめきと足音が聞こえてきた…",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_117_1c0134",
+   "addr": "0x1c0134",
+   "ptr": [
+    "0x13f9bc"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}？？？？？？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_118_1c0150",
+   "addr": "0x1c0150",
+   "ptr": [
+    "0x13f9c0"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}……なにか聞こえない？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_119_1c0178",
+   "addr": "0x1c0178",
+   "ptr": [
+    "0x13f9c4"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}……！？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_120_1c018c",
+   "addr": "0x1c018c",
+   "ptr": [
+    "0x13f9c8"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}誰か、来たわ！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_121_1c01ac",
+   "addr": "0x1c01ac",
+   "ptr": [
+    "0x13f9cc"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}……っ！{nl}危ないから、紫音は俺のそばに！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_122_1c01e0",
+   "addr": "0x1c01e0",
+   "ptr": [
+    "0x13f9d0"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_123_1c01fc",
+   "addr": "0x1c01fc",
+   "ptr": [
+    "0x13f9d4"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "歩は外に飛び出した。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_124_1c0214",
+   "addr": "0x1c0214",
+   "ptr": [
+    "0x13f9d8"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}ちょっ……！{nl}待て、斉藤さんっ！！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_125_1c0244",
+   "addr": "0x1c0244",
+   "ptr": [
+    "0x13f9dc"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}私たちも行きましょう！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_126_1c026c",
+   "addr": "0x1c026c",
+   "ptr": [
+    "0x13f9e0"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}ええ～～っ！！！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_127_1c0288",
+   "addr": "0x1c0288",
+   "ptr": [
+    "0x13f9e4"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}よう、紫音！{nl}ちゃんと来てたな！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_128_1c02b8",
+   "addr": "0x1c02b8",
+   "ptr": [
+    "0x13f9e8"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}！！！！！！！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_129_1c02d4",
+   "addr": "0x1c02d4",
+   "ptr": [
+    "0x13f9ec"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}お、久谷も早かったな！{nl}いい心がけだ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_130_1c0308",
+   "addr": "0x1c0308",
+   "ptr": [
+    "0x13f9f0"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "二階堂さんも斉藤さんも、{nl}もう到着してるとは…。{nl}若い方たちは違うな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_131_1c0350",
+   "addr": "0x1c0350",
+   "ptr": [
+    "0x13f9f4"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}安岡先生……？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_132_1c036c",
+   "addr": "0x1c036c",
+   "ptr": [
+    "0x13f9f8"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}なんだ、妙な顔して。{nl}おはよう、良い天気だなあ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_133_1c03ac",
+   "addr": "0x1c03ac",
+   "ptr": [
+    "0x13f9fc"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}お、おはようございます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_134_1c03d0",
+   "addr": "0x1c03d0",
+   "ptr": [
+    "0x13fa00"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}おはようございます……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_135_1c03f8",
+   "addr": "0x1c03f8",
+   "ptr": [
+    "0x13fa04"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}？？？？？？？？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_136_1c0418",
+   "addr": "0x1c0418",
+   "ptr": [
+    "0x13fa08"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}どうした紫音まで、{nl}不思議そうな顔をして。{nl}久谷、おまえもどうしたんだ？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_137_1c046c",
+   "addr": "0x1c046c",
+   "ptr": [
+    "0x13fa0c"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}ちょ、ちょっと待ってくださいよ、{nl}師匠！{nl}どうして師匠がここに？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_138_1c04b8",
+   "addr": "0x1c04b8",
+   "ptr": [
+    "0x13fa10"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "いったいどうなってるんだ…！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_139_1c04d8",
+   "addr": "0x1c04d8",
+   "ptr": [
+    "0x13fa14"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}……久谷、すこし落ち着け。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_140_1c0500",
+   "addr": "0x1c0500",
+   "ptr": [
+    "0x13fa18"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}師匠こそ、{nl}なに呑気に構えてるんですか！{nl}紫音の一大事だって言うのに――",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_141_1c0554",
+   "addr": "0x1c0554",
+   "ptr": [
+    "0x13fa1c"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}……紫音の？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_142_1c0570",
+   "addr": "0x1c0570",
+   "ptr": [
+    "0x13fa20"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_143_1c0590",
+   "addr": "0x1c0590",
+   "ptr": [
+    "0x13fa24"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}……いったい、なんの話だ？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_144_1c05b8",
+   "addr": "0x1c05b8",
+   "ptr": [
+    "0x13fa28"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}――と、いうわけです！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_145_1c05dc",
+   "addr": "0x1c05dc",
+   "ptr": [
+    "0x13fa2c"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}興奮するな、久谷。{nl}俺も、そんな話は初耳だぞ？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_146_1c0618",
+   "addr": "0x1c0618",
+   "ptr": [
+    "0x13fa30"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "おまえたちは、今回開催される{nl}大会の招待を受けている。{nl}それで、{nl}ここに来ているんだとばかり……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_147_1c0678",
+   "addr": "0x1c0678",
+   "ptr": [
+    "0x13fa34"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}大会…ですか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_148_1c0694",
+   "addr": "0x1c0694",
+   "ptr": [
+    "0x13fa38"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}プロアマ混合の、{nl}若手だけを選抜した大会だ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_149_1c06d0",
+   "addr": "0x1c06d0",
+   "ptr": [
+    "0x13fa3c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "女流棋士からは、紫音、{nl}二階堂さん、斉藤さんの三人が{nl}選ばれている。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_150_1c0714",
+   "addr": "0x1c0714",
+   "ptr": [
+    "0x13fa40"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}！！！！！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_151_1c072c",
+   "addr": "0x1c072c",
+   "ptr": [
+    "0x13fa44"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}……え？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_152_1c0744",
+   "addr": "0x1c0744",
+   "ptr": [
+    "0x13fa48"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}……っ！？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_153_1c075c",
+   "addr": "0x1c075c",
+   "ptr": [
+    "0x13fa4c"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}こちらは私と共に大会委員を{nl}任された鈴木さん。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_154_1c0798",
+   "addr": "0x1c0798",
+   "ptr": [
+    "0x13fa50"
+   ],
+   "box": "story",
+   "speaker": "鈴木俊男",
+   "max": 0,
+   "jp": "【鈴木俊男】{nl}はじめまして、鈴木と申します。{nl}今度の大会の委員を{nl}務めさせていただきます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_155_1c07f0",
+   "addr": "0x1c07f0",
+   "ptr": [
+    "0x13fa54"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "みなさん、よろしくお願いします。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_156_1c0814",
+   "addr": "0x1c0814",
+   "ptr": [
+    "0x13fa58"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}一緒にきたみんなは、{nl}大会の招待状を受け取った{nl}若手棋士たちだ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_157_1c0860",
+   "addr": "0x1c0860",
+   "ptr": [
+    "0x13fa5c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "久谷、おまえを含め、{nl}二階堂さんと斉藤さんにも{nl}この大会の招待状が{nl}届いているはずなんだが……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_158_1c08c0",
+   "addr": "0x1c08c0",
+   "ptr": [
+    "0x13fa60"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}まさか招待状ではなく{nl}脅迫状まがいのものが{nl}来ていたとは。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_159_1c0908",
+   "addr": "0x1c0908",
+   "ptr": [
+    "0x13fa64"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_160_1c0924",
+   "addr": "0x1c0924",
+   "ptr": [
+    "0x13fa68"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}手違いにしても…妙な話だ。{nl}何か聞いているかい、鈴木さん。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_161_1c096c",
+   "addr": "0x1c096c",
+   "ptr": [
+    "0x13fa6c"
+   ],
+   "box": "story",
+   "speaker": "鈴木俊男",
+   "max": 0,
+   "jp": "【鈴木俊男】{nl}いいえ、私も寝耳に水です。{nl}現に彼ら以外の棋士たちには、{nl}こうして大会からの招待状が{nl}届いておりますし。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_162_1c09e0",
+   "addr": "0x1c09e0",
+   "ptr": [
+    "0x13fa70"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}うーん……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_163_1c09fc",
+   "addr": "0x1c09fc",
+   "ptr": [
+    "0x13fa74"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "ああ、そうだ。{nl}まずはお礼を言わせてくれ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_164_1c0a28",
+   "addr": "0x1c0a28",
+   "ptr": [
+    "0x13fa78"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "久谷、二階堂さん、斉藤さん。{nl}紫音のためにありがとう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_165_1c0a60",
+   "addr": "0x1c0a60",
+   "ptr": [
+    "0x13fa7c"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}わけのわからない{nl}手紙だというのに、紫音のために{nl}かけつけてくれて。{nl}親として心から感謝する。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_166_1c0acc",
+   "addr": "0x1c0acc",
+   "ptr": [
+    "0x13fa80"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}お父さん……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_167_1c0ae8",
+   "addr": "0x1c0ae8",
+   "ptr": [
+    "0x13fa84"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}師匠……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_168_1c0b00",
+   "addr": "0x1c0b00",
+   "ptr": [
+    "0x13fa88"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}安岡先生……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_169_1c0b1c",
+   "addr": "0x1c0b1c",
+   "ptr": [
+    "0x13fa8c"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}……安岡先生、お聞きしても{nl}よろしいですか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_170_1c0b58",
+   "addr": "0x1c0b58",
+   "ptr": [
+    "0x13fa90"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "紫音ちゃんが昨日から{nl}来てたことを{nl}ご存じだったんですか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_171_1c0b94",
+   "addr": "0x1c0b94",
+   "ptr": [
+    "0x13fa94"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}ああ、もちろんだ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_172_1c0bb4",
+   "addr": "0x1c0bb4",
+   "ptr": [
+    "0x13fa98"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}紫音ちゃんは、目が覚めたら{nl}ひとりでここにいたそうですよ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_173_1c0c00",
+   "addr": "0x1c0c00",
+   "ptr": [
+    "0x13fa9c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "いったい{nl}誰が連れてきたんですか？{nl}紫音ちゃん、ここに来たこと{nl}覚えてないそうですよ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_174_1c0c54",
+   "addr": "0x1c0c54",
+   "ptr": [
+    "0x13faa0"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}紫音は母親の幸子と一緒にここに{nl}来たはずだが…？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_175_1c0c94",
+   "addr": "0x1c0c94",
+   "ptr": [
+    "0x13faa4"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}！！！！！！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_176_1c0cb0",
+   "addr": "0x1c0cb0",
+   "ptr": [
+    "0x13faa8"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}まさか紫音…ずっと眠っていて{nl}気づかなかったのか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_177_1c0cf0",
+   "addr": "0x1c0cf0",
+   "ptr": [
+    "0x13faac"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}えーと……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_178_1c0d0c",
+   "addr": "0x1c0d0c",
+   "ptr": [
+    "0x13fab0"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "うーん……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_179_1c0d1c",
+   "addr": "0x1c0d1c",
+   "ptr": [
+    "0x13fab4"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "全然{nl}覚えて{nl}ないです",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_180_1c0d34",
+   "addr": "0x1c0d34",
+   "ptr": [
+    "0x13fab8"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『全然覚えてないです』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_181_1c0d58",
+   "addr": "0x1c0d58",
+   "ptr": [
+    "0x13fabc"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}おいおい………。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_182_1c0d78",
+   "addr": "0x1c0d78",
+   "ptr": [
+    "0x13fac0"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "ごめん{nl}なさい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_183_1c0d88",
+   "addr": "0x1c0d88",
+   "ptr": [
+    "0x13fac4"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『ごめんなさい』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_184_1c0da8",
+   "addr": "0x1c0da8",
+   "ptr": [
+    "0x13fac8"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}いや、{nl}もとはといえば俺が悪いんだ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_185_1c0ddc",
+   "addr": "0x1c0ddc",
+   "ptr": [
+    "0x13facc"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "本当なら紫音は俺と一緒に{nl}ここへ来るはずだった。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_186_1c0e0c",
+   "addr": "0x1c0e0c",
+   "ptr": [
+    "0x13fad0"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "ところが、外せない用事で{nl}一緒に行けなくなってな。{nl}それで、幸子に行って{nl}もらうことにしたんだ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_187_1c0e6c",
+   "addr": "0x1c0e6c",
+   "ptr": [
+    "0x13fad4"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_188_1c0e8c",
+   "addr": "0x1c0e8c",
+   "ptr": [
+    "0x13fad8"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}俺は昨日の最終のバスで{nl}ここに到着する予定でな。{nl}幸子とはそこで交代する{nl}つもりだったんだが…。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_189_1c0ef8",
+   "addr": "0x1c0ef8",
+   "ptr": [
+    "0x13fadc"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}思ったより野暮用に{nl}時間がかかってな。{nl}幸子がいるから大丈夫だろうと、{nl}俺は{nl}今日の朝来ることにしたんだよ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_190_1c0f70",
+   "addr": "0x1c0f70",
+   "ptr": [
+    "0x13fae0"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "うっかりしていた。{nl}行き違ったのかも知れんな……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_191_1c0fa4",
+   "addr": "0x1c0fa4",
+   "ptr": [
+    "0x13fae4"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}でも師匠、奥さんの姿は{nl}見かけてませんけど？{nl}奥さんは紫音を{nl}ひとりにする人じゃないですよ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_192_1c100c",
+   "addr": "0x1c100c",
+   "ptr": [
+    "0x13fae8"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}……あとで連絡してみる。{nl}俺も幸子はここにいるものだと{nl}ばかり思ってたからな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_193_1c1068",
+   "addr": "0x1c1068",
+   "ptr": [
+    "0x13faec"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}携帯は圏外、この家に電話はなし。{nl}これじゃ師匠も奥さんもお互い{nl}確認のしようがないですよね。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_194_1c10d0",
+   "addr": "0x1c10d0",
+   "ptr": [
+    "0x13faf0"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}なに、{nl}ちょっとした擦れ違いだろう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_195_1c1104",
+   "addr": "0x1c1104",
+   "ptr": [
+    "0x13faf4"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "幸子のことは心配するな。{nl}あとで連絡してみる。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_196_1c1134",
+   "addr": "0x1c1134",
+   "ptr": [
+    "0x13faf8"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "いろいろすまなかったな、紫音。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_197_1c1154",
+   "addr": "0x1c1154",
+   "ptr": [
+    "0x13fafc"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（にこっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_198_1c116c",
+   "addr": "0x1c116c",
+   "ptr": [
+    "0x13fb00"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "みんなが{nl}いて{nl}くれたから{nl}大丈夫{nl}でした",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_199_1c1194",
+   "addr": "0x1c1194",
+   "ptr": [
+    "0x13fb04"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『みんながいてくれたから{nl}大丈夫でした』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_200_1c11cc",
+   "addr": "0x1c11cc",
+   "ptr": [
+    "0x13fb08"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}……そうか。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_201_1c11e8",
+   "addr": "0x1c11e8",
+   "ptr": [
+    "0x13fb0c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "しかし、なんで君たちにだけ{nl}変な手紙が来たんだろう。{nl}わけのわからない話だ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_202_1c1234",
+   "addr": "0x1c1234",
+   "ptr": [
+    "0x13fb10"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_203_1c1250",
+   "addr": "0x1c1250",
+   "ptr": [
+    "0x13fb14"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_204_1c126c",
+   "addr": "0x1c126c",
+   "ptr": [
+    "0x13fb18"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}……安岡先生。{nl}こんな状況ですので、{nl}お願いがあります。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_205_1c12b4",
+   "addr": "0x1c12b4",
+   "ptr": [
+    "0x13fb1c"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}大会のことを詳しく話して{nl}いただけませんか？{nl}招待状も見てないし、{nl}私たちは何も知らないんです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_206_1c1324",
+   "addr": "0x1c1324",
+   "ptr": [
+    "0x13fb20"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "手紙のことは{nl}気になりますけど…その…。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_207_1c134c",
+   "addr": "0x1c134c",
+   "ptr": [
+    "0x13fb24"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}沙織さんの言うとおりです。{nl}俺も招待されてるのなら、{nl}やっぱり…{nl}大会の詳細が気になります。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_208_1c13b4",
+   "addr": "0x1c13b4",
+   "ptr": [
+    "0x13fb28"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}そうだな。{nl}では、あらためて説明しよう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_209_1c13ec",
+   "addr": "0x1c13ec",
+   "ptr": [
+    "0x13fb2c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "この大会ははじめに言ったように、{nl}若手のプロアマ混合の大会だ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_210_1c142c",
+   "addr": "0x1c142c",
+   "ptr": [
+    "0x13fb30"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "参加者は成人している者たちも{nl}含め、将来有望と目された若手が{nl}男女プロアマ問わずに選出された。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_211_1c148c",
+   "addr": "0x1c148c",
+   "ptr": [
+    "0x13fb34"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}選出って……誰にですか。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_212_1c14b4",
+   "addr": "0x1c14b4",
+   "ptr": [
+    "0x13fb38"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}この大会の主催者なんだが――{nl}実は、誰の意向なのかは{nl}我々大会委員も知らないんだ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_213_1c1514",
+   "addr": "0x1c1514",
+   "ptr": [
+    "0x13fb3c"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}……！？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_214_1c152c",
+   "addr": "0x1c152c",
+   "ptr": [
+    "0x13fb40"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}なにせ急に決まった大会らしくて、{nl}あちこちバタバタしててなあ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_215_1c1578",
+   "addr": "0x1c1578",
+   "ptr": [
+    "0x13fb44"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}師匠、大会委員なんですよね。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_216_1c15a0",
+   "addr": "0x1c15a0",
+   "ptr": [
+    "0x13fb48"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}そうなんだ、{nl}それも結構急に任命されてな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_217_1c15d8",
+   "addr": "0x1c15d8",
+   "ptr": [
+    "0x13fb4c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "知人のスポンサー筋から、{nl}間接的に{nl}今回の大会の委員を依頼された。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_218_1c161c",
+   "addr": "0x1c161c",
+   "ptr": [
+    "0x13fb50"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}いささか謎の多い大会ではあるが、{nl}関係者はけっこう乗り気だぞ。{nl}若手だけを集めた大会は{nl}いい宣伝になる、と言ってな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_219_1c169c",
+   "addr": "0x1c169c",
+   "ptr": [
+    "0x13fb54"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}まあ、乗り気なのは俺も同じだ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_220_1c16c8",
+   "addr": "0x1c16c8",
+   "ptr": [
+    "0x13fb58"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "なにせ紫音が選ばれたと{nl}聞かされて、気軽に大会委員を{nl}引き受けたからなあ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_221_1c1714",
+   "addr": "0x1c1714",
+   "ptr": [
+    "0x13fb5c"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}師匠……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_222_1c172c",
+   "addr": "0x1c172c",
+   "ptr": [
+    "0x13fb60"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（くすっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_223_1c1744",
+   "addr": "0x1c1744",
+   "ptr": [
+    "0x13fb64"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}それで、{nl}大会はここで行われるんですね。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_224_1c177c",
+   "addr": "0x1c177c",
+   "ptr": [
+    "0x13fb68"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}そうだ、{nl}ここが予選兼決勝の会場だ。{nl}ここで、Ａブロックの{nl}予選リーグが行われる。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_225_1c17dc",
+   "addr": "0x1c17dc",
+   "ptr": [
+    "0x13fb6c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "同時に、別の場所でＢブロックの{nl}予選も行われている。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_226_1c1810",
+   "addr": "0x1c1810",
+   "ptr": [
+    "0x13fb70"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}それぞれＡブロック８名、{nl}Ｂブロック８名、合計１６人が{nl}予選に参加する。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_227_1c1864",
+   "addr": "0x1c1864",
+   "ptr": [
+    "0x13fb74"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}……予選参加者は１６名…。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_228_1c188c",
+   "addr": "0x1c188c",
+   "ptr": [
+    "0x13fb78"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}その中から、ＡＢブロック共に{nl}上位４名ずつ、計８名が{nl}この場所で決勝トーナメントに{nl}参加することができる。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_229_1c1904",
+   "addr": "0x1c1904",
+   "ptr": [
+    "0x13fb7c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "決勝出場者は、{nl}後日ここで合流する予定だ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_230_1c1930",
+   "addr": "0x1c1930",
+   "ptr": [
+    "0x13fb80"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}８名で決勝トーナメント…。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_231_1c195c",
+   "addr": "0x1c195c",
+   "ptr": [
+    "0x13fb84"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}大会出場資格があるのは、{nl}大会が招待を決めた１６名のみ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_232_1c19a4",
+   "addr": "0x1c19a4",
+   "ptr": [
+    "0x13fb88"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "そのうち指定された予選会場に{nl}集合した者のみ{nl}参加意思があるとして、{nl}大会への正式参加を認める。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_233_1c1a04",
+   "addr": "0x1c1a04",
+   "ptr": [
+    "0x13fb8c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "……ということだったんだが。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_234_1c1a24",
+   "addr": "0x1c1a24",
+   "ptr": [
+    "0x13fb90"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}なるほど……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_235_1c1a40",
+   "addr": "0x1c1a40",
+   "ptr": [
+    "0x13fb94"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}それなら、私たちには正式な{nl}参加資格がある、と？{nl}結果論になりますけれど……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_236_1c1a9c",
+   "addr": "0x1c1a9c",
+   "ptr": [
+    "0x13fb98"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}うん…まあ、そういうことになる。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_237_1c1acc",
+   "addr": "0x1c1acc",
+   "ptr": [
+    "0x13fb9c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "みんな今大会の招待選手だ。{nl}それは間違いない。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_238_1c1afc",
+   "addr": "0x1c1afc",
+   "ptr": [
+    "0x13fba0"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "しかも今日この場にいるのだから、{nl}正式に参加できる。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_239_1c1b30",
+   "addr": "0x1c1b30",
+   "ptr": [
+    "0x13fba4"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}……事前にまったく{nl}何のお話もないなんて…。{nl}そういうこともあるんですね。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_240_1c1b88",
+   "addr": "0x1c1b88",
+   "ptr": [
+    "0x13fba8"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}師匠はこの大会、{nl}前から知っていたんですよね？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_241_1c1bc4",
+   "addr": "0x1c1bc4",
+   "ptr": [
+    "0x13fbac"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}すまんな、{nl}大会の趣旨を重視して黙ってた。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_242_1c1bfc",
+   "addr": "0x1c1bfc",
+   "ptr": [
+    "0x13fbb0"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "今回の大会は{nl}サプライズ的に行うので、{nl}招待状が届くまでは他言無用と{nl}言われてしまってな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_243_1c1c54",
+   "addr": "0x1c1c54",
+   "ptr": [
+    "0x13fbb4"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}じゃあ、{nl}紫音への招待状は師匠が？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_244_1c1c84",
+   "addr": "0x1c1c84",
+   "ptr": [
+    "0x13fbb8"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}ああ、俺が受け取ってる。{nl}紫音にはここへ連れてきてから{nl}話すつもりだった。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_245_1c1cdc",
+   "addr": "0x1c1cdc",
+   "ptr": [
+    "0x13fbbc"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}そうだったんだ……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_246_1c1d00",
+   "addr": "0x1c1d00",
+   "ptr": [
+    "0x13fbc0"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}せっかくのサプライズが、{nl}混乱させるだけの結果と{nl}なってしまったようだな。{nl}みんな、大会を代表して謝る。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_247_1c1d74",
+   "addr": "0x1c1d74",
+   "ptr": [
+    "0x13fbc4"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "――申し訳ない。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_248_1c1d88",
+   "addr": "0x1c1d88",
+   "ptr": [
+    "0x13fbc8"
+   ],
+   "box": "story",
+   "speaker": "久谷徹",
+   "max": 0,
+   "jp": "【久谷徹】{nl}師匠……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_249_1c1da0",
+   "addr": "0x1c1da0",
+   "ptr": [
+    "0x13fbcc"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}いいえ……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_250_1c1dbc",
+   "addr": "0x1c1dbc",
+   "ptr": [
+    "0x13fbd0"
+   ],
+   "box": "story",
+   "speaker": "斉藤歩",
+   "max": 0,
+   "jp": "【斉藤歩】{nl}……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_251_1c1dd8",
+   "addr": "0x1c1dd8",
+   "ptr": [
+    "0x13fbd4"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}じゃあ、いちおう確認させてくれ。{nl}紫音、{nl}大会に参加する意志はあるか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_252_1c1e2c",
+   "addr": "0x1c1e2c",
+   "ptr": [
+    "0x13fbd8"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "　{nl}はい！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_253_1c1e38",
+   "addr": "0x1c1e38",
+   "ptr": [
+    "0x13fbdc"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}『はい！』",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_254_1c1e50",
+   "addr": "0x1c1e50",
+   "ptr": [
+    "0x13fbe0"
+   ],
+   "box": "story",
+   "speaker": "二階堂沙織",
+   "max": 0,
+   "jp": "【二階堂沙織】{nl}私も、もちろんあります。{nl}紫音ちゃんと対局したいですから。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_255_1c1e9c",
+   "addr": "0x1c1e9c",
+   "ptr": [
+    "0x13fbe4"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "お互い頑張りましょうね、{nl}紫音ちゃん。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "ch02_256_1c1ec4",
+   "addr": "0x1c1ec4",
+   "ptr": [
+    "0x13fbe8"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}（にこっ）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

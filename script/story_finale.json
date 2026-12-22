@@ -1,0 +1,286 @@
+{
+ "region": "story_finale",
+ "range": "0x1d877c..0x1d8a0a",
+ "entries": [
+  {
+   "id": "fin_000_1d877c",
+   "addr": "0x1d877c",
+   "ptr": [
+    "0x14a71c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "……………………",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "fin_001_1d8790",
+   "addr": "0x1d8790",
+   "ptr": [
+    "0x14a720"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "――手紙もある。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "fin_002_1d87a4",
+   "addr": "0x1d87a4",
+   "ptr": [
+    "0x14a724"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "何が書いてあるんだろう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "fin_003_1d87c0",
+   "addr": "0x1d87c0",
+   "ptr": [
+    "0x14a728"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "えーと……。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "fin_004_1d87d0",
+   "addr": "0x1d87d0",
+   "ptr": [
+    "0x14a72c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "優勝、本当におめでとう、紫音。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "fin_005_1d87f0",
+   "addr": "0x1d87f0",
+   "ptr": [
+    "0x14a730"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "これは、お父さんと{nl}お母さんから贈り物です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "fin_006_1d881c",
+   "addr": "0x1d881c",
+   "ptr": [
+    "0x14a734"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "お父さんからは将棋の駒。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "fin_007_1d8838",
+   "addr": "0x1d8838",
+   "ptr": [
+    "0x14a738"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "お母さんからは着物です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "fin_008_1d8854",
+   "addr": "0x1d8854",
+   "ptr": [
+    "0x14a73c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "これからは{nl}必要な時も出てくるでしょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "fin_009_1d887c",
+   "addr": "0x1d887c",
+   "ptr": [
+    "0x14a740"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "紫音、本当によく頑張りました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "fin_010_1d889c",
+   "addr": "0x1d889c",
+   "ptr": [
+    "0x14a744"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "紫音はお父さんとお母さんの{nl}大切な娘です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "fin_011_1d88c8",
+   "addr": "0x1d88c8",
+   "ptr": [
+    "0x14a748"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "疲れた時は{nl}この家でゆっくり休みなさい。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "fin_012_1d88f0",
+   "addr": "0x1d88f0",
+   "ptr": [
+    "0x14a74c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "あたしたちはいつでも{nl}あなたを見守っています。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "fin_013_1d8920",
+   "addr": "0x1d8920",
+   "ptr": [
+    "0x14a750"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "お父さんとお母さんより。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "fin_014_1d893c",
+   "addr": "0x1d893c",
+   "ptr": [
+    "0x14a754"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}ありがとう、お父さんお母さん。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "fin_015_1d8968",
+   "addr": "0x1d8968",
+   "ptr": [
+    "0x14a758"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "これからも、{nl}精一杯将棋を続けます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "fin_016_1d898c",
+   "addr": "0x1d898c",
+   "ptr": [
+    "0x14a75c"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "……ずっと、見守っていてね…。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "fin_017_1d89ac",
+   "addr": "0x1d89ac",
+   "ptr": [
+    "0x14a760"
+   ],
+   "box": "story",
+   "speaker": "安岡信次",
+   "max": 0,
+   "jp": "【安岡信次】{nl}おーい、紫音。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "fin_018_1d89c8",
+   "addr": "0x1d89c8",
+   "ptr": [
+    "0x14a764"
+   ],
+   "box": "story",
+   "speaker": "",
+   "max": 0,
+   "jp": "早く下に降りて来い。{nl}ご馳走が待ってるぞ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "fin_019_1d89f4",
+   "addr": "0x1d89f4",
+   "ptr": [
+    "0x14a768"
+   ],
+   "box": "story",
+   "speaker": "安岡紫音",
+   "max": 0,
+   "jp": "【安岡紫音】{nl}はーい！",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

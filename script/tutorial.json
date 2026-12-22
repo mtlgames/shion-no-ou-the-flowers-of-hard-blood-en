@@ -1,0 +1,6110 @@
+{
+ "region": "tutorial",
+ "range": "0x1b50a0..0x1ba07c",
+ "entries": [
+  {
+   "id": "tut_000_1b50a0",
+   "addr": "0x1b50a0",
+   "ptr": [
+    "0x135b20"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "受講する{nl}項目を{nl}選んで{nl}ください",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_001_1b50c0",
+   "addr": "0x1b50c0",
+   "ptr": [
+    "0x135b2c"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "kmenu",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_002_1b50c8",
+   "addr": "0x1b50c8",
+   "ptr": [
+    "0x135b30"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "koma",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_003_1b50d0",
+   "addr": "0x1b50d0",
+   "ptr": [
+    "0x135c2c"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "kouza%d",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_004_1b50d8",
+   "addr": "0x1b50d8",
+   "ptr": [
+    "0x135c34"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "k%dtext",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_005_1b50e0",
+   "addr": "0x1b50e0",
+   "ptr": [
+    "0x136488"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "MochiNUMBERtest( ((((mykoma)&~64)&~32)&~16))",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_006_1b5110",
+   "addr": "0x1b5110",
+   "ptr": [
+    "0x13648c"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "kouza.c",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_007_1b5118",
+   "addr": "0x1b5118",
+   "ptr": [
+    "0x136494"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "MOCHItest( 1, ((((mykoma)&~64)&~32)&~16))",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_008_1b5144",
+   "addr": "0x1b5144",
+   "ptr": [
+    "0x136498"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "kouza.c",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_009_1b514c",
+   "addr": "0x1b514c",
+   "ptr": [
+    "0x13649c"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "MOCHItest( 0, ((((mykoma)&~64)&~32)&~16))",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_010_1b5178",
+   "addr": "0x1b5178",
+   "ptr": [
+    "0x1364a0"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "kouza.c",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_011_1b5180",
+   "addr": "0x1b5180",
+   "ptr": [
+    "0x1364a8"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "NUMBERtest( out->from_x, out->from_y)",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_012_1b51a8",
+   "addr": "0x1b51a8",
+   "ptr": [
+    "0x1364ac"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "kouza.c",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_013_1b51b0",
+   "addr": "0x1b51b0",
+   "ptr": [
+    "0x1364b4"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "KomaInfoTest(kyoku, out->my_number)",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_014_1b51d4",
+   "addr": "0x1b51d4",
+   "ptr": [
+    "0x1364b8"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "kouza.c",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_015_1b51dc",
+   "addr": "0x1b51dc",
+   "ptr": [
+    "0x1364c0"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "((((out->my_koma) & ~32) & ~64))==UndoMaskSENGO((((out->my_koma) & ~32) & ~64))",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_016_1b522c",
+   "addr": "0x1b522c",
+   "ptr": [
+    "0x1364c4"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "kouza.c",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_017_1b5234",
+   "addr": "0x1b5234",
+   "ptr": [
+    "0x1364d0"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "NUMBERtest( out->to_x, out->to_y)",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_018_1b5258",
+   "addr": "0x1b5258",
+   "ptr": [
+    "0x1364d4"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "kouza.c",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_019_1b5260",
+   "addr": "0x1b5260",
+   "ptr": [
+    "0x1364d8"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "KomaInfoTest(kyoku, out->his_number)",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_020_1b5288",
+   "addr": "0x1b5288",
+   "ptr": [
+    "0x1364dc"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "kouza.c",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_021_1b5290",
+   "addr": "0x1b5290",
+   "ptr": [
+    "0x136b48"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "(int)((&kkyoku)->teban)==0||(int)((&kkyoku)->teban)==1",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_022_1b52c8",
+   "addr": "0x1b52c8",
+   "ptr": [
+    "0x136b4c"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "kouza.c",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_023_1b52d0",
+   "addr": "0x1b52d0",
+   "ptr": [
+    "0x136b60"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "(int)((&kkyoku)->teban)==0||(int)((&kkyoku)->teban)==1",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_024_1b5308",
+   "addr": "0x1b5308",
+   "ptr": [
+    "0x136b64"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "kouza.c",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_025_1b5310",
+   "addr": "0x1b5310",
+   "ptr": [
+    "0x136b68"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "(int)((&kkyoku)->teban)==0||(int)((&kkyoku)->teban)==1",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_026_1b5348",
+   "addr": "0x1b5348",
+   "ptr": [
+    "0x136b6c"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "kouza.c",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_027_1b5350",
+   "addr": "0x1b5350",
+   "ptr": [
+    "0x136b70"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "(int)((&kkyoku)->teban)==0||(int)((&kkyoku)->teban)==1",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_028_1b5388",
+   "addr": "0x1b5388",
+   "ptr": [
+    "0x136b74"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "kouza.c",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_029_1b5390",
+   "addr": "0x1b5390",
+   "ptr": [
+    "0x136b78"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "KIKItest((((int)(&kkyoku)->teban)^1), (int)((((int)((&kkyoku)->teban)==0||(int)((&kkyoku)->teban)==1) ? ((void) 0) : __msl_assertion_failed(\"(int)((&kkyoku)->teban)==0||(int)((&kkyoku)->teban)==1\",\"kouza.c\", __func__,303)),((&kkyoku))->koma_info[(int)((int)((&kkyoku)->teban)) + KomaInfoHead[8]]).x, (int)((((int)((&kkyoku)->teban)==0||(int)((&kkyoku)->teban)==1) ? ((void) 0) : __msl_assertion_failed(\"(int)((&kkyoku)->teban)==0||(int)((&kkyoku)->teban)==1\",\"kouza.c\", __func__,303)),((&kkyoku))->koma_info[(int)((int)((&kkyoku)->teban)) + KomaInfoHead[8]]).y)",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_030_1b55c4",
+   "addr": "0x1b55c4",
+   "ptr": [
+    "0x136b7c"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "kouza.c",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_031_1b55cc",
+   "addr": "0x1b55cc",
+   "ptr": [
+    "0x136b80"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "(int)((&kkyoku)->teban)==0||(int)((&kkyoku)->teban)==1",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_032_1b5604",
+   "addr": "0x1b5604",
+   "ptr": [
+    "0x136b84"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "kouza.c",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_033_1b560c",
+   "addr": "0x1b560c",
+   "ptr": [
+    "0x136b88"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "(int)((&kkyoku)->teban)==0||(int)((&kkyoku)->teban)==1",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_034_1b5644",
+   "addr": "0x1b5644",
+   "ptr": [
+    "0x136b8c"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "kouza.c",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_035_1b564c",
+   "addr": "0x1b564c",
+   "ptr": [
+    "0x13715c"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "(int)((&kkyoku)->teban)==0||(int)((&kkyoku)->teban)==1",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_036_1b5684",
+   "addr": "0x1b5684",
+   "ptr": [
+    "0x137160"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "kouza.c",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_037_1b568c",
+   "addr": "0x1b568c",
+   "ptr": [
+    "0x137170"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "(int)((&kkyoku)->teban)==0||(int)((&kkyoku)->teban)==1",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_038_1b56c4",
+   "addr": "0x1b56c4",
+   "ptr": [
+    "0x137174"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "kouza.c",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_039_1b56cc",
+   "addr": "0x1b56cc",
+   "ptr": [
+    "0x137178"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "(int)((&kkyoku)->teban)==0||(int)((&kkyoku)->teban)==1",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_040_1b5704",
+   "addr": "0x1b5704",
+   "ptr": [
+    "0x13717c"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "kouza.c",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_041_1b570c",
+   "addr": "0x1b570c",
+   "ptr": [
+    "0x137180"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "(int)((&kkyoku)->teban)==0||(int)((&kkyoku)->teban)==1",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_042_1b5744",
+   "addr": "0x1b5744",
+   "ptr": [
+    "0x137184"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "kouza.c",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_043_1b574c",
+   "addr": "0x1b574c",
+   "ptr": [
+    "0x137188"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "KIKItest((((int)(&kkyoku)->teban)^1), (int)((((int)((&kkyoku)->teban)==0||(int)((&kkyoku)->teban)==1) ? ((void) 0) : __msl_assertion_failed(\"(int)((&kkyoku)->teban)==0||(int)((&kkyoku)->teban)==1\",\"kouza.c\", __func__,328)),((&kkyoku))->koma_info[(int)((int)((&kkyoku)->teban)) + KomaInfoHead[8]]).x, (int)((((int)((&kkyoku)->teban)==0||(int)((&kkyoku)->teban)==1) ? ((void) 0) : __msl_assertion_failed(\"(int)((&kkyoku)->teban)==0||(int)((&kkyoku)->teban)==1\",\"kouza.c\", __func__,328)),((&kkyoku))->koma_info[(int)((int)((&kkyoku)->teban)) + KomaInfoHead[8]]).y)",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_044_1b5980",
+   "addr": "0x1b5980",
+   "ptr": [
+    "0x13718c"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "kouza.c",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_045_1b5988",
+   "addr": "0x1b5988",
+   "ptr": [
+    "0x137190"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "(int)((&kkyoku)->teban)==0||(int)((&kkyoku)->teban)==1",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_046_1b59c0",
+   "addr": "0x1b59c0",
+   "ptr": [
+    "0x137194"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "kouza.c",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_047_1b59c8",
+   "addr": "0x1b59c8",
+   "ptr": [
+    "0x137198"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "(int)((&kkyoku)->teban)==0||(int)((&kkyoku)->teban)==1",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_048_1b5a00",
+   "addr": "0x1b5a00",
+   "ptr": [
+    "0x13719c"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "kouza.c",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_049_1b5a08",
+   "addr": "0x1b5a08",
+   "ptr": [
+    "0x1371a4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "その手では、{nl}詰みません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_050_1b5a24",
+   "addr": "0x1b5a24",
+   "ptr": [
+    "0x1371a8"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "王手になっていません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_051_1b5a3c",
+   "addr": "0x1b5a3c",
+   "ptr": [
+    "0x1371ac"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "もう一度よく考えて打ってください。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_052_1b5a60",
+   "addr": "0x1b5a60",
+   "ptr": [
+    "0x137fd8"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "これから{nl}将棋入門講座を{nl}始めます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_053_1b5a84",
+   "addr": "0x1b5a84",
+   "ptr": [
+    "0x137fdc"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "最初に将棋とは{nl}どういうものかを{nl}説明いたします。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_054_1b5ab8",
+   "addr": "0x1b5ab8",
+   "ptr": [
+    "0x137fe0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "■将棋とは",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_055_1b5ac4",
+   "addr": "0x1b5ac4",
+   "ptr": [
+    "0x137fe4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "将棋は２人で{nl}行うゲームです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_056_1b5ae4",
+   "addr": "0x1b5ae4",
+   "ptr": [
+    "0x137fe8"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "２人が盤（ばん）{nl}をはさんで向かい{nl}合って、盤の上で{nl}駒（こま）を{nl}交互に動かします。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_057_1b5b38",
+   "addr": "0x1b5b38",
+   "ptr": [
+    "0x137fec"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "１人が続けて{nl}動かすことは{nl}できません。{nl}またパスも{nl}できません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_058_1b5b78",
+   "addr": "0x1b5b78",
+   "ptr": [
+    "0x137ff0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "そして先に相手の{nl}玉（ぎょく）{nl}という駒を{nl}動けなくした方が{nl}勝ちです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_059_1b5bc0",
+   "addr": "0x1b5bc0",
+   "ptr": [
+    "0x137ffc"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "将棋の大事なルールを６つに{nl}まとめてみました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_060_1b5bf0",
+   "addr": "0x1b5bf0",
+   "ptr": [
+    "0x138000"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "１．駒の動かし方は決まっている。{nl}２．相手の駒を取れる。{nl}３．取った駒を使える{nl}（＝「打てる」）。{nl}４．駒の動かし方が変わる{nl}「成り」がある。{nl}５．相手の玉を動けなくすれば{nl}（詰ませば）勝ち。{nl}６．反則がある。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_061_1b5cbc",
+   "addr": "0x1b5cbc",
+   "ptr": [
+    "0x138004"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "これから順に{nl}それぞれの項目を{nl}説明して{nl}いきたいと{nl}思います。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_062_1b5cfc",
+   "addr": "0x1b5cfc",
+   "ptr": [
+    "0x13800c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "■将棋の道具",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_063_1b5d0c",
+   "addr": "0x1b5d0c",
+   "ptr": [
+    "0x138010"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "次に将棋の道具に{nl}ついて説明します。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_064_1b5d30",
+   "addr": "0x1b5d30",
+   "ptr": [
+    "0x138014"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "将棋で遊ぶには{nl}盤と駒が必要です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_065_1b5d54",
+   "addr": "0x1b5d54",
+   "ptr": [
+    "0x138018"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "下画面の大きい{nl}長方形が盤です。{nl}盤をタッチペンで{nl}タッチしてみて{nl}ください。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_066_1b5da0",
+   "addr": "0x1b5da0",
+   "ptr": [
+    "0x138024"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "盤の上に{nl}現れたのが駒です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_067_1b5dbc",
+   "addr": "0x1b5dbc",
+   "ptr": [
+    "0x138028"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "駒は先のとがった{nl}五角形で、{nl}その向きで{nl}敵と味方を{nl}分けています。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_068_1b5e00",
+   "addr": "0x1b5e00",
+   "ptr": [
+    "0x13802c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "ちなみに将棋で{nl}遊ぶことを{nl}将棋を「指す」と{nl}いうので覚えて{nl}おきましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_069_1b5e4c",
+   "addr": "0x1b5e4c",
+   "ptr": [
+    "0x138030"
+   ],
+   "box": "tutorial",
+   "speaker": "駒の数は{nl}８種類40枚",
+   "max": 0,
+   "jp": "【駒の数は{nl}８種類40枚】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_070_1b5e64",
+   "addr": "0x1b5e64",
+   "ptr": [
+    "0x138034"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "将棋の駒は８種類。{nl}敵味方合わせて{nl}40枚使います。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_071_1b5e98",
+   "addr": "0x1b5e98",
+   "ptr": [
+    "0x138038"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "まずは８種類の{nl}駒の名前を{nl}覚えましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_072_1b5ec4",
+   "addr": "0x1b5ec4",
+   "ptr": [
+    "0x13803c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "歩兵～ふひょう",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_073_1b5ed4",
+   "addr": "0x1b5ed4",
+   "ptr": [
+    "0x138040"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "読み方は{nl}「ふひょう」です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_074_1b5ef0",
+   "addr": "0x1b5ef0",
+   "ptr": [
+    "0x138044"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "駒の中では{nl}一番数が多くて{nl}18枚あります。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_075_1b5f1c",
+   "addr": "0x1b5f1c",
+   "ptr": [
+    "0x138048"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "縮めて「歩」{nl}（ふ）と{nl}呼びます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_076_1b5f40",
+   "addr": "0x1b5f40",
+   "ptr": [
+    "0x13804c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "香車～きょうしゃ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_077_1b5f54",
+   "addr": "0x1b5f54",
+   "ptr": [
+    "0x138050"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "読み方は{nl}「きょうしゃ」{nl}です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_078_1b5f74",
+   "addr": "0x1b5f74",
+   "ptr": [
+    "0x138054"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "縮めて「香」{nl}（きょう）と{nl}呼びます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_079_1b5f9c",
+   "addr": "0x1b5f9c",
+   "ptr": [
+    "0x138058"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "桂馬～けいま",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_080_1b5fac",
+   "addr": "0x1b5fac",
+   "ptr": [
+    "0x13805c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "読み方は{nl}「けいま」です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_081_1b5fc8",
+   "addr": "0x1b5fc8",
+   "ptr": [
+    "0x138060"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "縮めて「桂」{nl}（けい）と{nl}呼びます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_082_1b5fec",
+   "addr": "0x1b5fec",
+   "ptr": [
+    "0x138064"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "銀将～ぎんしょう",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_083_1b6000",
+   "addr": "0x1b6000",
+   "ptr": [
+    "0x138068"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "読み方は{nl}「ぎんしょう」{nl}です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_084_1b6020",
+   "addr": "0x1b6020",
+   "ptr": [
+    "0x13806c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "縮めて「銀」{nl}（ぎん）と{nl}呼びます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_085_1b6044",
+   "addr": "0x1b6044",
+   "ptr": [
+    "0x138070"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "金将～きんしょう",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_086_1b6058",
+   "addr": "0x1b6058",
+   "ptr": [
+    "0x138074"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "読み方は{nl}「きんしょう」{nl}です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_087_1b6078",
+   "addr": "0x1b6078",
+   "ptr": [
+    "0x138078"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "縮めて「金」{nl}（きん）と{nl}呼びます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_088_1b609c",
+   "addr": "0x1b609c",
+   "ptr": [
+    "0x13807c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "角行～かくぎょう",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_089_1b60b0",
+   "addr": "0x1b60b0",
+   "ptr": [
+    "0x138080"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "読み方は{nl}「かくぎょう」{nl}です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_090_1b60d0",
+   "addr": "0x1b60d0",
+   "ptr": [
+    "0x138084"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "縮めて「角」{nl}（かく）と{nl}呼びます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_091_1b60f4",
+   "addr": "0x1b60f4",
+   "ptr": [
+    "0x138088"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "飛車～ひしゃ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_092_1b6104",
+   "addr": "0x1b6104",
+   "ptr": [
+    "0x13808c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "読み方は{nl}「ひしゃ」です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_093_1b6120",
+   "addr": "0x1b6120",
+   "ptr": [
+    "0x138090"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "飛車は「飛」{nl}（ひ）と縮めて{nl}呼びます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_094_1b6148",
+   "addr": "0x1b6148",
+   "ptr": [
+    "0x138094"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "王将～おうしょう{nl}玉将～{nl}ぎょくしょう",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_095_1b6170",
+   "addr": "0x1b6170",
+   "ptr": [
+    "0x138098"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "将棋で一番{nl}大事な駒です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_096_1b618c",
+   "addr": "0x1b618c",
+   "ptr": [
+    "0x13809c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "この駒が{nl}動けなくなる{nl}（取られる）と{nl}負けです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_097_1b61bc",
+   "addr": "0x1b61bc",
+   "ptr": [
+    "0x1380a0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "王将（おう{nl}しょう）・{nl}玉将（ぎょく{nl}しょう）は{nl}読み方は違い{nl}ますが、動きも{nl}価値も同じです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_098_1b6218",
+   "addr": "0x1b6218",
+   "ptr": [
+    "0x1380a4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "王将を縮めて{nl}王（おう）、{nl}玉将を縮めて{nl}玉（ぎょく）と{nl}呼びます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_099_1b625c",
+   "addr": "0x1b625c",
+   "ptr": [
+    "0x1380a8"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "王と玉はまったく{nl}同じ駒なので、{nl}今後はどちらも{nl}「玉」として{nl}説明します。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_100_1b62a8",
+   "addr": "0x1b62a8",
+   "ptr": [
+    "0x1380ac"
+   ],
+   "box": "tutorial",
+   "speaker": "盤は９×９の81マス",
+   "max": 0,
+   "jp": "【盤は９×９の81マス】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_101_1b62c0",
+   "addr": "0x1b62c0",
+   "ptr": [
+    "0x1380b0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "盤にはたて横に線が引いてあり、{nl}小さな長方形がたてに９個、{nl}横に９個、合計81個あります。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_102_1b6318",
+   "addr": "0x1b6318",
+   "ptr": [
+    "0x1380b4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "このマス目に駒を置き、{nl}自分と相手が１手ずつ交互に{nl}指します。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_103_1b6358",
+   "addr": "0x1b6358",
+   "ptr": [
+    "0x1380b8"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "盤の上と横に数字が{nl}書いてありますが、これは{nl}駒の位置を示すときに使います。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_104_1b63a4",
+   "addr": "0x1b63a4",
+   "ptr": [
+    "0x1380bc"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "たての列を「筋」、{nl}横の列を「段」といいます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_105_1b63d4",
+   "addr": "0x1b63d4",
+   "ptr": [
+    "0x1380c0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "「筋」は右から{nl}順に１から９で{nl}「段」は上から{nl}順に一から九で{nl}表します。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_106_1b641c",
+   "addr": "0x1b641c",
+   "ptr": [
+    "0x1380c4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "盤上の飛は{nl}２筋の八段目に{nl}あるので{nl}「２八飛」と{nl}示します。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_107_1b6458",
+   "addr": "0x1b6458",
+   "ptr": [
+    "0x1380c8"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "（筋→段→駒）の{nl}順で示します。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_108_1b6478",
+   "addr": "0x1b6478",
+   "ptr": [
+    "0x1380cc"
+   ],
+   "box": "tutorial",
+   "speaker": "駒を置く駒台",
+   "max": 0,
+   "jp": "【駒を置く駒台】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_109_1b648c",
+   "addr": "0x1b648c",
+   "ptr": [
+    "0x1380d4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "盤の隣にある{nl}四角い台を{nl}「駒台」{nl}（こまだい）と{nl}いいます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_110_1b64c8",
+   "addr": "0x1b64c8",
+   "ptr": [
+    "0x1380d8"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "相手から{nl}取った駒を{nl}ここに置きます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_111_1b64f0",
+   "addr": "0x1b64f0",
+   "ptr": [
+    "0x1380dc"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "駒の種類、{nl}盤のマス目とも{nl}はじめは複雑に{nl}感じるかも{nl}しれませんが、{nl}自然に{nl}身に付きますので{nl}心配はいりません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_112_1b6560",
+   "addr": "0x1b6560",
+   "ptr": [
+    "0x1380e0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "■駒の並べ方",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_113_1b6570",
+   "addr": "0x1b6570",
+   "ptr": [
+    "0x1380e4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "駒は最初の配置が{nl}決まっています。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_114_1b6594",
+   "addr": "0x1b6594",
+   "ptr": [
+    "0x1380e8"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "駒の配置は{nl}下画面の通りです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_115_1b65b4",
+   "addr": "0x1b65b4",
+   "ptr": [
+    "0x1380ec"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "一段目に{nl}玉をはさんで{nl}金・銀・桂・香を{nl}２枚ずつ、{nl}８八に角を、{nl}２八に飛を、{nl}三段目に歩を{nl}並べます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_116_1b6618",
+   "addr": "0x1b6618",
+   "ptr": [
+    "0x1380f0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "相手の駒もこれを{nl}ひっくり返した{nl}ように並べます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_117_1b664c",
+   "addr": "0x1b664c",
+   "ptr": [
+    "0x1380f4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "角と飛を逆に{nl}並べないように{nl}注意してください。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_118_1b667c",
+   "addr": "0x1b667c",
+   "ptr": [
+    "0x138100"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "次に駒を並べる{nl}順番を紹介します。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_119_1b66a0",
+   "addr": "0x1b66a0",
+   "ptr": [
+    "0x138104"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "一番多く{nl}使われている{nl}「大橋流」という{nl}並べ方です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_120_1b66d4",
+   "addr": "0x1b66d4",
+   "ptr": [
+    "0x138108"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "玉を中心に{nl}左、右の順番で{nl}左右対称に{nl}並べます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_121_1b6704",
+   "addr": "0x1b6704",
+   "ptr": [
+    "0x13810c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "玉～金～銀～桂～{nl}香～角～飛～歩の{nl}順です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_122_1b6730",
+   "addr": "0x1b6730",
+   "ptr": [
+    "0x138110"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "歩は一段目の{nl}並べ方と同じく{nl}中央をはさんで{nl}左、右の順番です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_123_1b6770",
+   "addr": "0x1b6770",
+   "ptr": [
+    "0x138114"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "駒の並べ方は{nl}基本なので{nl}しっかり覚えて{nl}ください。特に{nl}角と飛の位置が{nl}ポイントです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_124_1b67c4",
+   "addr": "0x1b67c4",
+   "ptr": [
+    "0x138118"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "■駒の動かし方",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_125_1b67d4",
+   "addr": "0x1b67d4",
+   "ptr": [
+    "0x13811c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "駒は動かし方が{nl}決まっています。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_126_1b67f4",
+   "addr": "0x1b67f4",
+   "ptr": [
+    "0x138120"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "動かし方を{nl}しっかり覚えて{nl}ください。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_127_1b681c",
+   "addr": "0x1b681c",
+   "ptr": [
+    "0x138124"
+   ],
+   "box": "tutorial",
+   "speaker": "歩の動き",
+   "max": 0,
+   "jp": "【歩の動き】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_128_1b682c",
+   "addr": "0x1b682c",
+   "ptr": [
+    "0x138128"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "歩は前に１つ{nl}動くことが{nl}できます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_129_1b6850",
+   "addr": "0x1b6850",
+   "ptr": [
+    "0x13812c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "実際に動かして{nl}みましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_130_1b686c",
+   "addr": "0x1b686c",
+   "ptr": [
+    "0x138130"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "駒を{nl}直接タッチするか、{nl}十字ボタンで{nl}カーソルを{nl}駒の上に移動させ、{nl}Ａボタンを{nl}押してください。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_131_1b68cc",
+   "addr": "0x1b68cc",
+   "ptr": [
+    "0x138140"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "青色の部分が駒を{nl}動かせる場所です。{nl}移動させる位置を{nl}タッチするか、{nl}十字ボタンで{nl}カーソルを{nl}移動させて{nl}Ａボタンで{nl}決定します。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_132_1b694c",
+   "addr": "0x1b694c",
+   "ptr": [
+    "0x138148"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "歩の動き方は{nl}１つ前だけです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_133_1b696c",
+   "addr": "0x1b696c",
+   "ptr": [
+    "0x13814c"
+   ],
+   "box": "tutorial",
+   "speaker": "香の動き",
+   "max": 0,
+   "jp": "【香の動き】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_134_1b697c",
+   "addr": "0x1b697c",
+   "ptr": [
+    "0x138150"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "香はまっすぐ前に{nl}進むことが{nl}できます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_135_1b69a4",
+   "addr": "0x1b69a4",
+   "ptr": [
+    "0x138154"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "実際に動かして{nl}みましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_136_1b69c0",
+   "addr": "0x1b69c0",
+   "ptr": [
+    "0x138160"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "間に{nl}駒があるときは、{nl}駒を通り越して{nl}進むことは{nl}できません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_137_1b6a00",
+   "addr": "0x1b6a00",
+   "ptr": [
+    "0x138164"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "歩と同じで{nl}前に進めるだけで、{nl}横や斜めや{nl}後ろには{nl}動けません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_138_1b6a40",
+   "addr": "0x1b6a40",
+   "ptr": [
+    "0x138168"
+   ],
+   "box": "tutorial",
+   "speaker": "桂の動き",
+   "max": 0,
+   "jp": "【桂の動き】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_139_1b6a50",
+   "addr": "0x1b6a50",
+   "ptr": [
+    "0x13816c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "桂は２マス先の{nl}右か左に{nl}飛ぶことが{nl}できます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_140_1b6a80",
+   "addr": "0x1b6a80",
+   "ptr": [
+    "0x138170"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "実際に動かして{nl}みましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_141_1b6a9c",
+   "addr": "0x1b6a9c",
+   "ptr": [
+    "0x138178"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "駒を{nl}飛び越せるのは{nl}桂馬だけです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_142_1b6ac0",
+   "addr": "0x1b6ac0",
+   "ptr": [
+    "0x13817c"
+   ],
+   "box": "tutorial",
+   "speaker": "銀の動き",
+   "max": 0,
+   "jp": "【銀の動き】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_143_1b6ad0",
+   "addr": "0x1b6ad0",
+   "ptr": [
+    "0x138180"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "銀は{nl}前と斜め４方向に{nl}１マスずつ動け、{nl}合わせて５方向に{nl}動かせる駒です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_144_1b6b1c",
+   "addr": "0x1b6b1c",
+   "ptr": [
+    "0x138184"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "実際に動かして{nl}みましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_145_1b6b38",
+   "addr": "0x1b6b38",
+   "ptr": [
+    "0x138188"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "横と後ろには{nl}動かせません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_146_1b6b54",
+   "addr": "0x1b6b54",
+   "ptr": [
+    "0x13818c"
+   ],
+   "box": "tutorial",
+   "speaker": "金の動き",
+   "max": 0,
+   "jp": "【金の動き】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_147_1b6b64",
+   "addr": "0x1b6b64",
+   "ptr": [
+    "0x138190"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "金は上下左右と{nl}斜め前の６方向に{nl}１マスずつ{nl}動けます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_148_1b6b9c",
+   "addr": "0x1b6b9c",
+   "ptr": [
+    "0x138194"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "実際に動かして{nl}みましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_149_1b6bb8",
+   "addr": "0x1b6bb8",
+   "ptr": [
+    "0x138198"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "斜め後ろには{nl}動かせません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_150_1b6bd4",
+   "addr": "0x1b6bd4",
+   "ptr": [
+    "0x13819c"
+   ],
+   "box": "tutorial",
+   "speaker": "玉の動き",
+   "max": 0,
+   "jp": "【玉の動き】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_151_1b6be4",
+   "addr": "0x1b6be4",
+   "ptr": [
+    "0x1381a0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "玉は上下左右と{nl}斜めの８方向に{nl}１マスずつ{nl}動けます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_152_1b6c18",
+   "addr": "0x1b6c18",
+   "ptr": [
+    "0x1381a4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "玉を動かして{nl}みましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_153_1b6c34",
+   "addr": "0x1b6c34",
+   "ptr": [
+    "0x1381a8"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "この駒が{nl}動けなくなる{nl}（取られる）と{nl}負けです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_154_1b6c64",
+   "addr": "0x1b6c64",
+   "ptr": [
+    "0x1381ac"
+   ],
+   "box": "tutorial",
+   "speaker": "角の動き",
+   "max": 0,
+   "jp": "【角の動き】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_155_1b6c74",
+   "addr": "0x1b6c74",
+   "ptr": [
+    "0x1381b0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "角は斜め４方向に{nl}自由自在に{nl}動けます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_156_1b6c9c",
+   "addr": "0x1b6c9c",
+   "ptr": [
+    "0x1381b4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "中央の角を{nl}動かして{nl}みましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_157_1b6cc0",
+   "addr": "0x1b6cc0",
+   "ptr": [
+    "0x139414"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "香と同じように{nl}間に駒があると、{nl}飛び越せません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_158_1b6cf4",
+   "addr": "0x1b6cf4",
+   "ptr": [
+    "0x139418"
+   ],
+   "box": "tutorial",
+   "speaker": "飛の動き",
+   "max": 0,
+   "jp": "【飛の動き】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_159_1b6d04",
+   "addr": "0x1b6d04",
+   "ptr": [
+    "0x13941c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "飛はたてと横の{nl}４方向に{nl}自由自在に動く{nl}ことができます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_160_1b6d3c",
+   "addr": "0x1b6d3c",
+   "ptr": [
+    "0x139420"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "中央の飛を{nl}動かして{nl}みましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_161_1b6d60",
+   "addr": "0x1b6d60",
+   "ptr": [
+    "0x139424"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "香や角と{nl}同じように間に{nl}駒がいるときは{nl}飛び越して{nl}進むことは{nl}できません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_162_1b6dac",
+   "addr": "0x1b6dac",
+   "ptr": [
+    "0x139428"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "これですべての{nl}駒の動かし方を{nl}説明しました。{nl}金と銀など、{nl}似た動きの駒も{nl}ありますので{nl}気をつけましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_163_1b6e18",
+   "addr": "0x1b6e18",
+   "ptr": [
+    "0x13942c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "■駒を取る",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_164_1b6e24",
+   "addr": "0x1b6e24",
+   "ptr": [
+    "0x139430"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "将棋には{nl}駒を取るという{nl}行為があります。{nl}ここではそれを{nl}説明します。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_165_1b6e6c",
+   "addr": "0x1b6e6c",
+   "ptr": [
+    "0x139434"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "自分の駒が動ける{nl}ところに相手の{nl}駒がいるときは、{nl}相手の駒を取って{nl}そこまで移動する{nl}ことができます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_166_1b6ed0",
+   "addr": "0x1b6ed0",
+   "ptr": [
+    "0x139438"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "下画面を{nl}見てください。{nl}歩と飛が{nl}ぶつかっています。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_167_1b6f04",
+   "addr": "0x1b6f04",
+   "ptr": [
+    "0x13943c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "歩で飛を取って{nl}みましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_168_1b6f20",
+   "addr": "0x1b6f20",
+   "ptr": [
+    "0x139440"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "歩のような{nl}弱い駒でも{nl}飛のように{nl}強い駒を{nl}取ることが{nl}できるのです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_169_1b6f64",
+   "addr": "0x1b6f64",
+   "ptr": [
+    "0x139444"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "取った駒は{nl}持ち駒といい、{nl}自分の駒台に{nl}置きます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_170_1b6f98",
+   "addr": "0x1b6f98",
+   "ptr": [
+    "0x139448"
+   ],
+   "box": "tutorial",
+   "speaker": "先に動いた方が{nl}勝ち",
+   "max": 0,
+   "jp": "【先に動いた方が{nl}勝ち】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_171_1b6fb0",
+   "addr": "0x1b6fb0",
+   "ptr": [
+    "0x13944c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "先ほどと同じ{nl}形です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_172_1b6fc8",
+   "addr": "0x1b6fc8",
+   "ptr": [
+    "0x139450"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "前回は手前側の番{nl}でしたが、今度は{nl}相手側の手番です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_173_1b7000",
+   "addr": "0x1b7000",
+   "ptr": [
+    "0x139454"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "飛で歩が取られて{nl}しまいました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_174_1b7020",
+   "addr": "0x1b7020",
+   "ptr": [
+    "0x139458"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "将棋ではどちらが{nl}指す番かが{nl}とても重要です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_175_1b7050",
+   "addr": "0x1b7050",
+   "ptr": [
+    "0x13945c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "先に動いた方が{nl}勝ちというのが{nl}駒を取るときの{nl}ルールです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_176_1b708c",
+   "addr": "0x1b708c",
+   "ptr": [
+    "0x139460"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "■持ち駒を打つ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_177_1b709c",
+   "addr": "0x1b709c",
+   "ptr": [
+    "0x139464"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "相手から取った{nl}持ち駒は{nl}自分の番が来たら{nl}好きなところに{nl}置くことが{nl}できます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_178_1b70ec",
+   "addr": "0x1b70ec",
+   "ptr": [
+    "0x139468"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "持ち駒を置く{nl}ことを「打つ」と{nl}いいます。{nl}よく出てくるので{nl}覚えてください。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_179_1b7138",
+   "addr": "0x1b7138",
+   "ptr": [
+    "0x13946c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "実際に持ち駒を{nl}打ってみましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_180_1b715c",
+   "addr": "0x1b715c",
+   "ptr": [
+    "0x139470"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "右下の駒台の{nl}上にある駒を{nl}直接タッチするか、{nl}十字ボタンで{nl}カーソルを{nl}駒台に移動させ、{nl}Ａボタンを{nl}押してください。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_181_1b71d0",
+   "addr": "0x1b71d0",
+   "ptr": [
+    "0x139474"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "打ちたい場所を{nl}タッチするか、{nl}十字ボタンで{nl}カーソルを{nl}移動させて{nl}Ａボタンで{nl}決定します。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_182_1b722c",
+   "addr": "0x1b722c",
+   "ptr": [
+    "0x139478"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "続けてもう１枚{nl}打ってみましょう。{nl}　{nl}※Ｌ、Ｒボタンで{nl}盤面と駒台の間を{nl}直接移動できます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_183_1b7288",
+   "addr": "0x1b7288",
+   "ptr": [
+    "0x13947c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "すでに駒が置いて{nl}あるところには{nl}打てませんので{nl}注意しましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_184_1b72c8",
+   "addr": "0x1b72c8",
+   "ptr": [
+    "0x139480"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "どうやっても{nl}動けないような{nl}ところにも{nl}打てません。{nl}（これについては{nl}「反則」の項目で{nl}説明します）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_185_1b732c",
+   "addr": "0x1b732c",
+   "ptr": [
+    "0x139484"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "取った駒を{nl}打てることで、{nl}将棋はとても{nl}奥深いものに{nl}なっているのです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_186_1b7374",
+   "addr": "0x1b7374",
+   "ptr": [
+    "0x139488"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "■成り駒",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_187_1b7380",
+   "addr": "0x1b7380",
+   "ptr": [
+    "0x13948c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "将棋には{nl}駒を成るという{nl}行為もあります。{nl}成った駒は{nl}成り駒といいます。{nl}ここでは{nl}成り駒について{nl}説明します。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_188_1b73ec",
+   "addr": "0x1b73ec",
+   "ptr": [
+    "0x139490"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "駒が敵の陣地の{nl}３段目以内{nl}（敵陣）に入るか、{nl}敵陣で動くか、{nl}敵陣から出ると{nl}駒を裏返して{nl}動かし方を変える{nl}ことができます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_189_1b7468",
+   "addr": "0x1b7468",
+   "ptr": [
+    "0x139494"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "実際に駒を{nl}成ってみましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_190_1b7488",
+   "addr": "0x1b7488",
+   "ptr": [
+    "0x139498"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "敵陣に入ると{nl}成ることが{nl}できます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_191_1b74ac",
+   "addr": "0x1b74ac",
+   "ptr": [
+    "0x13949c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "香を{nl}成ってみましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_192_1b74c4",
+   "addr": "0x1b74c4",
+   "ptr": [
+    "0x1394a0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "成る、成らないは{nl}自由で選ぶことが{nl}できますが、{nl}ほとんどの場合、{nl}成った方が得です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_193_1b7518",
+   "addr": "0x1b7518",
+   "ptr": [
+    "0x1394a4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "桂を{nl}成ってみましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_194_1b7530",
+   "addr": "0x1b7530",
+   "ptr": [
+    "0x1394a8"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "相手の駒を取って{nl}成ることも{nl}できます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_195_1b7558",
+   "addr": "0x1b7558",
+   "ptr": [
+    "0x1394ac"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "銀を{nl}成ってみましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_196_1b7570",
+   "addr": "0x1b7570",
+   "ptr": [
+    "0x1394b0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "敵陣を移動しても{nl}成ることが{nl}できます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_197_1b7598",
+   "addr": "0x1b7598",
+   "ptr": [
+    "0x1394b4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "角を{nl}成ってみましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_198_1b75b0",
+   "addr": "0x1b75b0",
+   "ptr": [
+    "0x1394b8"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "敵陣から{nl}出てきても{nl}成ることが{nl}できます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_199_1b75dc",
+   "addr": "0x1b75dc",
+   "ptr": [
+    "0x1394bc"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "飛を{nl}成ってみましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_200_1b75f4",
+   "addr": "0x1b75f4",
+   "ptr": [
+    "0x1394c0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "一度成った駒は{nl}元の動きに{nl}戻ることは{nl}できません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_201_1b7628",
+   "addr": "0x1b7628",
+   "ptr": [
+    "0x1394c4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "敵陣を出るときに{nl}成らなかった駒は、{nl}再び敵陣に{nl}入らないと{nl}成ることは{nl}できません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_202_1b767c",
+   "addr": "0x1b767c",
+   "ptr": [
+    "0x1394c8"
+   ],
+   "box": "tutorial",
+   "speaker": "成り駒の{nl}動かし方",
+   "max": 0,
+   "jp": "【成り駒の{nl}動かし方】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_203_1b7694",
+   "addr": "0x1b7694",
+   "ptr": [
+    "0x1394cc"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "ここでは成った駒、{nl}（成り駒と{nl}呼びます）の{nl}動かし方を{nl}覚えましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_204_1b76dc",
+   "addr": "0x1b76dc",
+   "ptr": [
+    "0x1394d0"
+   ],
+   "box": "tutorial",
+   "speaker": "と金の動き",
+   "max": 0,
+   "jp": "【と金の動き】{nl}歩→と金",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_205_1b76f4",
+   "addr": "0x1b76f4",
+   "ptr": [
+    "0x1394d4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "歩が成ると{nl}「と金」に{nl}なります。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_206_1b7718",
+   "addr": "0x1b7718",
+   "ptr": [
+    "0x1394e0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "「と金」の動きは{nl}「金」と同じで、{nl}上下左右と{nl}斜め前の６方向に{nl}１マスずつ{nl}動けます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_207_1b776c",
+   "addr": "0x1b776c",
+   "ptr": [
+    "0x1394ec"
+   ],
+   "box": "tutorial",
+   "speaker": "成香・成桂・成銀の動き",
+   "max": 0,
+   "jp": "【成香・成桂・成銀の動き】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_208_1b7788",
+   "addr": "0x1b7788",
+   "ptr": [
+    "0x1394f0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "香→成香（なりきょう）{nl}桂→成桂（なりけい）{nl}銀→成銀（なりぎん）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_209_1b77cc",
+   "addr": "0x1b77cc",
+   "ptr": [
+    "0x13a528"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "成香・成桂・成銀の動きは{nl}金と同じです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_210_1b77f4",
+   "addr": "0x1b77f4",
+   "ptr": [
+    "0x13a52c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "歩・香・桂・銀・金を{nl}小駒（こごま）といい、飛・角は{nl}大駒（おおごま）といいます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_211_1b7848",
+   "addr": "0x1b7848",
+   "ptr": [
+    "0x13a530"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "「金」以外の成れる小駒は成ると{nl}「金」と同じ動きになります。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_212_1b7884",
+   "addr": "0x1b7884",
+   "ptr": [
+    "0x13a534"
+   ],
+   "box": "tutorial",
+   "speaker": "馬の動き",
+   "max": 0,
+   "jp": "【馬の動き】{nl}角→馬（うま）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_213_1b78a0",
+   "addr": "0x1b78a0",
+   "ptr": [
+    "0x13a538"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "角が成ると{nl}「馬」になります。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_214_1b78c0",
+   "addr": "0x1b78c0",
+   "ptr": [
+    "0x13a53c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "「馬」は{nl}元々ある角の{nl}斜めの動きに加え、{nl}たてと横にも{nl}１マスずつ動ける{nl}ようになります。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_215_1b7918",
+   "addr": "0x1b7918",
+   "ptr": [
+    "0x13a540"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "弱点がなくなり、{nl}かなり強い駒に{nl}変身します。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_216_1b7948",
+   "addr": "0x1b7948",
+   "ptr": [
+    "0x13a544"
+   ],
+   "box": "tutorial",
+   "speaker": "龍の動き",
+   "max": 0,
+   "jp": "【龍の動き】{nl}飛→龍（りゅう）",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_217_1b7968",
+   "addr": "0x1b7968",
+   "ptr": [
+    "0x13a548"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "飛が成ると{nl}「龍」になります。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_218_1b7988",
+   "addr": "0x1b7988",
+   "ptr": [
+    "0x13a54c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "「龍」は{nl}元々ある飛の{nl}たて横の動きに{nl}加えて、{nl}斜め４方向にも{nl}１マスずつ動ける{nl}ようになります。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_219_1b79e8",
+   "addr": "0x1b79e8",
+   "ptr": [
+    "0x13a550"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "斜めの弱点が{nl}なくなり、{nl}最強の駒に{nl}変身します。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_220_1b7a18",
+   "addr": "0x1b7a18",
+   "ptr": [
+    "0x13a554"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "駒は{nl}成ることで動きが{nl}違ってきます。{nl}また、{nl}成る、成らないを{nl}選べるのも{nl}ポイントです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_221_1b7a70",
+   "addr": "0x1b7a70",
+   "ptr": [
+    "0x13a560"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "■棋譜",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_222_1b7a78",
+   "addr": "0x1b7a78",
+   "ptr": [
+    "0x13a564"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "将棋には{nl}棋譜という{nl}将棋の記録を残す{nl}方法があります。{nl}ここでは棋譜に{nl}ついて説明します。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_223_1b7ad0",
+   "addr": "0x1b7ad0",
+   "ptr": [
+    "0x13a570"
+   ],
+   "box": "tutorial",
+   "speaker": "棋譜を覚えましょう",
+   "max": 0,
+   "jp": "【棋譜を覚えましょう】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_224_1b7ae8",
+   "addr": "0x1b7ae8",
+   "ptr": [
+    "0x13a574"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "「筋」「段」「駒」を組み{nl}合わせて駒の場所を表示しますが、これを使って駒の動かし方を表す{nl}棋譜（きふ）を作ることが{nl}できます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_225_1b7b64",
+   "addr": "0x1b7b64",
+   "ptr": [
+    "0x13a578"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "棋譜は指し手を説明するときに{nl}使いますので覚えておくと{nl}便利です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_226_1b7ba8",
+   "addr": "0x1b7ba8",
+   "ptr": [
+    "0x13a57c"
+   ],
+   "box": "tutorial",
+   "speaker": "先手と後手",
+   "max": 0,
+   "jp": "【先手と後手】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_227_1b7bb8",
+   "addr": "0x1b7bb8",
+   "ptr": [
+    "0x13a580"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "先に指す方を「先手」（せんて）、{nl}後に指す方を「後手」（ごて）と{nl}いいます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_228_1b7c04",
+   "addr": "0x1b7c04",
+   "ptr": [
+    "0x13a584"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "筋と段は「先手」側から見た{nl}順番です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_229_1b7c2c",
+   "addr": "0x1b7c2c",
+   "ptr": [
+    "0x13a588"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "「後手」から見ると筋と段は{nl}反対になります。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_230_1b7c58",
+   "addr": "0x1b7c58",
+   "ptr": [
+    "0x13a58c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "駒を動かして{nl}みましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_231_1b7c74",
+   "addr": "0x1b7c74",
+   "ptr": [
+    "0x13a590"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "先手が{nl}２七の歩を２六に{nl}動かしました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_232_1b7c9c",
+   "addr": "0x1b7c9c",
+   "ptr": [
+    "0x13a594"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "この手を{nl}「▲２六歩」と{nl}表します。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_233_1b7cc0",
+   "addr": "0x1b7cc0",
+   "ptr": [
+    "0x13a598"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "▲は先手の{nl}マークです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_234_1b7cd8",
+   "addr": "0x1b7cd8",
+   "ptr": [
+    "0x13a59c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "「▲２六歩」は{nl}先手が２六に歩を{nl}動かしたという{nl}意味です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_235_1b7d14",
+   "addr": "0x1b7d14",
+   "ptr": [
+    "0x13a5a0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "今度は後手の歩を{nl}動かして{nl}みましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_236_1b7d3c",
+   "addr": "0x1b7d3c",
+   "ptr": [
+    "0x13a5a4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "後手の８三の歩を{nl}８四に{nl}動かしました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_237_1b7d64",
+   "addr": "0x1b7d64",
+   "ptr": [
+    "0x13a5a8"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "この手を{nl}「△８四歩」と{nl}表します。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_238_1b7d88",
+   "addr": "0x1b7d88",
+   "ptr": [
+    "0x13a5ac"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "△は後手の{nl}マークです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_239_1b7da0",
+   "addr": "0x1b7da0",
+   "ptr": [
+    "0x13a5b0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "「△８四歩」は{nl}後手が８四に歩を{nl}動かしたという{nl}意味です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_240_1b7ddc",
+   "addr": "0x1b7ddc",
+   "ptr": [
+    "0x13a5b4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "なお、駒を取るときは「同○○」{nl}駒を成るときは「○○成」{nl}駒が成れるのに成らないときは{nl}「○○不成（ならず）」と{nl}表します。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_241_1b7e58",
+   "addr": "0x1b7e58",
+   "ptr": [
+    "0x13a5b8"
+   ],
+   "box": "tutorial",
+   "speaker": "特殊な指し手の{nl}表記",
+   "max": 0,
+   "jp": "【特殊な指し手の{nl}表記】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_242_1b7e70",
+   "addr": "0x1b7e70",
+   "ptr": [
+    "0x13a5bc"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "下画面のような{nl}局面で{nl}右の銀を５五に{nl}移動させるときは{nl}▲５五銀右と{nl}表します。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_243_1b7ec0",
+   "addr": "0x1b7ec0",
+   "ptr": [
+    "0x13a5c0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "左の銀を５五に{nl}移動させる場合は{nl}▲５五銀左です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_244_1b7ef4",
+   "addr": "0x1b7ef4",
+   "ptr": [
+    "0x13a5c4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "下画面のような{nl}局面で{nl}上の金を５五に{nl}移動させるときは{nl}▲５五金引、{nl}下の金を５五に{nl}移動させるときは{nl}▲５五金上と{nl}表します。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_245_1b7f70",
+   "addr": "0x1b7f70",
+   "ptr": [
+    "0x13a5c8"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "ここで金を５五に{nl}打つ場合は盤上の{nl}駒を移動させる{nl}場合と区別して{nl}▲５五金打と{nl}表します。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_246_1b7fc8",
+   "addr": "0x1b7fc8",
+   "ptr": [
+    "0x13a5cc"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "棋譜は一見複雑に{nl}見えますが、{nl}一定の決まりが{nl}あるので、それを{nl}覚えれば難しくは{nl}ありません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_247_1b8024",
+   "addr": "0x1b8024",
+   "ptr": [
+    "0x13a5d0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "■王手と詰み",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_248_1b8034",
+   "addr": "0x1b8034",
+   "ptr": [
+    "0x13a5d4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "ここでは{nl}「王手」と{nl}「詰み」という{nl}将棋の勝敗に{nl}直結する項目を{nl}説明します。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_249_1b8080",
+   "addr": "0x1b8080",
+   "ptr": [
+    "0x13a5d8"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "将棋の目的は{nl}相手の玉を{nl}追い詰め、最後に{nl}どうやっても{nl}取れる形に{nl}することです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_250_1b80d0",
+   "addr": "0x1b80d0",
+   "ptr": [
+    "0x13a5e0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "どうやっても{nl}取れる形のことを{nl}「詰み」といい、{nl}「詰み」の形に{nl}持っていくことを{nl}「詰ます」と{nl}いいます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_251_1b8138",
+   "addr": "0x1b8138",
+   "ptr": [
+    "0x13a5e4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "将棋とは玉を{nl}「詰ます」{nl}ゲームなのです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_252_1b8164",
+   "addr": "0x1b8164",
+   "ptr": [
+    "0x13a5e8"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "どのような形が{nl}「詰み」なのかを{nl}これから{nl}説明します。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_253_1b819c",
+   "addr": "0x1b819c",
+   "ptr": [
+    "0x13a5ec"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "下の画面を{nl}見てください。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_254_1b81b8",
+   "addr": "0x1b81b8",
+   "ptr": [
+    "0x13a5f0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "歩と玉が{nl}ぶつかっています。{nl}次に歩が動くと{nl}玉が取られて{nl}しまいます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_255_1b8200",
+   "addr": "0x1b8200",
+   "ptr": [
+    "0x13a5f4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "このように{nl}次に駒が動くと{nl}玉が取れる形を{nl}「王手」と{nl}いいます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_256_1b8240",
+   "addr": "0x1b8240",
+   "ptr": [
+    "0x13a5f8"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "王手を{nl}かけられた方は、{nl}どうにかして{nl}「王手」を{nl}さけないと{nl}いけません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_257_1b8288",
+   "addr": "0x1b8288",
+   "ptr": [
+    "0x13a5fc"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "これで王手を{nl}のがれました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_258_1b82a4",
+   "addr": "0x1b82a4",
+   "ptr": [
+    "0x13a600"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "どうやっても{nl}王手が{nl}さけられない形が{nl}「詰み」です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_259_1b82d8",
+   "addr": "0x1b82d8",
+   "ptr": [
+    "0x13a604"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "下画面は{nl}どうやっても{nl}王手を{nl}のがれることが{nl}できません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_260_1b8314",
+   "addr": "0x1b8314",
+   "ptr": [
+    "0x13a608"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "王手をかけている{nl}金を取っても、{nl}他の駒ですぐに{nl}取り返されて{nl}しまうからです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_261_1b8364",
+   "addr": "0x1b8364",
+   "ptr": [
+    "0x13a60c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "この状態にすれば{nl}勝ちです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_262_1b8380",
+   "addr": "0x1b8380",
+   "ptr": [
+    "0x13a610"
+   ],
+   "box": "tutorial",
+   "speaker": "飛・角・香の{nl}王手の受け方",
+   "max": 0,
+   "jp": "【飛・角・香の{nl}王手の受け方】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_263_1b83a0",
+   "addr": "0x1b83a0",
+   "ptr": [
+    "0x13a614"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "飛・角・香の{nl}ように遠くまで{nl}利く駒で王手を{nl}された時の王手の{nl}受け方として{nl}「合い駒」が{nl}あります。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_264_1b8404",
+   "addr": "0x1b8404",
+   "ptr": [
+    "0x13a618"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "下画面では{nl}飛の王手を{nl}かけられましたが、{nl}持ち駒の香を{nl}打って合い駒{nl}すれば受かります。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_265_1b845c",
+   "addr": "0x1b845c",
+   "ptr": [
+    "0x13a61c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "将棋の最終目的で{nl}ある「詰み」の{nl}イメージを身に{nl}つけてください。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_266_1b849c",
+   "addr": "0x1b849c",
+   "ptr": [
+    "0x13ac68"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "■反則について",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_267_1b84ac",
+   "addr": "0x1b84ac",
+   "ptr": [
+    "0x13ac6c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "将棋には絶対に{nl}指してはいけない{nl}反則手があります。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_268_1b84e0",
+   "addr": "0x1b84e0",
+   "ptr": [
+    "0x13ac70"
+   ],
+   "box": "tutorial",
+   "speaker": "二歩（にふ）",
+   "max": 0,
+   "jp": "【二歩（にふ）】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_269_1b84f4",
+   "addr": "0x1b84f4",
+   "ptr": [
+    "0x13ac78"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "たての列には{nl}歩は１枚しか{nl}置けません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_270_1b851c",
+   "addr": "0x1b851c",
+   "ptr": [
+    "0x13ac7c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "よって下画面の{nl}赤い場所には{nl}歩を打つことは{nl}できません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_271_1b8554",
+   "addr": "0x1b8554",
+   "ptr": [
+    "0x13ac80"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "たての列に{nl}「と金」と歩が{nl}並ぶのは{nl}問題ありません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_272_1b8588",
+   "addr": "0x1b8588",
+   "ptr": [
+    "0x13ac84"
+   ],
+   "box": "tutorial",
+   "speaker": "行きどころの{nl}ない駒",
+   "max": 0,
+   "jp": "【行きどころの{nl}ない駒】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_273_1b85a0",
+   "addr": "0x1b85a0",
+   "ptr": [
+    "0x13ac88"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "下画面の{nl}桂・香・歩は{nl}動けるマス目が{nl}ありません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_274_1b85d4",
+   "addr": "0x1b85d4",
+   "ptr": [
+    "0x13ac8c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "これを{nl}「行きどころの{nl}ない駒」といい{nl}反則になります。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_275_1b860c",
+   "addr": "0x1b860c",
+   "ptr": [
+    "0x13ac90"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "持ち駒の{nl}桂・香・歩を{nl}動けないマス目に{nl}打ったり、{nl}敵陣奥まで{nl}進んだのに{nl}成るのを忘れたり{nl}してはいけません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_276_1b8678",
+   "addr": "0x1b8678",
+   "ptr": [
+    "0x13ac94"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "このような場合は{nl}行きどころのない{nl}駒ではありません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_277_1b86b0",
+   "addr": "0x1b86b0",
+   "ptr": [
+    "0x13ac98"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "飛を動かせば{nl}次に歩が{nl}動けるからです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_278_1b86d8",
+   "addr": "0x1b86d8",
+   "ptr": [
+    "0x13ac9c"
+   ],
+   "box": "tutorial",
+   "speaker": "打ち歩詰め",
+   "max": 0,
+   "jp": "【打ち歩詰め】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_279_1b86e8",
+   "addr": "0x1b86e8",
+   "ptr": [
+    "0x13aca0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "歩を打って{nl}詰ますのも{nl}反則です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_280_1b870c",
+   "addr": "0x1b870c",
+   "ptr": [
+    "0x13aca4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "この形から{nl}歩を打って{nl}王手をかければ{nl}詰みですが、{nl}これは{nl}「打ち歩詰め」の{nl}反則です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_281_1b8764",
+   "addr": "0x1b8764",
+   "ptr": [
+    "0x13aca8"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "よく似た形ですが{nl}歩を突いて{nl}詰ますのは{nl}オーケーです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_282_1b879c",
+   "addr": "0x1b879c",
+   "ptr": [
+    "0x13acac"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "「突き歩詰め」は{nl}問題ありません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_283_1b87c0",
+   "addr": "0x1b87c0",
+   "ptr": [
+    "0x13acb0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "将棋のルールを{nl}破ったり、{nl}反則手を指すと{nl}負けになるので{nl}注意しましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_284_1b880c",
+   "addr": "0x1b880c",
+   "ptr": [
+    "0x13acb4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "■持将棋と千日手",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_285_1b8820",
+   "addr": "0x1b8820",
+   "ptr": [
+    "0x13acb8"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "将棋には{nl}引き分けの{nl}ルールが{nl}２つあります。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_286_1b884c",
+   "addr": "0x1b884c",
+   "ptr": [
+    "0x13acbc"
+   ],
+   "box": "tutorial",
+   "speaker": "千日手{nl}（せんにちて）",
+   "max": 0,
+   "jp": "【千日手{nl}（せんにちて）】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_287_1b8868",
+   "addr": "0x1b8868",
+   "ptr": [
+    "0x13acc0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "下画面から",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_288_1b8874",
+   "addr": "0x1b8874",
+   "ptr": [
+    "0x13acc4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "△３一銀",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_289_1b8880",
+   "addr": "0x1b8880",
+   "ptr": [
+    "0x13acc8"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "▲３二銀成",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_290_1b888c",
+   "addr": "0x1b888c",
+   "ptr": [
+    "0x13accc"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "△同銀",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_291_1b8894",
+   "addr": "0x1b8894",
+   "ptr": [
+    "0x13acd0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "▲４三銀と{nl}進むと、{nl}元の局面と同じに{nl}なってしまいます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_292_1b88cc",
+   "addr": "0x1b88cc",
+   "ptr": [
+    "0x13acd4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "同一局面{nl}（どういつきょく{nl}めん）が{nl}４回現れると{nl}「千日手」になり、{nl}「先手後手を{nl}変えて指し直し」{nl}というルールに{nl}なっています。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_293_1b894c",
+   "addr": "0x1b894c",
+   "ptr": [
+    "0x13acd8"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "同一局面とは{nl}駒の配置と{nl}お互いの持ち駒が{nl}変わらない{nl}局面のことです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_294_1b8994",
+   "addr": "0x1b8994",
+   "ptr": [
+    "0x13acdc"
+   ],
+   "box": "tutorial",
+   "speaker": "連続王手の{nl}千日手",
+   "max": 0,
+   "jp": "【連続王手の{nl}千日手】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_295_1b89ac",
+   "addr": "0x1b89ac",
+   "ptr": [
+    "0x13ace0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "王手が連続する{nl}「千日手」は{nl}王手を{nl}かけている方が{nl}負けになります。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_296_1b89f0",
+   "addr": "0x1b89f0",
+   "ptr": [
+    "0x13ace4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "▲２二銀不成",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_297_1b8a00",
+   "addr": "0x1b8a00",
+   "ptr": [
+    "0x13ace8"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "△２四玉",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_298_1b8a0c",
+   "addr": "0x1b8a0c",
+   "ptr": [
+    "0x13acec"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "▲３三銀不成",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_299_1b8a1c",
+   "addr": "0x1b8a1c",
+   "ptr": [
+    "0x13acf0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "△１三玉と進むと{nl}元の局面と{nl}同じです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_300_1b8a44",
+   "addr": "0x1b8a44",
+   "ptr": [
+    "0x13acf4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "「連続王手の{nl}千日手」は{nl}反則ですので、{nl}王手を{nl}かけている方が{nl}手を変えなくては{nl}いけません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_301_1b8aa0",
+   "addr": "0x1b8aa0",
+   "ptr": [
+    "0x13acf8"
+   ],
+   "box": "tutorial",
+   "speaker": "持将棋{nl}（じしょうぎ）",
+   "max": 0,
+   "jp": "【持将棋{nl}（じしょうぎ）】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_302_1b8abc",
+   "addr": "0x1b8abc",
+   "ptr": [
+    "0x13acfc"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "玉が敵陣に入って{nl}決着がつかなく{nl}なることを{nl}「持将棋」と{nl}いいます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_303_1b8b00",
+   "addr": "0x1b8b00",
+   "ptr": [
+    "0x13ad00"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "この場合、{nl}飛・角を５点、{nl}金・銀・桂・香・{nl}歩を１点と数え{nl}ポイントで{nl}争います。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_304_1b8b50",
+   "addr": "0x1b8b50",
+   "ptr": [
+    "0x13ad04"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "プロのルールでは{nl}お互いが{nl}24点以上あれば{nl}持将棋が成立し、{nl}片方が{nl}足りなければ{nl}足りない側の{nl}負けとなります。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_305_1b8bbc",
+   "addr": "0x1b8bbc",
+   "ptr": [
+    "0x13ad08"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "持将棋と千日手は{nl}ひんぱんに{nl}起きるわけでは{nl}ありませんが、{nl}将棋の重要な{nl}ルールです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_306_1b8c10",
+   "addr": "0x1b8c10",
+   "ptr": [
+    "0x13b69c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "将棋のルールを{nl}ひととおり{nl}学んだところで、{nl}いよいよ実戦に{nl}必要な知識を{nl}覚えて{nl}いきましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_307_1b8c70",
+   "addr": "0x1b8c70",
+   "ptr": [
+    "0x13b6a0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "■詰将棋",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_308_1b8c7c",
+   "addr": "0x1b8c7c",
+   "ptr": [
+    "0x13b6a4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "玉を詰ますのが{nl}将棋の目的です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_309_1b8c9c",
+   "addr": "0x1b8c9c",
+   "ptr": [
+    "0x13b6a8"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "棋譜を使って{nl}詰みの形を{nl}覚えましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_310_1b8cc4",
+   "addr": "0x1b8cc4",
+   "ptr": [
+    "0x13b6ac"
+   ],
+   "box": "tutorial",
+   "speaker": "金の詰み",
+   "max": 0,
+   "jp": "【金の詰み】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_311_1b8cd4",
+   "addr": "0x1b8cd4",
+   "ptr": [
+    "0x13b6b0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "金は詰みに{nl}役立つ駒です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_312_1b8cf0",
+   "addr": "0x1b8cf0",
+   "ptr": [
+    "0x13b6b4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "１手で詰まして{nl}みましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_313_1b8d0c",
+   "addr": "0x1b8d0c",
+   "ptr": [
+    "0x13b6b8"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "▲３二金打までの{nl}詰みです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_314_1b8d28",
+   "addr": "0x1b8d28",
+   "ptr": [
+    "0x13b6bc"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "金を打つところが{nl}４つあります。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_315_1b8d48",
+   "addr": "0x1b8d48",
+   "ptr": [
+    "0x13b6c0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "どこから打つのが{nl}正解でしょうか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_316_1b8d6c",
+   "addr": "0x1b8d6c",
+   "ptr": [
+    "0x13b6c4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "▲１一金打の{nl}詰みです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_317_1b8d84",
+   "addr": "0x1b8d84",
+   "ptr": [
+    "0x13b6c8"
+   ],
+   "box": "tutorial",
+   "speaker": "銀の詰み",
+   "max": 0,
+   "jp": "【銀の詰み】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_318_1b8d94",
+   "addr": "0x1b8d94",
+   "ptr": [
+    "0x13b6cc"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "銀も金の次に{nl}詰みに{nl}役立つ駒です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_319_1b8db8",
+   "addr": "0x1b8db8",
+   "ptr": [
+    "0x13b6d0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "詰みの基本を{nl}覚えましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_320_1b8dd4",
+   "addr": "0x1b8dd4",
+   "ptr": [
+    "0x13b6d4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "▲５二銀までの{nl}詰みです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_321_1b8df0",
+   "addr": "0x1b8df0",
+   "ptr": [
+    "0x13b6d8"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "銀は斜めに{nl}強い駒です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_322_1b8e08",
+   "addr": "0x1b8e08",
+   "ptr": [
+    "0x13b6dc"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "２つ打つところが{nl}あります。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_323_1b8e24",
+   "addr": "0x1b8e24",
+   "ptr": [
+    "0x13b6e0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "▲２一銀打までの{nl}詰みです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_324_1b8e40",
+   "addr": "0x1b8e40",
+   "ptr": [
+    "0x13b6e4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "２三から打つのは{nl}桂が利いています。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_325_1b8e64",
+   "addr": "0x1b8e64",
+   "ptr": [
+    "0x13b6e8"
+   ],
+   "box": "tutorial",
+   "speaker": "飛の詰み",
+   "max": 0,
+   "jp": "【飛の詰み】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_326_1b8e74",
+   "addr": "0x1b8e74",
+   "ptr": [
+    "0x13b6ec"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "飛は遠くまで{nl}利くのが強みです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_327_1b8e94",
+   "addr": "0x1b8e94",
+   "ptr": [
+    "0x13b6f0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "１三に逃がさない{nl}ようにしましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_328_1b8eb8",
+   "addr": "0x1b8eb8",
+   "ptr": [
+    "0x13b6f4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "▲１一飛までの{nl}詰みです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_329_1b8ed4",
+   "addr": "0x1b8ed4",
+   "ptr": [
+    "0x13b6f8"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "飛をどこから{nl}打ちますか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_330_1b8ef0",
+   "addr": "0x1b8ef0",
+   "ptr": [
+    "0x13b6fc"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "▲３二飛までの{nl}詰みです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_331_1b8f0c",
+   "addr": "0x1b8f0c",
+   "ptr": [
+    "0x13b700"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "▲４二飛では",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_332_1b8f1c",
+   "addr": "0x1b8f1c",
+   "ptr": [
+    "0x13b704"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "△３三玉と{nl}逃げられて{nl}しまいます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_333_1b8f40",
+   "addr": "0x1b8f40",
+   "ptr": [
+    "0x13b708"
+   ],
+   "box": "tutorial",
+   "speaker": "角の詰み",
+   "max": 0,
+   "jp": "【角の詰み】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_334_1b8f50",
+   "addr": "0x1b8f50",
+   "ptr": [
+    "0x13b70c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "大駒の力で{nl}つかまえましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_335_1b8f70",
+   "addr": "0x1b8f70",
+   "ptr": [
+    "0x13b710"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "▲３一角までの{nl}詰みです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_336_1b8f8c",
+   "addr": "0x1b8f8c",
+   "ptr": [
+    "0x13b714"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "駒を成って{nl}詰ませましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_337_1b8fa8",
+   "addr": "0x1b8fa8",
+   "ptr": [
+    "0x13b718"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "▲２二角成までの{nl}詰みです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_338_1b8fc4",
+   "addr": "0x1b8fc4",
+   "ptr": [
+    "0x13b71c"
+   ],
+   "box": "tutorial",
+   "speaker": "香の詰み",
+   "max": 0,
+   "jp": "【香の詰み】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_339_1b8fd4",
+   "addr": "0x1b8fd4",
+   "ptr": [
+    "0x13b720"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "香も大駒と同じく{nl}遠くまで利く{nl}駒です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_340_1b8ffc",
+   "addr": "0x1b8ffc",
+   "ptr": [
+    "0x13b724"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "▲１四香までの{nl}詰みです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_341_1b9018",
+   "addr": "0x1b9018",
+   "ptr": [
+    "0x13b728"
+   ],
+   "box": "tutorial",
+   "speaker": "桂の詰み",
+   "max": 0,
+   "jp": "【桂の詰み】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_342_1b9028",
+   "addr": "0x1b9028",
+   "ptr": [
+    "0x13b72c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "桂は面白い動きを{nl}します。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_343_1b9044",
+   "addr": "0x1b9044",
+   "ptr": [
+    "0x13b730"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "▲４三桂までの{nl}詰みです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_344_1b9060",
+   "addr": "0x1b9060",
+   "ptr": [
+    "0x13b734"
+   ],
+   "box": "tutorial",
+   "speaker": "歩の詰み",
+   "max": 0,
+   "jp": "【歩の詰み】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_345_1b9070",
+   "addr": "0x1b9070",
+   "ptr": [
+    "0x13b738"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "歩を打って{nl}詰ましては{nl}いけませんが、{nl}歩を突いての{nl}王手なら{nl}大丈夫です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_346_1b90b8",
+   "addr": "0x1b90b8",
+   "ptr": [
+    "0x13b73c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "▲１四歩までの{nl}詰みです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_347_1b90d4",
+   "addr": "0x1b90d4",
+   "ptr": [
+    "0x13b740"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "詰みのパターンは{nl}たくさんあります。{nl}パターンを{nl}いろいろ覚えれば{nl}大きな武器に{nl}なります。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_348_1b912c",
+   "addr": "0x1b912c",
+   "ptr": [
+    "0x13b748"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "■駒の価値",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_349_1b9138",
+   "addr": "0x1b9138",
+   "ptr": [
+    "0x13b74c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "８種類ある駒は{nl}価値が同じでは{nl}ありません。{nl}駒の価値を{nl}比べてみます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_350_1b9180",
+   "addr": "0x1b9180",
+   "ptr": [
+    "0x13b750"
+   ],
+   "box": "tutorial",
+   "speaker": "玉の価値は{nl}無限大",
+   "max": 0,
+   "jp": "【玉の価値は{nl}無限大】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_351_1b9198",
+   "addr": "0x1b9198",
+   "ptr": [
+    "0x13b754"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "玉を詰まされると{nl}負けなので他の{nl}どんな駒よりも{nl}大事です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_352_1b91d4",
+   "addr": "0x1b91d4",
+   "ptr": [
+    "0x13b758"
+   ],
+   "box": "tutorial",
+   "speaker": "玉以外の駒の{nl}価値",
+   "max": 0,
+   "jp": "【玉以外の駒の{nl}価値】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_353_1b91ec",
+   "addr": "0x1b91ec",
+   "ptr": [
+    "0x13b760"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "kkachi",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_354_1b91f4",
+   "addr": "0x1b91f4",
+   "ptr": [
+    "0x13b764"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "玉以外の{nl}駒の価値は{nl}このように{nl}なっています。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_355_1b9224",
+   "addr": "0x1b9224",
+   "ptr": [
+    "0x13b768"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "駒の価値は{nl}いつも同じとは{nl}限りませんので、{nl}めやすとして{nl}考えてください。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_356_1b9270",
+   "addr": "0x1b9270",
+   "ptr": [
+    "0x13b76c"
+   ],
+   "box": "data",
+   "speaker": "",
+   "max": 0,
+   "jp": "kkachi2",
+   "en": "",
+   "status": "data",
+   "notes": "Non-text filename or C assertion inside tutorial pool"
+  },
+  {
+   "id": "tut_357_1b9278",
+   "addr": "0x1b9278",
+   "ptr": [
+    "0x13b770"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "成り駒を含めると{nl}このように{nl}なります。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_358_1b92a0",
+   "addr": "0x1b92a0",
+   "ptr": [
+    "0x13b774"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "成り駒は{nl}相手に取られても{nl}成ったままでは{nl}打てません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_359_1b92d8",
+   "addr": "0x1b92d8",
+   "ptr": [
+    "0x13b778"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "金よりも、{nl}と金の方が{nl}価値が高いのは{nl}相手に{nl}取られたときに{nl}歩になるからです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_360_1b9328",
+   "addr": "0x1b9328",
+   "ptr": [
+    "0x13b77c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "玉が一番大切で{nl}あることと、{nl}成り駒は{nl}取られたら{nl}元の駒に戻る。{nl}この２点は{nl}特に大事です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_361_1b9384",
+   "addr": "0x1b9384",
+   "ptr": [
+    "0x13b788"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "■十枚落ち",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_362_1b9390",
+   "addr": "0x1b9390",
+   "ptr": [
+    "0x13b78c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "いよいよ実戦で{nl}駒を動かして{nl}みましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_363_1b93bc",
+   "addr": "0x1b93bc",
+   "ptr": [
+    "0x13b790"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "ただ最初は練習で{nl}相手の玉と{nl}歩以外を抜いた{nl}十枚落ちから{nl}始めましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_364_1b9404",
+   "addr": "0x1b9404",
+   "ptr": [
+    "0x13b794"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "駒を抜いた戦いを{nl}「駒落ち」と{nl}いいます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_365_1b9430",
+   "addr": "0x1b9430",
+   "ptr": [
+    "0x13b798"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "駒を落とした方を{nl}上手（うわて）と{nl}いい、{nl}先に指します。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_366_1b9468",
+   "addr": "0x1b9468",
+   "ptr": [
+    "0x13b79c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "駒を{nl}落とさない方は{nl}下手（したて）と{nl}いいます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_367_1b9498",
+   "addr": "0x1b9498",
+   "ptr": [
+    "0x13b7a0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "初手は△４二玉。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_368_1b94ac",
+   "addr": "0x1b94ac",
+   "ptr": [
+    "0x13b7a4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "上手は{nl}先に指しますが{nl}符号は後手の{nl}ものを使います。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_369_1b94e0",
+   "addr": "0x1b94e0",
+   "ptr": [
+    "0x13b7a8"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "序盤は角と飛を{nl}大きく使うのが{nl}ポイントです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_370_1b9510",
+   "addr": "0x1b9510",
+   "ptr": [
+    "0x13b7ac"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "駒が{nl}ぶつかりました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_371_1b9528",
+   "addr": "0x1b9528",
+   "ptr": [
+    "0x13b7b0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "駒が{nl}交換になります。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_372_1b9540",
+   "addr": "0x1b9540",
+   "ptr": [
+    "0x13b7b4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "飛で{nl}王手をかけます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_373_1b9558",
+   "addr": "0x1b9558",
+   "ptr": [
+    "0x13b7b8"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "歩を打って{nl}王手を防ぎます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_374_1b9574",
+   "addr": "0x1b9574",
+   "ptr": [
+    "0x13b7bc"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "次の手は{nl}良い手です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_375_1b958c",
+   "addr": "0x1b958c",
+   "ptr": [
+    "0x13b7c0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "歩の前にいく{nl}▲３四飛が{nl}絶好です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_376_1b95b0",
+   "addr": "0x1b95b0",
+   "ptr": [
+    "0x13b7c4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "もし歩で取ると",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_377_1b95c0",
+   "addr": "0x1b95c0",
+   "ptr": [
+    "0x13b7cc"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "角で玉を取られて{nl}しまうので{nl}いけません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_378_1b95ec",
+   "addr": "0x1b95ec",
+   "ptr": [
+    "0x13b7d0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "仕方なく玉を{nl}逃がしますが、",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_379_1b9608",
+   "addr": "0x1b9608",
+   "ptr": [
+    "0x13b7d4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "徐々に追い詰めて、{nl}詰ますことが{nl}できました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_380_1b9638",
+   "addr": "0x1b9638",
+   "ptr": [
+    "0x13b7d8"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "将棋の勝負が{nl}つくまでの流れを{nl}つかんでください。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_381_1b966c",
+   "addr": "0x1b966c",
+   "ptr": [
+    "0x13b7dc"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "■駒の活用法",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_382_1b967c",
+   "addr": "0x1b967c",
+   "ptr": [
+    "0x13b7e8"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "将棋の指し手はたくさんあり、{nl}どこをどう指したらよいか{nl}分からなくなります。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_383_1b96c8",
+   "addr": "0x1b96c8",
+   "ptr": [
+    "0x13b7ec"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "そんなとき役に立つ言葉が、{nl}「駒を得する」ことと{nl}「駒の働きをよくする」ことです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_384_1b971c",
+   "addr": "0x1b971c",
+   "ptr": [
+    "0x13b7f0"
+   ],
+   "box": "tutorial",
+   "speaker": "駒を得する",
+   "max": 0,
+   "jp": "【駒を得する】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_385_1b972c",
+   "addr": "0x1b972c",
+   "ptr": [
+    "0x13b7f4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "駒をただで取ったり、価値の{nl}低い駒を価値の高い駒と交換する{nl}ことを「駒得（こまどく）」と{nl}いい、大きなプラスです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_386_1b979c",
+   "addr": "0x1b979c",
+   "ptr": [
+    "0x13b7f8"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "駒得を目指すのは{nl}勝利への近道です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_387_1b97c0",
+   "addr": "0x1b97c0",
+   "ptr": [
+    "0x13b7fc"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "〔駒をただで取る〕",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_388_1b97d4",
+   "addr": "0x1b97d4",
+   "ptr": [
+    "0x13b800"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "駒をただで取れれば自分の戦力が{nl}増え、相手の戦力が減るので差が{nl}大きくなります。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_389_1b9824",
+   "addr": "0x1b9824",
+   "ptr": [
+    "0x13b804"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "〔価値の高い駒と交換する〕",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_390_1b9840",
+   "addr": "0x1b9840",
+   "ptr": [
+    "0x13b808"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "香で角を取り、取り返されました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_391_1b9864",
+   "addr": "0x1b9864",
+   "ptr": [
+    "0x13b80c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "香と角の交換は角を取った方が{nl}得です。{nl}この場合も戦力の差が開きます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_392_1b98ac",
+   "addr": "0x1b98ac",
+   "ptr": [
+    "0x13b810"
+   ],
+   "box": "tutorial",
+   "speaker": "駒の働きをよくする",
+   "max": 0,
+   "jp": "【駒の働きをよくする】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_393_1b98c4",
+   "addr": "0x1b98c4",
+   "ptr": [
+    "0x13b814"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "駒の利きを増やして移動できる{nl}所を増やしたり、{nl}駒を近い場所に集めて戦力を{nl}集中させることも大事です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_394_1b9928",
+   "addr": "0x1b9928",
+   "ptr": [
+    "0x13b818"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "〔大駒の利きを増やす〕",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_395_1b9940",
+   "addr": "0x1b9940",
+   "ptr": [
+    "0x13b81c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "角道を開けたり、{nl}飛の先の歩を伸ばしていくと{nl}大駒の利きが増えます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_396_1b9984",
+   "addr": "0x1b9984",
+   "ptr": [
+    "0x13b820"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "〔駒を集中させる〕",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_397_1b9998",
+   "addr": "0x1b9998",
+   "ptr": [
+    "0x13b824"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "中央に駒を集中させました。{nl}相手も駒を集めていますが、{nl}数の多い先手が突破しました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_398_1b99ec",
+   "addr": "0x1b99ec",
+   "ptr": [
+    "0x13b828"
+   ],
+   "box": "tutorial",
+   "speaker": "玉を守る",
+   "max": 0,
+   "jp": "【玉を守る】",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_399_1b99fc",
+   "addr": "0x1b99fc",
+   "ptr": [
+    "0x13b82c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "玉の周りに{nl}守りの駒を{nl}集めることも{nl}大切です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_400_1b9a2c",
+   "addr": "0x1b9a2c",
+   "ptr": [
+    "0x13b830"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "しっかり{nl}囲わないと{nl}すぐに負けて{nl}しまいます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_401_1b9a5c",
+   "addr": "0x1b9a5c",
+   "ptr": [
+    "0x13b834"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "この囲いを矢倉{nl}（やぐら）囲いと{nl}いいます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_402_1b9a88",
+   "addr": "0x1b9a88",
+   "ptr": [
+    "0x13b838"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "美濃（みの）{nl}囲いです。{nl}横からの攻めに{nl}強い構えです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_403_1b9ac0",
+   "addr": "0x1b9ac0",
+   "ptr": [
+    "0x13b83c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "穴熊囲いです。{nl}非常に守りが{nl}固い構えです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_404_1b9aec",
+   "addr": "0x1b9aec",
+   "ptr": [
+    "0x13b840"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "玉は金銀３枚で{nl}囲うのが基本です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_405_1b9b10",
+   "addr": "0x1b9b10",
+   "ptr": [
+    "0x13b844"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "駒得、駒の働き、{nl}玉の囲いは戦いを{nl}進めるうえでの{nl}大きな{nl}ポイントです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_406_1b9b58",
+   "addr": "0x1b9b58",
+   "ptr": [
+    "0x13b848"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "■六枚落ち",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_407_1b9b64",
+   "addr": "0x1b9b64",
+   "ptr": [
+    "0x13b84c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "六枚落ちは{nl}上手にも金と銀が{nl}あり、だいぶ{nl}手ごわくなります。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_408_1b9ba0",
+   "addr": "0x1b9ba0",
+   "ptr": [
+    "0x13b850"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "駒をうまく使って{nl}攻略しましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_409_1b9bc4",
+   "addr": "0x1b9bc4",
+   "ptr": [
+    "0x13cbdc"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "角道を開けるのは{nl}十枚落ちと{nl}同じです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_410_1b9bec",
+   "addr": "0x1b9bec",
+   "ptr": [
+    "0x13cbe0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "十枚落ちと違って{nl}簡単に駒は{nl}成れません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_411_1b9c18",
+   "addr": "0x1b9c18",
+   "ptr": [
+    "0x13cbe4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "駒を集中させて{nl}敵陣突破を{nl}目指しましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_412_1b9c44",
+   "addr": "0x1b9c44",
+   "ptr": [
+    "0x13cbe8"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "１筋に狙いを{nl}つけます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_413_1b9c5c",
+   "addr": "0x1b9c5c",
+   "ptr": [
+    "0x13cbec"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "これで１筋の{nl}駒の利きは下手が{nl}上回りました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_414_1b9c8c",
+   "addr": "0x1b9c8c",
+   "ptr": [
+    "0x13cbf0"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "上手は１筋を{nl}受け流します。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_415_1b9ca8",
+   "addr": "0x1b9ca8",
+   "ptr": [
+    "0x13cbf4"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "いよいよ飛が{nl}成りこみました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_416_1b9cc8",
+   "addr": "0x1b9cc8",
+   "ptr": [
+    "0x13cbf8"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "成り駒が増えて{nl}いけば段々と{nl}形勢が良くなって{nl}いきます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_417_1b9d00",
+   "addr": "0x1b9d00",
+   "ptr": [
+    "0x13cbfc"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "下手はさらに{nl}戦力を増やすため、{nl}と金を作ります。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_418_1b9d34",
+   "addr": "0x1b9d34",
+   "ptr": [
+    "0x13cc00"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "上手も{nl}と金を作って{nl}攻めあいますが、{nl}下手の攻めの方が{nl}厳しいです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_419_1b9d78",
+   "addr": "0x1b9d78",
+   "ptr": [
+    "0x13cc04"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "最後は頭金までの{nl}詰みです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_420_1b9d94",
+   "addr": "0x1b9d94",
+   "ptr": [
+    "0x13cc08"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "六枚落ちで、{nl}実戦の感覚が段々{nl}わかってきたので{nl}はないでしょうか。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_421_1b9dd8",
+   "addr": "0x1b9dd8",
+   "ptr": [
+    "0x13cc0c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "■平手",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_422_1b9de0",
+   "addr": "0x1b9de0",
+   "ptr": [
+    "0x13cc10"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "いよいよ最後に{nl}ハンデなしの対局、{nl}平手（ひらて）{nl}戦に挑戦して{nl}みましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_423_1b9e2c",
+   "addr": "0x1b9e2c",
+   "ptr": [
+    "0x13cc14"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "角道を開け、{nl}飛先を伸ばすのは{nl}十枚落ちでも{nl}紹介した順です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_424_1b9e68",
+   "addr": "0x1b9e68",
+   "ptr": [
+    "0x13cc1c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "歩が交換になり{nl}一段落です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_425_1b9e84",
+   "addr": "0x1b9e84",
+   "ptr": [
+    "0x13cc20"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "角のアタマの{nl}２三は弱点です。{nl}ここを狙って{nl}いきます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_426_1b9ebc",
+   "addr": "0x1b9ebc",
+   "ptr": [
+    "0x13cc24"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "銀を攻めに{nl}使います。{nl}棒銀という{nl}戦法です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_427_1b9ee8",
+   "addr": "0x1b9ee8",
+   "ptr": [
+    "0x13cc28"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "飛を成りました。{nl}このように駒が{nl}成っていける{nl}ようになれば{nl}成功です。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_428_1b9f30",
+   "addr": "0x1b9f30",
+   "ptr": [
+    "0x13cc2c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "この後は本格的に{nl}玉を追い詰めて{nl}いきます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_429_1b9f5c",
+   "addr": "0x1b9f5c",
+   "ptr": [
+    "0x13cc30"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "駒得を重ねて{nl}いきます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_430_1b9f74",
+   "addr": "0x1b9f74",
+   "ptr": [
+    "0x13cc34"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "王手が{nl}かかりました。{nl}いよいよ{nl}大詰めです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_431_1b9fa0",
+   "addr": "0x1b9fa0",
+   "ptr": [
+    "0x13cc38"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "まで、{nl}先手の勝ちです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_432_1b9fb8",
+   "addr": "0x1b9fb8",
+   "ptr": [
+    "0x13cc3c"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "始めから{nl}終わりまでの{nl}流れがつかめたら{nl}オーケーです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_433_1b9ff0",
+   "addr": "0x1b9ff0",
+   "ptr": [
+    "0x13cc40"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "後は自分で{nl}指してみて、{nl}少しずつコツを{nl}覚えていって{nl}ください。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_434_1ba030",
+   "addr": "0x1ba030",
+   "ptr": [
+    "0x13cc44"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "これで入門講座は{nl}終わりです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "tut_435_1ba050",
+   "addr": "0x1ba050",
+   "ptr": [
+    "0x13cc48"
+   ],
+   "box": "tutorial",
+   "speaker": "",
+   "max": 0,
+   "jp": "あなたと{nl}戦える日を{nl}楽しみに{nl}しています。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}
