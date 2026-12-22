@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 3. Identity build, not started. Phase 2 (Debug tool) passed 2026-12-22.
+- **Phase:** 4. Extract, not started. Phase 3 (Identity build) passed 2026-12-22.
 - **Done:**
   - Phase 0 (Setup): repo wired (`rom.sha1`, DeSmuME qa-5, xdelta3), `tools/setup_check.py` passes, identity build `build/shion-no-ou_en.nds` byte-identical to dump (`tests/test_identity.py`).
   - Phase 1 (Research and recon): documented in `docs/re/README.md`, `docs/re/rom-and-memory.md`, `docs/re/text.md`, and `docs/re/graphics.md`.
@@ -16,7 +16,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `scene_states.py regen` passed **30/30** (28 cold-boot scenes with `.dst` states & proof shots in `work/states/`: `opening`, `title`, `main_menu`, `story_ch1..ch10`, `story_ch1_match`, `story_ch10_match`, `story_finale`, `ending`, `credits`, `tutorial_menu`, `tutorial_rule`, `tutorial_practice`, `problems_beg`, `problems_adv`, `gallery_menu`, `vs_select`, `player_card`, `vs_mode`, `option`, plus 2 checksum-verified edited `.dsv` saves).
     - **Save format verified** against game-written 634 B DeSmuME `.dsv` (512 B EEPROM + 122 B footer): magic `0x12345678` at `+0x1E8`, additive 32-bit word sum at `+0x1EC`.
     - **String viewer verified** (`--debugger --var "VIEW_ADDR=0x021BBF48"` / `VIEW_LIST={...}`): swaps `arm9.r1` at `0x02017E88`, logs `TEXT 0x...`, and renders inside the game's own text box.
-- **Next:** phase 3 (Identity build — verify existing `build.py` + `tests/test_identity.py`, flip phase 3 in `docs/status.json`), then phase 4 (Extract all 4 text regions + roundtrip tests + `batches.py check`). Still to verify in Phase 6: runtime palette matching for the 11 shared NCGR sheets (note: `NCLR` `PLTT` chunk size offset is `idx+4`, not `idx+16`; PPU dumps already captured cleanly in `work/qa/ppu_dumps/`).
+  - Phase 3 (Identity build): verified `build.py` produces `build/shion-no-ou_en.nds` byte-identical to the dump (33,554,432 B, SHA-1 `16fc8d13e19c6130c1b2c7ce21f55ac51cf1ecbc`); `tools/ndsrom.py` printed `identical`, `python -X utf8 -m pytest -q tests/test_identity.py` passed (`1 passed`), and `emu.py --smoke` passed (`smoke ok: final frame has content`). No nested archives or compressed NCGR/NCLR/NSCR files exist (Phase 1).
+- **Next:** phase 4 (Extract all 4 text regions + roundtrip tests + `batches.py check`). Still to verify in Phase 6: runtime palette matching for the 11 shared NCGR sheets (note: `NCLR` `PLTT` chunk size offset is `idx+4`, not `idx+16`; PPU dumps already captured cleanly in `work/qa/ppu_dumps/`).
 - **Open bugs:** none.
 - **Waiting on the user:**
   - Non-blocking (defaults in use): keep the stylized `しおんの王` logo (already has official English subtitle "The Flowers of Hard Blood.") or redraw it? (Default: keep stylized logo, translate copyright line.)
