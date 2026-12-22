@@ -12,4 +12,6 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [rom-and-memory.md](rom-and-memory.md) | Header, ARM9 layout, autoloads, free space, NitroFS asset formats | verified |
+| [text.md](text.md) | Shift-JIS encoding, `FONT.DAT`, text renderer, control codes, all 4 text regions & pointers | verified (minor UI callers pending Phase 4/5) |
+| [graphics.md](graphics.md) | Complete Phase 1 graphics-text survey (NCGR/NSCR/NCER + BG CGs) | verified by full render + visual inspection |
