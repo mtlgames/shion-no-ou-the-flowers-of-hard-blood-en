@@ -1,0 +1,12 @@
+# Text boxes, measured in game by tools/box_gate.py (it also takes the shots). Limits per row: tools/vwf.py ROW_LIMITS.
+# group	wrap	line_max	shot	note
+story	px	240	work/qa/shots/box_story.png	11 rows, the last 222 px (page arrow); a message that doesn't fit the page starts a new one
+sketch_story	px	128	work/qa/shots/box_sketch_story.png	Shion's sketchbook in the story, top screen; 5 centred rows
+sketch_menu	px	128	work/qa/shots/box_sketch_menu.png	sketchbook over the tutorial and course menus; 5 centred rows
+sketch_match	px	128	work/qa/shots/box_sketch_match.png	sketchbook during a match: resign, strength, furigoma; 5 centred rows
+sketch_hint	px	128	work/qa/shots/box_sketch_hint.png	sketchbook on the hint screen: the side, then the move; 5 centred rows, 14 bytes with the %s
+save	px	128	work/qa/shots/box_save.png	sketchbook of the save errors at boot, bottom screen; 5 centred rows
+tutorial	px	128	work/qa/shots/box_tutorial.png	beside the teacher; 11 rows, 8-9 are 116 px and 10 is 100 px (the box steps right)
+tutorial_wide	px	240	work/qa/shots/box_tutorial_wide.png	tutorial pages without the teacher; 11 rows
+problem_desc	px	240	work/qa/shots/box_problem_desc.png	shogi problem, before the match and from the match menu; 11 rows, the last 222 px
+problem_sol	px	240	work/qa/shots/box_problem_sol.png	its solution, top screen; 11 rows, the last 222 px

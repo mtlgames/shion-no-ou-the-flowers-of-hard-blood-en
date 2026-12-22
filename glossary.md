@@ -10,7 +10,10 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 - Abbreviations: full names and terms everywhere, prefer engine changes over shortening.
 
 ## Style rules
-- Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ -> ..., ！？ -> !?
+- Punctuation map: 「」 -> "...", ・・・ -> ..., ！？ -> !?
+- Colour marks stay in the English: 【Name】 (blue speaker tag), 『word』 (red, drawn as “word”), 〔note〕 (red parentheses).
+- Line breaks: the build wraps to the box. Write {nl} only for a break the text itself needs (after 【Name】, a list).
+- Board squares and moves: file digit + rank letter a-i, piece letters P L N S G B R K: 7六歩 -> P-7f, takes: Bx3c, drop: B*5e, promotes +, does not promote =. The hint screen writes moves the same way (docs/re/vwf.md).
 
 ## Characters
 | JP | EN | max | notes | Avoid |

@@ -16,7 +16,7 @@
   - If Shift-JIS lead: checks kinsoku wrap at column edge for `、`, `。`, `？`, `）`, `」` (`0x02158D54..0x02158D64`), then calls `0x02017D10(b0, b1, textwin_obj, slot, color)`. Advances `src += 2`, `col += 1`.
   - Else if `byte == 0x2A` (`*`): **newline** (`if col != 0: row += 1; col = 0; src += 1`).
   - Else (non-SJIS, non-`*` byte): calls fallback `0x02017B54(b0, b1, textwin_obj, slot, color)` AND **advances `src += 2`**! `0x02017B54` only renders ASCII digits `0`–`9` using helper `0x02017AAC` (draws two 8×16 1bpp digits side-by-side in one 16×16 cell).
-  - **Engine implication for Phase 5:** English cannot use plain 1-byte ASCII with the unmodified renderer (it reads 2 bytes per step and ignores non-digits). We should hook `0x02017E88` / `0x02017D10` to add a **VWF (proportional 1-byte ASCII)** renderer writing straight into the 8bpp `textwin` tile canvas (`textwin->+0x04->+0x14`), which is trivial (`8×8` tiles, 1 byte/pixel, row stride `0x800` = 32 tiles, 16×16 glyph = 2×2 tiles at `+0x00`, `+0x40`, `+0x800`, `+0x840`).
+  - **Done in phase 5: see [vwf.md](vwf.md)** for the replacement renderer. What follows describes the original. English cannot use plain 1-byte ASCII with the unmodified renderer (it reads 2 bytes per step and ignores non-digits). We should hook `0x02017E88` / `0x02017D10` to add a **VWF (proportional 1-byte ASCII)** renderer writing straight into the 8bpp `textwin` tile canvas (`textwin->+0x04->+0x14`), which is trivial (`8×8` tiles, 1 byte/pixel, row stride `0x800` = 32 tiles, 16×16 glyph = 2×2 tiles at `+0x00`, `+0x40`, `+0x800`, `+0x840`).
 - **Glyph blit (`0x02017D10` → `0x02017C5C`):**
   - Linearly scans `FONT.DAT` (`0..0x1CA3`, stride `0x22`) matching `(b0, b1)`.
   - Clamps rows at `r6 >= 0x16` (22 tiles = 11 rows of 16 px, matching `data/textwin.NCGR`'s 256×176 size).
@@ -56,7 +56,7 @@ All pointers are **4-byte little-endian ARM9 virtual addresses** (`0x02xxxxxx`).
 - `+0x004` (`0x140` = 320 B): `s1` — problem description (null-terminated Shift-JIS; max used **288 B**)
 - `+0x144` (`0x140` = 320 B): `s2` — solution / commentary (null-terminated Shift-JIS; max used **312 B**)
 - `+0x284` (`0x88` = 136 B): binary board piece list (`col, row, piece_code` triples, null-terminated) + hand/extra metadata.
-- **Note:** Because each text field is a **fixed 320-byte buffer** inside a stride-`0x30C` struct, 1-byte English fits comfortably in 320 chars (max JP is 312 B = ~156 JP chars). Do NOT overflow `+0x140` bytes per field without repointing/widening the struct.
+- **Since phase 5** a field holds `03` + a bank offset, so its English has no byte limit ([vwf.md](vwf.md)). In the original: because each text field is a **fixed 320-byte buffer** inside a stride-`0x30C` struct, 1-byte English fits comfortably in 320 chars (max JP is 312 B = ~156 JP chars). Do NOT overflow `+0x140` bytes per field without repointing/widening the struct.
 
 ## ARM7 Note
 - ARM7 (`159,160 B`) shows 0 hits of 3+ consecutive Shift-JIS hiragana (`0x82 0x9F..F1`); no Japanese text is present on ARM7.

@@ -8,13 +8,15 @@
    "ptr": [
     "0x135b20"
    ],
-   "box": "tutorial",
+   "box": "sketch_menu",
    "speaker": "",
    "max": 0,
    "jp": "受講する{nl}項目を{nl}選んで{nl}ください",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 202,
+   "rows": 4
   },
   {
    "id": "tut_001_1b50c0",
@@ -700,7 +702,9 @@
    "jp": "その手では、{nl}詰みません。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 217,
+   "rows": 2
   },
   {
    "id": "tut_050_1b5a24",
@@ -714,7 +718,9 @@
    "jp": "王手になっていません。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 217,
+   "rows": 2
   },
   {
    "id": "tut_051_1b5a3c",
@@ -728,7 +734,9 @@
    "jp": "もう一度よく考えて打ってください。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 217,
+   "rows": 2
   },
   {
    "id": "tut_052_1b5a60",
@@ -742,7 +750,9 @@
    "jp": "これから{nl}将棋入門講座を{nl}始めます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 220,
+   "rows": 3
   },
   {
    "id": "tut_053_1b5a84",
@@ -756,7 +766,9 @@
    "jp": "最初に将棋とは{nl}どういうものかを{nl}説明いたします。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 220,
+   "rows": 3
   },
   {
    "id": "tut_054_1b5ab8",
@@ -770,7 +782,9 @@
    "jp": "■将棋とは",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 221,
+   "rows": 1
   },
   {
    "id": "tut_055_1b5ac4",
@@ -784,7 +798,9 @@
    "jp": "将棋は２人で{nl}行うゲームです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 221,
+   "rows": 2
   },
   {
    "id": "tut_056_1b5ae4",
@@ -798,7 +814,9 @@
    "jp": "２人が盤（ばん）{nl}をはさんで向かい{nl}合って、盤の上で{nl}駒（こま）を{nl}交互に動かします。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 221,
+   "rows": 5
   },
   {
    "id": "tut_057_1b5b38",
@@ -812,7 +830,9 @@
    "jp": "１人が続けて{nl}動かすことは{nl}できません。{nl}またパスも{nl}できません。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 222,
+   "rows": 5
   },
   {
    "id": "tut_058_1b5b78",
@@ -826,7 +846,9 @@
    "jp": "そして先に相手の{nl}玉（ぎょく）{nl}という駒を{nl}動けなくした方が{nl}勝ちです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 223,
+   "rows": 5
   },
   {
    "id": "tut_059_1b5bc0",
@@ -834,13 +856,15 @@
    "ptr": [
     "0x137ffc"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "",
    "max": 0,
    "jp": "将棋の大事なルールを６つに{nl}まとめてみました。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 224,
+   "rows": 2
   },
   {
    "id": "tut_060_1b5bf0",
@@ -848,13 +872,15 @@
    "ptr": [
     "0x138000"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "",
    "max": 0,
    "jp": "１．駒の動かし方は決まっている。{nl}２．相手の駒を取れる。{nl}３．取った駒を使える{nl}（＝「打てる」）。{nl}４．駒の動かし方が変わる{nl}「成り」がある。{nl}５．相手の玉を動けなくすれば{nl}（詰ませば）勝ち。{nl}６．反則がある。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 224,
+   "rows": 9
   },
   {
    "id": "tut_061_1b5cbc",
@@ -868,7 +894,9 @@
    "jp": "これから順に{nl}それぞれの項目を{nl}説明して{nl}いきたいと{nl}思います。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 225,
+   "rows": 5
   },
   {
    "id": "tut_062_1b5cfc",
@@ -882,7 +910,9 @@
    "jp": "■将棋の道具",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 226,
+   "rows": 1
   },
   {
    "id": "tut_063_1b5d0c",
@@ -896,7 +926,9 @@
    "jp": "次に将棋の道具に{nl}ついて説明します。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 226,
+   "rows": 2
   },
   {
    "id": "tut_064_1b5d30",
@@ -910,7 +942,9 @@
    "jp": "将棋で遊ぶには{nl}盤と駒が必要です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 226,
+   "rows": 2
   },
   {
    "id": "tut_065_1b5d54",
@@ -924,7 +958,9 @@
    "jp": "下画面の大きい{nl}長方形が盤です。{nl}盤をタッチペンで{nl}タッチしてみて{nl}ください。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 227,
+   "rows": 5
   },
   {
    "id": "tut_066_1b5da0",
@@ -938,7 +974,9 @@
    "jp": "盤の上に{nl}現れたのが駒です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 228,
+   "rows": 2
   },
   {
    "id": "tut_067_1b5dbc",
@@ -952,7 +990,9 @@
    "jp": "駒は先のとがった{nl}五角形で、{nl}その向きで{nl}敵と味方を{nl}分けています。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 228,
+   "rows": 5
   },
   {
    "id": "tut_068_1b5e00",
@@ -966,7 +1006,9 @@
    "jp": "ちなみに将棋で{nl}遊ぶことを{nl}将棋を「指す」と{nl}いうので覚えて{nl}おきましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 229,
+   "rows": 5
   },
   {
    "id": "tut_069_1b5e4c",
@@ -980,7 +1022,9 @@
    "jp": "【駒の数は{nl}８種類40枚】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 230,
+   "rows": 2
   },
   {
    "id": "tut_070_1b5e64",
@@ -994,7 +1038,9 @@
    "jp": "将棋の駒は８種類。{nl}敵味方合わせて{nl}40枚使います。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 230,
+   "rows": 3
   },
   {
    "id": "tut_071_1b5e98",
@@ -1008,7 +1054,9 @@
    "jp": "まずは８種類の{nl}駒の名前を{nl}覚えましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 230,
+   "rows": 3
   },
   {
    "id": "tut_072_1b5ec4",
@@ -1022,7 +1070,9 @@
    "jp": "歩兵～ふひょう",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 231,
+   "rows": 1
   },
   {
    "id": "tut_073_1b5ed4",
@@ -1036,7 +1086,9 @@
    "jp": "読み方は{nl}「ふひょう」です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 231,
+   "rows": 2
   },
   {
    "id": "tut_074_1b5ef0",
@@ -1050,7 +1102,9 @@
    "jp": "駒の中では{nl}一番数が多くて{nl}18枚あります。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 231,
+   "rows": 3
   },
   {
    "id": "tut_075_1b5f1c",
@@ -1064,7 +1118,9 @@
    "jp": "縮めて「歩」{nl}（ふ）と{nl}呼びます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 231,
+   "rows": 3
   },
   {
    "id": "tut_076_1b5f40",
@@ -1078,7 +1134,9 @@
    "jp": "香車～きょうしゃ",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 232,
+   "rows": 1
   },
   {
    "id": "tut_077_1b5f54",
@@ -1092,7 +1150,9 @@
    "jp": "読み方は{nl}「きょうしゃ」{nl}です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 232,
+   "rows": 3
   },
   {
    "id": "tut_078_1b5f74",
@@ -1106,7 +1166,9 @@
    "jp": "縮めて「香」{nl}（きょう）と{nl}呼びます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 232,
+   "rows": 3
   },
   {
    "id": "tut_079_1b5f9c",
@@ -1120,7 +1182,9 @@
    "jp": "桂馬～けいま",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 233,
+   "rows": 1
   },
   {
    "id": "tut_080_1b5fac",
@@ -1134,7 +1198,9 @@
    "jp": "読み方は{nl}「けいま」です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 233,
+   "rows": 2
   },
   {
    "id": "tut_081_1b5fc8",
@@ -1148,7 +1214,9 @@
    "jp": "縮めて「桂」{nl}（けい）と{nl}呼びます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 233,
+   "rows": 3
   },
   {
    "id": "tut_082_1b5fec",
@@ -1162,7 +1230,9 @@
    "jp": "銀将～ぎんしょう",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 234,
+   "rows": 1
   },
   {
    "id": "tut_083_1b6000",
@@ -1176,7 +1246,9 @@
    "jp": "読み方は{nl}「ぎんしょう」{nl}です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 234,
+   "rows": 3
   },
   {
    "id": "tut_084_1b6020",
@@ -1190,7 +1262,9 @@
    "jp": "縮めて「銀」{nl}（ぎん）と{nl}呼びます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 234,
+   "rows": 3
   },
   {
    "id": "tut_085_1b6044",
@@ -1204,7 +1278,9 @@
    "jp": "金将～きんしょう",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 235,
+   "rows": 1
   },
   {
    "id": "tut_086_1b6058",
@@ -1218,7 +1294,9 @@
    "jp": "読み方は{nl}「きんしょう」{nl}です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 235,
+   "rows": 3
   },
   {
    "id": "tut_087_1b6078",
@@ -1232,7 +1310,9 @@
    "jp": "縮めて「金」{nl}（きん）と{nl}呼びます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 235,
+   "rows": 3
   },
   {
    "id": "tut_088_1b609c",
@@ -1246,7 +1326,9 @@
    "jp": "角行～かくぎょう",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 236,
+   "rows": 1
   },
   {
    "id": "tut_089_1b60b0",
@@ -1260,7 +1342,9 @@
    "jp": "読み方は{nl}「かくぎょう」{nl}です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 236,
+   "rows": 3
   },
   {
    "id": "tut_090_1b60d0",
@@ -1274,7 +1358,9 @@
    "jp": "縮めて「角」{nl}（かく）と{nl}呼びます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 236,
+   "rows": 3
   },
   {
    "id": "tut_091_1b60f4",
@@ -1288,7 +1374,9 @@
    "jp": "飛車～ひしゃ",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 237,
+   "rows": 1
   },
   {
    "id": "tut_092_1b6104",
@@ -1302,7 +1390,9 @@
    "jp": "読み方は{nl}「ひしゃ」です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 237,
+   "rows": 2
   },
   {
    "id": "tut_093_1b6120",
@@ -1316,7 +1406,9 @@
    "jp": "飛車は「飛」{nl}（ひ）と縮めて{nl}呼びます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 237,
+   "rows": 3
   },
   {
    "id": "tut_094_1b6148",
@@ -1330,7 +1422,9 @@
    "jp": "王将～おうしょう{nl}玉将～{nl}ぎょくしょう",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 238,
+   "rows": 3
   },
   {
    "id": "tut_095_1b6170",
@@ -1344,7 +1438,9 @@
    "jp": "将棋で一番{nl}大事な駒です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 238,
+   "rows": 2
   },
   {
    "id": "tut_096_1b618c",
@@ -1358,7 +1454,9 @@
    "jp": "この駒が{nl}動けなくなる{nl}（取られる）と{nl}負けです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 238,
+   "rows": 4
   },
   {
    "id": "tut_097_1b61bc",
@@ -1372,7 +1470,9 @@
    "jp": "王将（おう{nl}しょう）・{nl}玉将（ぎょく{nl}しょう）は{nl}読み方は違い{nl}ますが、動きも{nl}価値も同じです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 239,
+   "rows": 7
   },
   {
    "id": "tut_098_1b6218",
@@ -1386,7 +1486,9 @@
    "jp": "王将を縮めて{nl}王（おう）、{nl}玉将を縮めて{nl}玉（ぎょく）と{nl}呼びます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 240,
+   "rows": 5
   },
   {
    "id": "tut_099_1b625c",
@@ -1400,7 +1502,9 @@
    "jp": "王と玉はまったく{nl}同じ駒なので、{nl}今後はどちらも{nl}「玉」として{nl}説明します。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 240,
+   "rows": 5
   },
   {
    "id": "tut_100_1b62a8",
@@ -1408,13 +1512,15 @@
    "ptr": [
     "0x1380ac"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "盤は９×９の81マス",
    "max": 0,
    "jp": "【盤は９×９の81マス】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 241,
+   "rows": 1
   },
   {
    "id": "tut_101_1b62c0",
@@ -1422,13 +1528,15 @@
    "ptr": [
     "0x1380b0"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "",
    "max": 0,
    "jp": "盤にはたて横に線が引いてあり、{nl}小さな長方形がたてに９個、{nl}横に９個、合計81個あります。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 241,
+   "rows": 3
   },
   {
    "id": "tut_102_1b6318",
@@ -1436,13 +1544,15 @@
    "ptr": [
     "0x1380b4"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "",
    "max": 0,
    "jp": "このマス目に駒を置き、{nl}自分と相手が１手ずつ交互に{nl}指します。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 241,
+   "rows": 3
   },
   {
    "id": "tut_103_1b6358",
@@ -1450,13 +1560,15 @@
    "ptr": [
     "0x1380b8"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "",
    "max": 0,
    "jp": "盤の上と横に数字が{nl}書いてありますが、これは{nl}駒の位置を示すときに使います。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 242,
+   "rows": 3
   },
   {
    "id": "tut_104_1b63a4",
@@ -1464,13 +1576,15 @@
    "ptr": [
     "0x1380bc"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "",
    "max": 0,
    "jp": "たての列を「筋」、{nl}横の列を「段」といいます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 242,
+   "rows": 2
   },
   {
    "id": "tut_105_1b63d4",
@@ -1484,7 +1598,9 @@
    "jp": "「筋」は右から{nl}順に１から９で{nl}「段」は上から{nl}順に一から九で{nl}表します。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 243,
+   "rows": 5
   },
   {
    "id": "tut_106_1b641c",
@@ -1498,7 +1614,9 @@
    "jp": "盤上の飛は{nl}２筋の八段目に{nl}あるので{nl}「２八飛」と{nl}示します。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 244,
+   "rows": 5
   },
   {
    "id": "tut_107_1b6458",
@@ -1512,7 +1630,9 @@
    "jp": "（筋→段→駒）の{nl}順で示します。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 244,
+   "rows": 2
   },
   {
    "id": "tut_108_1b6478",
@@ -1526,7 +1646,9 @@
    "jp": "【駒を置く駒台】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 245,
+   "rows": 1
   },
   {
    "id": "tut_109_1b648c",
@@ -1540,7 +1662,9 @@
    "jp": "盤の隣にある{nl}四角い台を{nl}「駒台」{nl}（こまだい）と{nl}いいます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 245,
+   "rows": 5
   },
   {
    "id": "tut_110_1b64c8",
@@ -1554,7 +1678,9 @@
    "jp": "相手から{nl}取った駒を{nl}ここに置きます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 245,
+   "rows": 3
   },
   {
    "id": "tut_111_1b64f0",
@@ -1568,7 +1694,9 @@
    "jp": "駒の種類、{nl}盤のマス目とも{nl}はじめは複雑に{nl}感じるかも{nl}しれませんが、{nl}自然に{nl}身に付きますので{nl}心配はいりません。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 246,
+   "rows": 8
   },
   {
    "id": "tut_112_1b6560",
@@ -1582,7 +1710,9 @@
    "jp": "■駒の並べ方",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 247,
+   "rows": 1
   },
   {
    "id": "tut_113_1b6570",
@@ -1596,7 +1726,9 @@
    "jp": "駒は最初の配置が{nl}決まっています。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 247,
+   "rows": 2
   },
   {
    "id": "tut_114_1b6594",
@@ -1610,7 +1742,9 @@
    "jp": "駒の配置は{nl}下画面の通りです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 248,
+   "rows": 2
   },
   {
    "id": "tut_115_1b65b4",
@@ -1624,7 +1758,9 @@
    "jp": "一段目に{nl}玉をはさんで{nl}金・銀・桂・香を{nl}２枚ずつ、{nl}８八に角を、{nl}２八に飛を、{nl}三段目に歩を{nl}並べます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 248,
+   "rows": 8
   },
   {
    "id": "tut_116_1b6618",
@@ -1638,7 +1774,9 @@
    "jp": "相手の駒もこれを{nl}ひっくり返した{nl}ように並べます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 249,
+   "rows": 3
   },
   {
    "id": "tut_117_1b664c",
@@ -1652,7 +1790,9 @@
    "jp": "角と飛を逆に{nl}並べないように{nl}注意してください。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 249,
+   "rows": 3
   },
   {
    "id": "tut_118_1b667c",
@@ -1666,7 +1806,9 @@
    "jp": "次に駒を並べる{nl}順番を紹介します。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 250,
+   "rows": 2
   },
   {
    "id": "tut_119_1b66a0",
@@ -1680,7 +1822,9 @@
    "jp": "一番多く{nl}使われている{nl}「大橋流」という{nl}並べ方です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 250,
+   "rows": 4
   },
   {
    "id": "tut_120_1b66d4",
@@ -1694,7 +1838,9 @@
    "jp": "玉を中心に{nl}左、右の順番で{nl}左右対称に{nl}並べます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 250,
+   "rows": 4
   },
   {
    "id": "tut_121_1b6704",
@@ -1708,7 +1854,9 @@
    "jp": "玉～金～銀～桂～{nl}香～角～飛～歩の{nl}順です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 251,
+   "rows": 3
   },
   {
    "id": "tut_122_1b6730",
@@ -1722,7 +1870,9 @@
    "jp": "歩は一段目の{nl}並べ方と同じく{nl}中央をはさんで{nl}左、右の順番です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 251,
+   "rows": 4
   },
   {
    "id": "tut_123_1b6770",
@@ -1736,7 +1886,9 @@
    "jp": "駒の並べ方は{nl}基本なので{nl}しっかり覚えて{nl}ください。特に{nl}角と飛の位置が{nl}ポイントです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 252,
+   "rows": 6
   },
   {
    "id": "tut_124_1b67c4",
@@ -1750,7 +1902,9 @@
    "jp": "■駒の動かし方",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 253,
+   "rows": 1
   },
   {
    "id": "tut_125_1b67d4",
@@ -1764,7 +1918,9 @@
    "jp": "駒は動かし方が{nl}決まっています。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 253,
+   "rows": 2
   },
   {
    "id": "tut_126_1b67f4",
@@ -1778,7 +1934,9 @@
    "jp": "動かし方を{nl}しっかり覚えて{nl}ください。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 253,
+   "rows": 3
   },
   {
    "id": "tut_127_1b681c",
@@ -1792,7 +1950,9 @@
    "jp": "【歩の動き】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 254,
+   "rows": 1
   },
   {
    "id": "tut_128_1b682c",
@@ -1806,7 +1966,9 @@
    "jp": "歩は前に１つ{nl}動くことが{nl}できます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 254,
+   "rows": 3
   },
   {
    "id": "tut_129_1b6850",
@@ -1820,7 +1982,9 @@
    "jp": "実際に動かして{nl}みましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 254,
+   "rows": 2
   },
   {
    "id": "tut_130_1b686c",
@@ -1834,7 +1998,9 @@
    "jp": "駒を{nl}直接タッチするか、{nl}十字ボタンで{nl}カーソルを{nl}駒の上に移動させ、{nl}Ａボタンを{nl}押してください。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 255,
+   "rows": 7
   },
   {
    "id": "tut_131_1b68cc",
@@ -1848,7 +2014,9 @@
    "jp": "青色の部分が駒を{nl}動かせる場所です。{nl}移動させる位置を{nl}タッチするか、{nl}十字ボタンで{nl}カーソルを{nl}移動させて{nl}Ａボタンで{nl}決定します。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 256,
+   "rows": 9
   },
   {
    "id": "tut_132_1b694c",
@@ -1862,7 +2030,9 @@
    "jp": "歩の動き方は{nl}１つ前だけです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 257,
+   "rows": 2
   },
   {
    "id": "tut_133_1b696c",
@@ -1876,7 +2046,9 @@
    "jp": "【香の動き】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 258,
+   "rows": 1
   },
   {
    "id": "tut_134_1b697c",
@@ -1890,7 +2062,9 @@
    "jp": "香はまっすぐ前に{nl}進むことが{nl}できます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 258,
+   "rows": 3
   },
   {
    "id": "tut_135_1b69a4",
@@ -1904,7 +2078,9 @@
    "jp": "実際に動かして{nl}みましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 258,
+   "rows": 2
   },
   {
    "id": "tut_136_1b69c0",
@@ -1918,7 +2094,9 @@
    "jp": "間に{nl}駒があるときは、{nl}駒を通り越して{nl}進むことは{nl}できません。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 259,
+   "rows": 5
   },
   {
    "id": "tut_137_1b6a00",
@@ -1932,7 +2110,9 @@
    "jp": "歩と同じで{nl}前に進めるだけで、{nl}横や斜めや{nl}後ろには{nl}動けません。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 260,
+   "rows": 5
   },
   {
    "id": "tut_138_1b6a40",
@@ -1946,7 +2126,9 @@
    "jp": "【桂の動き】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 261,
+   "rows": 1
   },
   {
    "id": "tut_139_1b6a50",
@@ -1960,7 +2142,9 @@
    "jp": "桂は２マス先の{nl}右か左に{nl}飛ぶことが{nl}できます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 261,
+   "rows": 4
   },
   {
    "id": "tut_140_1b6a80",
@@ -1974,7 +2158,9 @@
    "jp": "実際に動かして{nl}みましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 261,
+   "rows": 2
   },
   {
    "id": "tut_141_1b6a9c",
@@ -1988,7 +2174,9 @@
    "jp": "駒を{nl}飛び越せるのは{nl}桂馬だけです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 262,
+   "rows": 3
   },
   {
    "id": "tut_142_1b6ac0",
@@ -2002,7 +2190,9 @@
    "jp": "【銀の動き】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 263,
+   "rows": 1
   },
   {
    "id": "tut_143_1b6ad0",
@@ -2016,7 +2206,9 @@
    "jp": "銀は{nl}前と斜め４方向に{nl}１マスずつ動け、{nl}合わせて５方向に{nl}動かせる駒です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 263,
+   "rows": 5
   },
   {
    "id": "tut_144_1b6b1c",
@@ -2030,7 +2222,9 @@
    "jp": "実際に動かして{nl}みましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 263,
+   "rows": 2
   },
   {
    "id": "tut_145_1b6b38",
@@ -2044,7 +2238,9 @@
    "jp": "横と後ろには{nl}動かせません。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 264,
+   "rows": 2
   },
   {
    "id": "tut_146_1b6b54",
@@ -2058,7 +2254,9 @@
    "jp": "【金の動き】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 265,
+   "rows": 1
   },
   {
    "id": "tut_147_1b6b64",
@@ -2072,7 +2270,9 @@
    "jp": "金は上下左右と{nl}斜め前の６方向に{nl}１マスずつ{nl}動けます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 265,
+   "rows": 4
   },
   {
    "id": "tut_148_1b6b9c",
@@ -2086,7 +2286,9 @@
    "jp": "実際に動かして{nl}みましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 265,
+   "rows": 2
   },
   {
    "id": "tut_149_1b6bb8",
@@ -2100,7 +2302,9 @@
    "jp": "斜め後ろには{nl}動かせません。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 266,
+   "rows": 2
   },
   {
    "id": "tut_150_1b6bd4",
@@ -2114,7 +2318,9 @@
    "jp": "【玉の動き】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 267,
+   "rows": 1
   },
   {
    "id": "tut_151_1b6be4",
@@ -2128,7 +2334,9 @@
    "jp": "玉は上下左右と{nl}斜めの８方向に{nl}１マスずつ{nl}動けます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 267,
+   "rows": 4
   },
   {
    "id": "tut_152_1b6c18",
@@ -2142,7 +2350,9 @@
    "jp": "玉を動かして{nl}みましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 267,
+   "rows": 2
   },
   {
    "id": "tut_153_1b6c34",
@@ -2156,7 +2366,9 @@
    "jp": "この駒が{nl}動けなくなる{nl}（取られる）と{nl}負けです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 268,
+   "rows": 4
   },
   {
    "id": "tut_154_1b6c64",
@@ -2170,7 +2382,9 @@
    "jp": "【角の動き】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 269,
+   "rows": 1
   },
   {
    "id": "tut_155_1b6c74",
@@ -2184,7 +2398,9 @@
    "jp": "角は斜め４方向に{nl}自由自在に{nl}動けます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 269,
+   "rows": 3
   },
   {
    "id": "tut_156_1b6c9c",
@@ -2198,7 +2414,9 @@
    "jp": "中央の角を{nl}動かして{nl}みましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 269,
+   "rows": 3
   },
   {
    "id": "tut_157_1b6cc0",
@@ -2212,7 +2430,9 @@
    "jp": "香と同じように{nl}間に駒があると、{nl}飛び越せません。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 270,
+   "rows": 3
   },
   {
    "id": "tut_158_1b6cf4",
@@ -2226,7 +2446,9 @@
    "jp": "【飛の動き】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 271,
+   "rows": 1
   },
   {
    "id": "tut_159_1b6d04",
@@ -2240,7 +2462,9 @@
    "jp": "飛はたてと横の{nl}４方向に{nl}自由自在に動く{nl}ことができます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 271,
+   "rows": 4
   },
   {
    "id": "tut_160_1b6d3c",
@@ -2254,7 +2478,9 @@
    "jp": "中央の飛を{nl}動かして{nl}みましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 271,
+   "rows": 3
   },
   {
    "id": "tut_161_1b6d60",
@@ -2268,7 +2494,9 @@
    "jp": "香や角と{nl}同じように間に{nl}駒がいるときは{nl}飛び越して{nl}進むことは{nl}できません。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 272,
+   "rows": 6
   },
   {
    "id": "tut_162_1b6dac",
@@ -2282,7 +2510,9 @@
    "jp": "これですべての{nl}駒の動かし方を{nl}説明しました。{nl}金と銀など、{nl}似た動きの駒も{nl}ありますので{nl}気をつけましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 273,
+   "rows": 7
   },
   {
    "id": "tut_163_1b6e18",
@@ -2296,7 +2526,9 @@
    "jp": "■駒を取る",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 274,
+   "rows": 1
   },
   {
    "id": "tut_164_1b6e24",
@@ -2310,7 +2542,9 @@
    "jp": "将棋には{nl}駒を取るという{nl}行為があります。{nl}ここではそれを{nl}説明します。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 274,
+   "rows": 5
   },
   {
    "id": "tut_165_1b6e6c",
@@ -2324,7 +2558,9 @@
    "jp": "自分の駒が動ける{nl}ところに相手の{nl}駒がいるときは、{nl}相手の駒を取って{nl}そこまで移動する{nl}ことができます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 275,
+   "rows": 6
   },
   {
    "id": "tut_166_1b6ed0",
@@ -2338,7 +2574,9 @@
    "jp": "下画面を{nl}見てください。{nl}歩と飛が{nl}ぶつかっています。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 276,
+   "rows": 4
   },
   {
    "id": "tut_167_1b6f04",
@@ -2352,7 +2590,9 @@
    "jp": "歩で飛を取って{nl}みましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 276,
+   "rows": 2
   },
   {
    "id": "tut_168_1b6f20",
@@ -2366,7 +2606,9 @@
    "jp": "歩のような{nl}弱い駒でも{nl}飛のように{nl}強い駒を{nl}取ることが{nl}できるのです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 277,
+   "rows": 6
   },
   {
    "id": "tut_169_1b6f64",
@@ -2380,7 +2622,9 @@
    "jp": "取った駒は{nl}持ち駒といい、{nl}自分の駒台に{nl}置きます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 277,
+   "rows": 4
   },
   {
    "id": "tut_170_1b6f98",
@@ -2394,7 +2638,9 @@
    "jp": "【先に動いた方が{nl}勝ち】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 278,
+   "rows": 2
   },
   {
    "id": "tut_171_1b6fb0",
@@ -2408,7 +2654,9 @@
    "jp": "先ほどと同じ{nl}形です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 278,
+   "rows": 2
   },
   {
    "id": "tut_172_1b6fc8",
@@ -2422,7 +2670,9 @@
    "jp": "前回は手前側の番{nl}でしたが、今度は{nl}相手側の手番です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 278,
+   "rows": 3
   },
   {
    "id": "tut_173_1b7000",
@@ -2436,7 +2686,9 @@
    "jp": "飛で歩が取られて{nl}しまいました。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 278,
+   "rows": 2
   },
   {
    "id": "tut_174_1b7020",
@@ -2450,7 +2702,9 @@
    "jp": "将棋ではどちらが{nl}指す番かが{nl}とても重要です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 279,
+   "rows": 3
   },
   {
    "id": "tut_175_1b7050",
@@ -2464,7 +2718,9 @@
    "jp": "先に動いた方が{nl}勝ちというのが{nl}駒を取るときの{nl}ルールです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 279,
+   "rows": 4
   },
   {
    "id": "tut_176_1b708c",
@@ -2478,7 +2734,9 @@
    "jp": "■持ち駒を打つ",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 280,
+   "rows": 1
   },
   {
    "id": "tut_177_1b709c",
@@ -2492,7 +2750,9 @@
    "jp": "相手から取った{nl}持ち駒は{nl}自分の番が来たら{nl}好きなところに{nl}置くことが{nl}できます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 280,
+   "rows": 6
   },
   {
    "id": "tut_178_1b70ec",
@@ -2506,7 +2766,9 @@
    "jp": "持ち駒を置く{nl}ことを「打つ」と{nl}いいます。{nl}よく出てくるので{nl}覚えてください。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 281,
+   "rows": 5
   },
   {
    "id": "tut_179_1b7138",
@@ -2520,7 +2782,9 @@
    "jp": "実際に持ち駒を{nl}打ってみましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 282,
+   "rows": 2
   },
   {
    "id": "tut_180_1b715c",
@@ -2534,7 +2798,9 @@
    "jp": "右下の駒台の{nl}上にある駒を{nl}直接タッチするか、{nl}十字ボタンで{nl}カーソルを{nl}駒台に移動させ、{nl}Ａボタンを{nl}押してください。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 283,
+   "rows": 8
   },
   {
    "id": "tut_181_1b71d0",
@@ -2548,7 +2814,9 @@
    "jp": "打ちたい場所を{nl}タッチするか、{nl}十字ボタンで{nl}カーソルを{nl}移動させて{nl}Ａボタンで{nl}決定します。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 284,
+   "rows": 7
   },
   {
    "id": "tut_182_1b722c",
@@ -2562,7 +2830,9 @@
    "jp": "続けてもう１枚{nl}打ってみましょう。{nl}　{nl}※Ｌ、Ｒボタンで{nl}盤面と駒台の間を{nl}直接移動できます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 285,
+   "rows": 6
   },
   {
    "id": "tut_183_1b7288",
@@ -2576,7 +2846,9 @@
    "jp": "すでに駒が置いて{nl}あるところには{nl}打てませんので{nl}注意しましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 286,
+   "rows": 4
   },
   {
    "id": "tut_184_1b72c8",
@@ -2590,7 +2862,9 @@
    "jp": "どうやっても{nl}動けないような{nl}ところにも{nl}打てません。{nl}（これについては{nl}「反則」の項目で{nl}説明します）",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 287,
+   "rows": 7
   },
   {
    "id": "tut_185_1b732c",
@@ -2604,7 +2878,9 @@
    "jp": "取った駒を{nl}打てることで、{nl}将棋はとても{nl}奥深いものに{nl}なっているのです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 288,
+   "rows": 5
   },
   {
    "id": "tut_186_1b7374",
@@ -2618,7 +2894,9 @@
    "jp": "■成り駒",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 289,
+   "rows": 1
   },
   {
    "id": "tut_187_1b7380",
@@ -2632,7 +2910,9 @@
    "jp": "将棋には{nl}駒を成るという{nl}行為もあります。{nl}成った駒は{nl}成り駒といいます。{nl}ここでは{nl}成り駒について{nl}説明します。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 289,
+   "rows": 8
   },
   {
    "id": "tut_188_1b73ec",
@@ -2646,7 +2926,9 @@
    "jp": "駒が敵の陣地の{nl}３段目以内{nl}（敵陣）に入るか、{nl}敵陣で動くか、{nl}敵陣から出ると{nl}駒を裏返して{nl}動かし方を変える{nl}ことができます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 290,
+   "rows": 8
   },
   {
    "id": "tut_189_1b7468",
@@ -2660,7 +2942,9 @@
    "jp": "実際に駒を{nl}成ってみましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 291,
+   "rows": 2
   },
   {
    "id": "tut_190_1b7488",
@@ -2674,7 +2958,9 @@
    "jp": "敵陣に入ると{nl}成ることが{nl}できます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 292,
+   "rows": 3
   },
   {
    "id": "tut_191_1b74ac",
@@ -2688,7 +2974,9 @@
    "jp": "香を{nl}成ってみましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 293,
+   "rows": 2
   },
   {
    "id": "tut_192_1b74c4",
@@ -2702,7 +2990,9 @@
    "jp": "成る、成らないは{nl}自由で選ぶことが{nl}できますが、{nl}ほとんどの場合、{nl}成った方が得です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 294,
+   "rows": 5
   },
   {
    "id": "tut_193_1b7518",
@@ -2716,7 +3006,9 @@
    "jp": "桂を{nl}成ってみましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 295,
+   "rows": 2
   },
   {
    "id": "tut_194_1b7530",
@@ -2730,7 +3022,9 @@
    "jp": "相手の駒を取って{nl}成ることも{nl}できます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 296,
+   "rows": 3
   },
   {
    "id": "tut_195_1b7558",
@@ -2744,7 +3038,9 @@
    "jp": "銀を{nl}成ってみましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 297,
+   "rows": 2
   },
   {
    "id": "tut_196_1b7570",
@@ -2758,7 +3054,9 @@
    "jp": "敵陣を移動しても{nl}成ることが{nl}できます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 298,
+   "rows": 3
   },
   {
    "id": "tut_197_1b7598",
@@ -2772,7 +3070,9 @@
    "jp": "角を{nl}成ってみましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 299,
+   "rows": 2
   },
   {
    "id": "tut_198_1b75b0",
@@ -2786,7 +3086,9 @@
    "jp": "敵陣から{nl}出てきても{nl}成ることが{nl}できます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 299,
+   "rows": 4
   },
   {
    "id": "tut_199_1b75dc",
@@ -2800,7 +3102,9 @@
    "jp": "飛を{nl}成ってみましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 300,
+   "rows": 2
   },
   {
    "id": "tut_200_1b75f4",
@@ -2814,7 +3118,9 @@
    "jp": "一度成った駒は{nl}元の動きに{nl}戻ることは{nl}できません。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 301,
+   "rows": 4
   },
   {
    "id": "tut_201_1b7628",
@@ -2828,7 +3134,9 @@
    "jp": "敵陣を出るときに{nl}成らなかった駒は、{nl}再び敵陣に{nl}入らないと{nl}成ることは{nl}できません。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 301,
+   "rows": 6
   },
   {
    "id": "tut_202_1b767c",
@@ -2842,7 +3150,9 @@
    "jp": "【成り駒の{nl}動かし方】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 302,
+   "rows": 2
   },
   {
    "id": "tut_203_1b7694",
@@ -2856,7 +3166,9 @@
    "jp": "ここでは成った駒、{nl}（成り駒と{nl}呼びます）の{nl}動かし方を{nl}覚えましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 302,
+   "rows": 5
   },
   {
    "id": "tut_204_1b76dc",
@@ -2870,7 +3182,9 @@
    "jp": "【と金の動き】{nl}歩→と金",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 303,
+   "rows": 2
   },
   {
    "id": "tut_205_1b76f4",
@@ -2884,7 +3198,9 @@
    "jp": "歩が成ると{nl}「と金」に{nl}なります。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 303,
+   "rows": 3
   },
   {
    "id": "tut_206_1b7718",
@@ -2898,7 +3214,9 @@
    "jp": "「と金」の動きは{nl}「金」と同じで、{nl}上下左右と{nl}斜め前の６方向に{nl}１マスずつ{nl}動けます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 304,
+   "rows": 6
   },
   {
    "id": "tut_207_1b776c",
@@ -2906,13 +3224,15 @@
    "ptr": [
     "0x1394ec"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "成香・成桂・成銀の動き",
    "max": 0,
    "jp": "【成香・成桂・成銀の動き】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 306,
+   "rows": 1
   },
   {
    "id": "tut_208_1b7788",
@@ -2920,13 +3240,15 @@
    "ptr": [
     "0x1394f0"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "",
    "max": 0,
    "jp": "香→成香（なりきょう）{nl}桂→成桂（なりけい）{nl}銀→成銀（なりぎん）",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 306,
+   "rows": 3
   },
   {
    "id": "tut_209_1b77cc",
@@ -2934,13 +3256,15 @@
    "ptr": [
     "0x13a528"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "",
    "max": 0,
    "jp": "成香・成桂・成銀の動きは{nl}金と同じです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 306,
+   "rows": 2
   },
   {
    "id": "tut_210_1b77f4",
@@ -2948,13 +3272,15 @@
    "ptr": [
     "0x13a52c"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "",
    "max": 0,
    "jp": "歩・香・桂・銀・金を{nl}小駒（こごま）といい、飛・角は{nl}大駒（おおごま）といいます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 306,
+   "rows": 3
   },
   {
    "id": "tut_211_1b7848",
@@ -2962,13 +3288,15 @@
    "ptr": [
     "0x13a530"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "",
    "max": 0,
    "jp": "「金」以外の成れる小駒は成ると{nl}「金」と同じ動きになります。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 306,
+   "rows": 2
   },
   {
    "id": "tut_212_1b7884",
@@ -2982,7 +3310,9 @@
    "jp": "【馬の動き】{nl}角→馬（うま）",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 308,
+   "rows": 2
   },
   {
    "id": "tut_213_1b78a0",
@@ -2996,7 +3326,9 @@
    "jp": "角が成ると{nl}「馬」になります。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 308,
+   "rows": 2
   },
   {
    "id": "tut_214_1b78c0",
@@ -3010,7 +3342,9 @@
    "jp": "「馬」は{nl}元々ある角の{nl}斜めの動きに加え、{nl}たてと横にも{nl}１マスずつ動ける{nl}ようになります。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 309,
+   "rows": 6
   },
   {
    "id": "tut_215_1b7918",
@@ -3024,7 +3358,9 @@
    "jp": "弱点がなくなり、{nl}かなり強い駒に{nl}変身します。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 309,
+   "rows": 3
   },
   {
    "id": "tut_216_1b7948",
@@ -3038,7 +3374,9 @@
    "jp": "【龍の動き】{nl}飛→龍（りゅう）",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 310,
+   "rows": 2
   },
   {
    "id": "tut_217_1b7968",
@@ -3052,7 +3390,9 @@
    "jp": "飛が成ると{nl}「龍」になります。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 310,
+   "rows": 2
   },
   {
    "id": "tut_218_1b7988",
@@ -3066,7 +3406,9 @@
    "jp": "「龍」は{nl}元々ある飛の{nl}たて横の動きに{nl}加えて、{nl}斜め４方向にも{nl}１マスずつ動ける{nl}ようになります。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 311,
+   "rows": 7
   },
   {
    "id": "tut_219_1b79e8",
@@ -3080,7 +3422,9 @@
    "jp": "斜めの弱点が{nl}なくなり、{nl}最強の駒に{nl}変身します。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 311,
+   "rows": 4
   },
   {
    "id": "tut_220_1b7a18",
@@ -3094,7 +3438,9 @@
    "jp": "駒は{nl}成ることで動きが{nl}違ってきます。{nl}また、{nl}成る、成らないを{nl}選べるのも{nl}ポイントです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 312,
+   "rows": 7
   },
   {
    "id": "tut_221_1b7a70",
@@ -3108,7 +3454,9 @@
    "jp": "■棋譜",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 313,
+   "rows": 1
   },
   {
    "id": "tut_222_1b7a78",
@@ -3122,7 +3470,9 @@
    "jp": "将棋には{nl}棋譜という{nl}将棋の記録を残す{nl}方法があります。{nl}ここでは棋譜に{nl}ついて説明します。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 313,
+   "rows": 6
   },
   {
    "id": "tut_223_1b7ad0",
@@ -3130,13 +3480,15 @@
    "ptr": [
     "0x13a570"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "棋譜を覚えましょう",
    "max": 0,
    "jp": "【棋譜を覚えましょう】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 314,
+   "rows": 1
   },
   {
    "id": "tut_224_1b7ae8",
@@ -3144,13 +3496,15 @@
    "ptr": [
     "0x13a574"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "",
    "max": 0,
    "jp": "「筋」「段」「駒」を組み{nl}合わせて駒の場所を表示しますが、これを使って駒の動かし方を表す{nl}棋譜（きふ）を作ることが{nl}できます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 314,
+   "rows": 5
   },
   {
    "id": "tut_225_1b7b64",
@@ -3158,13 +3512,15 @@
    "ptr": [
     "0x13a578"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "",
    "max": 0,
    "jp": "棋譜は指し手を説明するときに{nl}使いますので覚えておくと{nl}便利です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 314,
+   "rows": 3
   },
   {
    "id": "tut_226_1b7ba8",
@@ -3172,13 +3528,15 @@
    "ptr": [
     "0x13a57c"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "先手と後手",
    "max": 0,
    "jp": "【先手と後手】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 315,
+   "rows": 1
   },
   {
    "id": "tut_227_1b7bb8",
@@ -3186,13 +3544,15 @@
    "ptr": [
     "0x13a580"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "",
    "max": 0,
    "jp": "先に指す方を「先手」（せんて）、{nl}後に指す方を「後手」（ごて）と{nl}いいます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 315,
+   "rows": 3
   },
   {
    "id": "tut_228_1b7c04",
@@ -3200,13 +3560,15 @@
    "ptr": [
     "0x13a584"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "",
    "max": 0,
    "jp": "筋と段は「先手」側から見た{nl}順番です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 315,
+   "rows": 2
   },
   {
    "id": "tut_229_1b7c2c",
@@ -3214,13 +3576,15 @@
    "ptr": [
     "0x13a588"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "",
    "max": 0,
    "jp": "「後手」から見ると筋と段は{nl}反対になります。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 315,
+   "rows": 2
   },
   {
    "id": "tut_230_1b7c58",
@@ -3234,7 +3598,9 @@
    "jp": "駒を動かして{nl}みましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 316,
+   "rows": 2
   },
   {
    "id": "tut_231_1b7c74",
@@ -3248,7 +3614,9 @@
    "jp": "先手が{nl}２七の歩を２六に{nl}動かしました。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 316,
+   "rows": 3
   },
   {
    "id": "tut_232_1b7c9c",
@@ -3262,7 +3630,9 @@
    "jp": "この手を{nl}「▲２六歩」と{nl}表します。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 316,
+   "rows": 3
   },
   {
    "id": "tut_233_1b7cc0",
@@ -3276,7 +3646,9 @@
    "jp": "▲は先手の{nl}マークです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 317,
+   "rows": 2
   },
   {
    "id": "tut_234_1b7cd8",
@@ -3290,7 +3662,9 @@
    "jp": "「▲２六歩」は{nl}先手が２六に歩を{nl}動かしたという{nl}意味です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 317,
+   "rows": 4
   },
   {
    "id": "tut_235_1b7d14",
@@ -3304,7 +3678,9 @@
    "jp": "今度は後手の歩を{nl}動かして{nl}みましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 318,
+   "rows": 3
   },
   {
    "id": "tut_236_1b7d3c",
@@ -3318,7 +3694,9 @@
    "jp": "後手の８三の歩を{nl}８四に{nl}動かしました。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 318,
+   "rows": 3
   },
   {
    "id": "tut_237_1b7d64",
@@ -3332,7 +3710,9 @@
    "jp": "この手を{nl}「△８四歩」と{nl}表します。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 318,
+   "rows": 3
   },
   {
    "id": "tut_238_1b7d88",
@@ -3346,7 +3726,9 @@
    "jp": "△は後手の{nl}マークです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 319,
+   "rows": 2
   },
   {
    "id": "tut_239_1b7da0",
@@ -3360,7 +3742,9 @@
    "jp": "「△８四歩」は{nl}後手が８四に歩を{nl}動かしたという{nl}意味です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 319,
+   "rows": 4
   },
   {
    "id": "tut_240_1b7ddc",
@@ -3368,13 +3752,15 @@
    "ptr": [
     "0x13a5b4"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "",
    "max": 0,
    "jp": "なお、駒を取るときは「同○○」{nl}駒を成るときは「○○成」{nl}駒が成れるのに成らないときは{nl}「○○不成（ならず）」と{nl}表します。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 320,
+   "rows": 5
   },
   {
    "id": "tut_241_1b7e58",
@@ -3388,7 +3774,9 @@
    "jp": "【特殊な指し手の{nl}表記】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 321,
+   "rows": 2
   },
   {
    "id": "tut_242_1b7e70",
@@ -3402,7 +3790,9 @@
    "jp": "下画面のような{nl}局面で{nl}右の銀を５五に{nl}移動させるときは{nl}▲５五銀右と{nl}表します。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 322,
+   "rows": 6
   },
   {
    "id": "tut_243_1b7ec0",
@@ -3416,7 +3806,9 @@
    "jp": "左の銀を５五に{nl}移動させる場合は{nl}▲５五銀左です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 322,
+   "rows": 3
   },
   {
    "id": "tut_244_1b7ef4",
@@ -3430,7 +3822,9 @@
    "jp": "下画面のような{nl}局面で{nl}上の金を５五に{nl}移動させるときは{nl}▲５五金引、{nl}下の金を５五に{nl}移動させるときは{nl}▲５五金上と{nl}表します。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 323,
+   "rows": 9
   },
   {
    "id": "tut_245_1b7f70",
@@ -3444,7 +3838,9 @@
    "jp": "ここで金を５五に{nl}打つ場合は盤上の{nl}駒を移動させる{nl}場合と区別して{nl}▲５五金打と{nl}表します。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 324,
+   "rows": 6
   },
   {
    "id": "tut_246_1b7fc8",
@@ -3458,7 +3854,9 @@
    "jp": "棋譜は一見複雑に{nl}見えますが、{nl}一定の決まりが{nl}あるので、それを{nl}覚えれば難しくは{nl}ありません。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 325,
+   "rows": 6
   },
   {
    "id": "tut_247_1b8024",
@@ -3472,7 +3870,9 @@
    "jp": "■王手と詰み",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 326,
+   "rows": 1
   },
   {
    "id": "tut_248_1b8034",
@@ -3486,7 +3886,9 @@
    "jp": "ここでは{nl}「王手」と{nl}「詰み」という{nl}将棋の勝敗に{nl}直結する項目を{nl}説明します。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 326,
+   "rows": 6
   },
   {
    "id": "tut_249_1b8080",
@@ -3500,7 +3902,9 @@
    "jp": "将棋の目的は{nl}相手の玉を{nl}追い詰め、最後に{nl}どうやっても{nl}取れる形に{nl}することです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 327,
+   "rows": 6
   },
   {
    "id": "tut_250_1b80d0",
@@ -3514,7 +3918,9 @@
    "jp": "どうやっても{nl}取れる形のことを{nl}「詰み」といい、{nl}「詰み」の形に{nl}持っていくことを{nl}「詰ます」と{nl}いいます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 328,
+   "rows": 7
   },
   {
    "id": "tut_251_1b8138",
@@ -3528,7 +3934,9 @@
    "jp": "将棋とは玉を{nl}「詰ます」{nl}ゲームなのです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 329,
+   "rows": 3
   },
   {
    "id": "tut_252_1b8164",
@@ -3542,7 +3950,9 @@
    "jp": "どのような形が{nl}「詰み」なのかを{nl}これから{nl}説明します。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 329,
+   "rows": 4
   },
   {
    "id": "tut_253_1b819c",
@@ -3556,7 +3966,9 @@
    "jp": "下の画面を{nl}見てください。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 330,
+   "rows": 2
   },
   {
    "id": "tut_254_1b81b8",
@@ -3570,7 +3982,9 @@
    "jp": "歩と玉が{nl}ぶつかっています。{nl}次に歩が動くと{nl}玉が取られて{nl}しまいます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 330,
+   "rows": 5
   },
   {
    "id": "tut_255_1b8200",
@@ -3584,7 +3998,9 @@
    "jp": "このように{nl}次に駒が動くと{nl}玉が取れる形を{nl}「王手」と{nl}いいます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 331,
+   "rows": 5
   },
   {
    "id": "tut_256_1b8240",
@@ -3598,7 +4014,9 @@
    "jp": "王手を{nl}かけられた方は、{nl}どうにかして{nl}「王手」を{nl}さけないと{nl}いけません。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 331,
+   "rows": 6
   },
   {
    "id": "tut_257_1b8288",
@@ -3612,7 +4030,9 @@
    "jp": "これで王手を{nl}のがれました。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 332,
+   "rows": 2
   },
   {
    "id": "tut_258_1b82a4",
@@ -3626,7 +4046,9 @@
    "jp": "どうやっても{nl}王手が{nl}さけられない形が{nl}「詰み」です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 333,
+   "rows": 4
   },
   {
    "id": "tut_259_1b82d8",
@@ -3640,7 +4062,9 @@
    "jp": "下画面は{nl}どうやっても{nl}王手を{nl}のがれることが{nl}できません。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 333,
+   "rows": 5
   },
   {
    "id": "tut_260_1b8314",
@@ -3654,7 +4078,9 @@
    "jp": "王手をかけている{nl}金を取っても、{nl}他の駒ですぐに{nl}取り返されて{nl}しまうからです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 334,
+   "rows": 5
   },
   {
    "id": "tut_261_1b8364",
@@ -3668,7 +4094,9 @@
    "jp": "この状態にすれば{nl}勝ちです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 334,
+   "rows": 2
   },
   {
    "id": "tut_262_1b8380",
@@ -3682,7 +4110,9 @@
    "jp": "【飛・角・香の{nl}王手の受け方】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 335,
+   "rows": 2
   },
   {
    "id": "tut_263_1b83a0",
@@ -3696,7 +4126,9 @@
    "jp": "飛・角・香の{nl}ように遠くまで{nl}利く駒で王手を{nl}された時の王手の{nl}受け方として{nl}「合い駒」が{nl}あります。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 335,
+   "rows": 7
   },
   {
    "id": "tut_264_1b8404",
@@ -3710,7 +4142,9 @@
    "jp": "下画面では{nl}飛の王手を{nl}かけられましたが、{nl}持ち駒の香を{nl}打って合い駒{nl}すれば受かります。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 336,
+   "rows": 6
   },
   {
    "id": "tut_265_1b845c",
@@ -3724,7 +4158,9 @@
    "jp": "将棋の最終目的で{nl}ある「詰み」の{nl}イメージを身に{nl}つけてください。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 336,
+   "rows": 4
   },
   {
    "id": "tut_266_1b849c",
@@ -3738,7 +4174,9 @@
    "jp": "■反則について",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 337,
+   "rows": 1
   },
   {
    "id": "tut_267_1b84ac",
@@ -3752,7 +4190,9 @@
    "jp": "将棋には絶対に{nl}指してはいけない{nl}反則手があります。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 337,
+   "rows": 3
   },
   {
    "id": "tut_268_1b84e0",
@@ -3766,7 +4206,9 @@
    "jp": "【二歩（にふ）】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 338,
+   "rows": 1
   },
   {
    "id": "tut_269_1b84f4",
@@ -3780,7 +4222,9 @@
    "jp": "たての列には{nl}歩は１枚しか{nl}置けません。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 338,
+   "rows": 3
   },
   {
    "id": "tut_270_1b851c",
@@ -3794,7 +4238,9 @@
    "jp": "よって下画面の{nl}赤い場所には{nl}歩を打つことは{nl}できません。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 339,
+   "rows": 4
   },
   {
    "id": "tut_271_1b8554",
@@ -3808,7 +4254,9 @@
    "jp": "たての列に{nl}「と金」と歩が{nl}並ぶのは{nl}問題ありません。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 339,
+   "rows": 4
   },
   {
    "id": "tut_272_1b8588",
@@ -3822,7 +4270,9 @@
    "jp": "【行きどころの{nl}ない駒】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 340,
+   "rows": 2
   },
   {
    "id": "tut_273_1b85a0",
@@ -3836,7 +4286,9 @@
    "jp": "下画面の{nl}桂・香・歩は{nl}動けるマス目が{nl}ありません。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 340,
+   "rows": 4
   },
   {
    "id": "tut_274_1b85d4",
@@ -3850,7 +4302,9 @@
    "jp": "これを{nl}「行きどころの{nl}ない駒」といい{nl}反則になります。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 340,
+   "rows": 4
   },
   {
    "id": "tut_275_1b860c",
@@ -3864,7 +4318,9 @@
    "jp": "持ち駒の{nl}桂・香・歩を{nl}動けないマス目に{nl}打ったり、{nl}敵陣奥まで{nl}進んだのに{nl}成るのを忘れたり{nl}してはいけません。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 341,
+   "rows": 8
   },
   {
    "id": "tut_276_1b8678",
@@ -3878,7 +4334,9 @@
    "jp": "このような場合は{nl}行きどころのない{nl}駒ではありません。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 342,
+   "rows": 3
   },
   {
    "id": "tut_277_1b86b0",
@@ -3892,7 +4350,9 @@
    "jp": "飛を動かせば{nl}次に歩が{nl}動けるからです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 342,
+   "rows": 3
   },
   {
    "id": "tut_278_1b86d8",
@@ -3906,7 +4366,9 @@
    "jp": "【打ち歩詰め】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 343,
+   "rows": 1
   },
   {
    "id": "tut_279_1b86e8",
@@ -3920,7 +4382,9 @@
    "jp": "歩を打って{nl}詰ますのも{nl}反則です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 343,
+   "rows": 3
   },
   {
    "id": "tut_280_1b870c",
@@ -3934,7 +4398,9 @@
    "jp": "この形から{nl}歩を打って{nl}王手をかければ{nl}詰みですが、{nl}これは{nl}「打ち歩詰め」の{nl}反則です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 344,
+   "rows": 7
   },
   {
    "id": "tut_281_1b8764",
@@ -3948,7 +4414,9 @@
    "jp": "よく似た形ですが{nl}歩を突いて{nl}詰ますのは{nl}オーケーです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 345,
+   "rows": 4
   },
   {
    "id": "tut_282_1b879c",
@@ -3962,7 +4430,9 @@
    "jp": "「突き歩詰め」は{nl}問題ありません。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 345,
+   "rows": 2
   },
   {
    "id": "tut_283_1b87c0",
@@ -3976,7 +4446,9 @@
    "jp": "将棋のルールを{nl}破ったり、{nl}反則手を指すと{nl}負けになるので{nl}注意しましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 346,
+   "rows": 5
   },
   {
    "id": "tut_284_1b880c",
@@ -3990,7 +4462,9 @@
    "jp": "■持将棋と千日手",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 347,
+   "rows": 1
   },
   {
    "id": "tut_285_1b8820",
@@ -4004,7 +4478,9 @@
    "jp": "将棋には{nl}引き分けの{nl}ルールが{nl}２つあります。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 347,
+   "rows": 4
   },
   {
    "id": "tut_286_1b884c",
@@ -4018,7 +4494,9 @@
    "jp": "【千日手{nl}（せんにちて）】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 348,
+   "rows": 2
   },
   {
    "id": "tut_287_1b8868",
@@ -4032,7 +4510,9 @@
    "jp": "下画面から",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 349,
+   "rows": 1
   },
   {
    "id": "tut_288_1b8874",
@@ -4046,7 +4526,9 @@
    "jp": "△３一銀",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 349,
+   "rows": 1
   },
   {
    "id": "tut_289_1b8880",
@@ -4060,7 +4542,9 @@
    "jp": "▲３二銀成",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 349,
+   "rows": 1
   },
   {
    "id": "tut_290_1b888c",
@@ -4074,7 +4558,9 @@
    "jp": "△同銀",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 349,
+   "rows": 1
   },
   {
    "id": "tut_291_1b8894",
@@ -4088,7 +4574,9 @@
    "jp": "▲４三銀と{nl}進むと、{nl}元の局面と同じに{nl}なってしまいます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 349,
+   "rows": 4
   },
   {
    "id": "tut_292_1b88cc",
@@ -4102,7 +4590,9 @@
    "jp": "同一局面{nl}（どういつきょく{nl}めん）が{nl}４回現れると{nl}「千日手」になり、{nl}「先手後手を{nl}変えて指し直し」{nl}というルールに{nl}なっています。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 350,
+   "rows": 9
   },
   {
    "id": "tut_293_1b894c",
@@ -4116,7 +4606,9 @@
    "jp": "同一局面とは{nl}駒の配置と{nl}お互いの持ち駒が{nl}変わらない{nl}局面のことです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 351,
+   "rows": 5
   },
   {
    "id": "tut_294_1b8994",
@@ -4130,7 +4622,9 @@
    "jp": "【連続王手の{nl}千日手】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 352,
+   "rows": 2
   },
   {
    "id": "tut_295_1b89ac",
@@ -4144,7 +4638,9 @@
    "jp": "王手が連続する{nl}「千日手」は{nl}王手を{nl}かけている方が{nl}負けになります。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 352,
+   "rows": 5
   },
   {
    "id": "tut_296_1b89f0",
@@ -4158,7 +4654,9 @@
    "jp": "▲２二銀不成",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 353,
+   "rows": 1
   },
   {
    "id": "tut_297_1b8a00",
@@ -4172,7 +4670,9 @@
    "jp": "△２四玉",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 353,
+   "rows": 1
   },
   {
    "id": "tut_298_1b8a0c",
@@ -4186,7 +4686,9 @@
    "jp": "▲３三銀不成",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 353,
+   "rows": 1
   },
   {
    "id": "tut_299_1b8a1c",
@@ -4200,7 +4702,9 @@
    "jp": "△１三玉と進むと{nl}元の局面と{nl}同じです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 353,
+   "rows": 3
   },
   {
    "id": "tut_300_1b8a44",
@@ -4214,7 +4718,9 @@
    "jp": "「連続王手の{nl}千日手」は{nl}反則ですので、{nl}王手を{nl}かけている方が{nl}手を変えなくては{nl}いけません。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 354,
+   "rows": 7
   },
   {
    "id": "tut_301_1b8aa0",
@@ -4228,7 +4734,9 @@
    "jp": "【持将棋{nl}（じしょうぎ）】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 355,
+   "rows": 2
   },
   {
    "id": "tut_302_1b8abc",
@@ -4242,7 +4750,9 @@
    "jp": "玉が敵陣に入って{nl}決着がつかなく{nl}なることを{nl}「持将棋」と{nl}いいます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 355,
+   "rows": 5
   },
   {
    "id": "tut_303_1b8b00",
@@ -4256,7 +4766,9 @@
    "jp": "この場合、{nl}飛・角を５点、{nl}金・銀・桂・香・{nl}歩を１点と数え{nl}ポイントで{nl}争います。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 356,
+   "rows": 6
   },
   {
    "id": "tut_304_1b8b50",
@@ -4270,7 +4782,9 @@
    "jp": "プロのルールでは{nl}お互いが{nl}24点以上あれば{nl}持将棋が成立し、{nl}片方が{nl}足りなければ{nl}足りない側の{nl}負けとなります。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 357,
+   "rows": 8
   },
   {
    "id": "tut_305_1b8bbc",
@@ -4284,7 +4798,9 @@
    "jp": "持将棋と千日手は{nl}ひんぱんに{nl}起きるわけでは{nl}ありませんが、{nl}将棋の重要な{nl}ルールです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 358,
+   "rows": 6
   },
   {
    "id": "tut_306_1b8c10",
@@ -4298,7 +4814,9 @@
    "jp": "将棋のルールを{nl}ひととおり{nl}学んだところで、{nl}いよいよ実戦に{nl}必要な知識を{nl}覚えて{nl}いきましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 361,
+   "rows": 7
   },
   {
    "id": "tut_307_1b8c70",
@@ -4312,7 +4830,9 @@
    "jp": "■詰将棋",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 362,
+   "rows": 1
   },
   {
    "id": "tut_308_1b8c7c",
@@ -4326,7 +4846,9 @@
    "jp": "玉を詰ますのが{nl}将棋の目的です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 362,
+   "rows": 2
   },
   {
    "id": "tut_309_1b8c9c",
@@ -4340,7 +4862,9 @@
    "jp": "棋譜を使って{nl}詰みの形を{nl}覚えましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 362,
+   "rows": 3
   },
   {
    "id": "tut_310_1b8cc4",
@@ -4354,7 +4878,9 @@
    "jp": "【金の詰み】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 363,
+   "rows": 1
   },
   {
    "id": "tut_311_1b8cd4",
@@ -4368,7 +4894,9 @@
    "jp": "金は詰みに{nl}役立つ駒です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 363,
+   "rows": 2
   },
   {
    "id": "tut_312_1b8cf0",
@@ -4382,7 +4910,9 @@
    "jp": "１手で詰まして{nl}みましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 363,
+   "rows": 2
   },
   {
    "id": "tut_313_1b8d0c",
@@ -4396,7 +4926,9 @@
    "jp": "▲３二金打までの{nl}詰みです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 364,
+   "rows": 2
   },
   {
    "id": "tut_314_1b8d28",
@@ -4410,7 +4942,9 @@
    "jp": "金を打つところが{nl}４つあります。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 365,
+   "rows": 2
   },
   {
    "id": "tut_315_1b8d48",
@@ -4424,7 +4958,9 @@
    "jp": "どこから打つのが{nl}正解でしょうか？",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 365,
+   "rows": 2
   },
   {
    "id": "tut_316_1b8d6c",
@@ -4438,7 +4974,9 @@
    "jp": "▲１一金打の{nl}詰みです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 366,
+   "rows": 2
   },
   {
    "id": "tut_317_1b8d84",
@@ -4452,7 +4990,9 @@
    "jp": "【銀の詰み】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 367,
+   "rows": 1
   },
   {
    "id": "tut_318_1b8d94",
@@ -4466,7 +5006,9 @@
    "jp": "銀も金の次に{nl}詰みに{nl}役立つ駒です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 367,
+   "rows": 3
   },
   {
    "id": "tut_319_1b8db8",
@@ -4480,7 +5022,9 @@
    "jp": "詰みの基本を{nl}覚えましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 367,
+   "rows": 2
   },
   {
    "id": "tut_320_1b8dd4",
@@ -4494,7 +5038,9 @@
    "jp": "▲５二銀までの{nl}詰みです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 368,
+   "rows": 2
   },
   {
    "id": "tut_321_1b8df0",
@@ -4508,7 +5054,9 @@
    "jp": "銀は斜めに{nl}強い駒です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 369,
+   "rows": 2
   },
   {
    "id": "tut_322_1b8e08",
@@ -4522,7 +5070,9 @@
    "jp": "２つ打つところが{nl}あります。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 369,
+   "rows": 2
   },
   {
    "id": "tut_323_1b8e24",
@@ -4536,7 +5086,9 @@
    "jp": "▲２一銀打までの{nl}詰みです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 370,
+   "rows": 2
   },
   {
    "id": "tut_324_1b8e40",
@@ -4550,7 +5102,9 @@
    "jp": "２三から打つのは{nl}桂が利いています。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 370,
+   "rows": 2
   },
   {
    "id": "tut_325_1b8e64",
@@ -4564,7 +5118,9 @@
    "jp": "【飛の詰み】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 371,
+   "rows": 1
   },
   {
    "id": "tut_326_1b8e74",
@@ -4578,7 +5134,9 @@
    "jp": "飛は遠くまで{nl}利くのが強みです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 371,
+   "rows": 2
   },
   {
    "id": "tut_327_1b8e94",
@@ -4592,7 +5150,9 @@
    "jp": "１三に逃がさない{nl}ようにしましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 371,
+   "rows": 2
   },
   {
    "id": "tut_328_1b8eb8",
@@ -4606,7 +5166,9 @@
    "jp": "▲１一飛までの{nl}詰みです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 372,
+   "rows": 2
   },
   {
    "id": "tut_329_1b8ed4",
@@ -4620,7 +5182,9 @@
    "jp": "飛をどこから{nl}打ちますか？",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 373,
+   "rows": 2
   },
   {
    "id": "tut_330_1b8ef0",
@@ -4634,7 +5198,9 @@
    "jp": "▲３二飛までの{nl}詰みです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 374,
+   "rows": 2
   },
   {
    "id": "tut_331_1b8f0c",
@@ -4648,7 +5214,9 @@
    "jp": "▲４二飛では",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 375,
+   "rows": 1
   },
   {
    "id": "tut_332_1b8f1c",
@@ -4662,7 +5230,9 @@
    "jp": "△３三玉と{nl}逃げられて{nl}しまいます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 375,
+   "rows": 3
   },
   {
    "id": "tut_333_1b8f40",
@@ -4676,7 +5246,9 @@
    "jp": "【角の詰み】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 376,
+   "rows": 1
   },
   {
    "id": "tut_334_1b8f50",
@@ -4690,7 +5262,9 @@
    "jp": "大駒の力で{nl}つかまえましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 376,
+   "rows": 2
   },
   {
    "id": "tut_335_1b8f70",
@@ -4704,7 +5278,9 @@
    "jp": "▲３一角までの{nl}詰みです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 377,
+   "rows": 2
   },
   {
    "id": "tut_336_1b8f8c",
@@ -4718,7 +5294,9 @@
    "jp": "駒を成って{nl}詰ませましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 378,
+   "rows": 2
   },
   {
    "id": "tut_337_1b8fa8",
@@ -4732,7 +5310,9 @@
    "jp": "▲２二角成までの{nl}詰みです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 379,
+   "rows": 2
   },
   {
    "id": "tut_338_1b8fc4",
@@ -4746,7 +5326,9 @@
    "jp": "【香の詰み】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 380,
+   "rows": 1
   },
   {
    "id": "tut_339_1b8fd4",
@@ -4760,7 +5342,9 @@
    "jp": "香も大駒と同じく{nl}遠くまで利く{nl}駒です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 380,
+   "rows": 3
   },
   {
    "id": "tut_340_1b8ffc",
@@ -4774,7 +5358,9 @@
    "jp": "▲１四香までの{nl}詰みです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 381,
+   "rows": 2
   },
   {
    "id": "tut_341_1b9018",
@@ -4788,7 +5374,9 @@
    "jp": "【桂の詰み】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 382,
+   "rows": 1
   },
   {
    "id": "tut_342_1b9028",
@@ -4802,7 +5390,9 @@
    "jp": "桂は面白い動きを{nl}します。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 382,
+   "rows": 2
   },
   {
    "id": "tut_343_1b9044",
@@ -4816,7 +5406,9 @@
    "jp": "▲４三桂までの{nl}詰みです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 383,
+   "rows": 2
   },
   {
    "id": "tut_344_1b9060",
@@ -4830,7 +5422,9 @@
    "jp": "【歩の詰み】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 384,
+   "rows": 1
   },
   {
    "id": "tut_345_1b9070",
@@ -4844,7 +5438,9 @@
    "jp": "歩を打って{nl}詰ましては{nl}いけませんが、{nl}歩を突いての{nl}王手なら{nl}大丈夫です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 384,
+   "rows": 6
   },
   {
    "id": "tut_346_1b90b8",
@@ -4858,7 +5454,9 @@
    "jp": "▲１四歩までの{nl}詰みです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 385,
+   "rows": 2
   },
   {
    "id": "tut_347_1b90d4",
@@ -4872,7 +5470,9 @@
    "jp": "詰みのパターンは{nl}たくさんあります。{nl}パターンを{nl}いろいろ覚えれば{nl}大きな武器に{nl}なります。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 385,
+   "rows": 6
   },
   {
    "id": "tut_348_1b912c",
@@ -4886,7 +5486,9 @@
    "jp": "■駒の価値",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 386,
+   "rows": 1
   },
   {
    "id": "tut_349_1b9138",
@@ -4900,7 +5502,9 @@
    "jp": "８種類ある駒は{nl}価値が同じでは{nl}ありません。{nl}駒の価値を{nl}比べてみます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 386,
+   "rows": 5
   },
   {
    "id": "tut_350_1b9180",
@@ -4914,7 +5518,9 @@
    "jp": "【玉の価値は{nl}無限大】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 387,
+   "rows": 2
   },
   {
    "id": "tut_351_1b9198",
@@ -4928,7 +5534,9 @@
    "jp": "玉を詰まされると{nl}負けなので他の{nl}どんな駒よりも{nl}大事です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 387,
+   "rows": 4
   },
   {
    "id": "tut_352_1b91d4",
@@ -4942,7 +5550,9 @@
    "jp": "【玉以外の駒の{nl}価値】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 388,
+   "rows": 2
   },
   {
    "id": "tut_353_1b91ec",
@@ -4970,7 +5580,9 @@
    "jp": "玉以外の{nl}駒の価値は{nl}このように{nl}なっています。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 388,
+   "rows": 4
   },
   {
    "id": "tut_355_1b9224",
@@ -4984,7 +5596,9 @@
    "jp": "駒の価値は{nl}いつも同じとは{nl}限りませんので、{nl}めやすとして{nl}考えてください。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 389,
+   "rows": 5
   },
   {
    "id": "tut_356_1b9270",
@@ -5012,7 +5626,9 @@
    "jp": "成り駒を含めると{nl}このように{nl}なります。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 390,
+   "rows": 3
   },
   {
    "id": "tut_358_1b92a0",
@@ -5026,7 +5642,9 @@
    "jp": "成り駒は{nl}相手に取られても{nl}成ったままでは{nl}打てません。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 390,
+   "rows": 4
   },
   {
    "id": "tut_359_1b92d8",
@@ -5040,7 +5658,9 @@
    "jp": "金よりも、{nl}と金の方が{nl}価値が高いのは{nl}相手に{nl}取られたときに{nl}歩になるからです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 391,
+   "rows": 6
   },
   {
    "id": "tut_360_1b9328",
@@ -5054,7 +5674,9 @@
    "jp": "玉が一番大切で{nl}あることと、{nl}成り駒は{nl}取られたら{nl}元の駒に戻る。{nl}この２点は{nl}特に大事です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 392,
+   "rows": 7
   },
   {
    "id": "tut_361_1b9384",
@@ -5068,7 +5690,9 @@
    "jp": "■十枚落ち",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 393,
+   "rows": 1
   },
   {
    "id": "tut_362_1b9390",
@@ -5082,7 +5706,9 @@
    "jp": "いよいよ実戦で{nl}駒を動かして{nl}みましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 393,
+   "rows": 3
   },
   {
    "id": "tut_363_1b93bc",
@@ -5096,7 +5722,9 @@
    "jp": "ただ最初は練習で{nl}相手の玉と{nl}歩以外を抜いた{nl}十枚落ちから{nl}始めましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 394,
+   "rows": 5
   },
   {
    "id": "tut_364_1b9404",
@@ -5110,7 +5738,9 @@
    "jp": "駒を抜いた戦いを{nl}「駒落ち」と{nl}いいます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 394,
+   "rows": 3
   },
   {
    "id": "tut_365_1b9430",
@@ -5124,7 +5754,9 @@
    "jp": "駒を落とした方を{nl}上手（うわて）と{nl}いい、{nl}先に指します。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 395,
+   "rows": 4
   },
   {
    "id": "tut_366_1b9468",
@@ -5138,7 +5770,9 @@
    "jp": "駒を{nl}落とさない方は{nl}下手（したて）と{nl}いいます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 395,
+   "rows": 4
   },
   {
    "id": "tut_367_1b9498",
@@ -5152,7 +5786,9 @@
    "jp": "初手は△４二玉。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 396,
+   "rows": 1
   },
   {
    "id": "tut_368_1b94ac",
@@ -5166,7 +5802,9 @@
    "jp": "上手は{nl}先に指しますが{nl}符号は後手の{nl}ものを使います。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 396,
+   "rows": 4
   },
   {
    "id": "tut_369_1b94e0",
@@ -5180,7 +5818,9 @@
    "jp": "序盤は角と飛を{nl}大きく使うのが{nl}ポイントです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 397,
+   "rows": 3
   },
   {
    "id": "tut_370_1b9510",
@@ -5194,7 +5834,9 @@
    "jp": "駒が{nl}ぶつかりました。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 398,
+   "rows": 2
   },
   {
    "id": "tut_371_1b9528",
@@ -5208,7 +5850,9 @@
    "jp": "駒が{nl}交換になります。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 398,
+   "rows": 2
   },
   {
    "id": "tut_372_1b9540",
@@ -5222,7 +5866,9 @@
    "jp": "飛で{nl}王手をかけます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 398,
+   "rows": 2
   },
   {
    "id": "tut_373_1b9558",
@@ -5236,7 +5882,9 @@
    "jp": "歩を打って{nl}王手を防ぎます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 399,
+   "rows": 2
   },
   {
    "id": "tut_374_1b9574",
@@ -5250,7 +5898,9 @@
    "jp": "次の手は{nl}良い手です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 399,
+   "rows": 2
   },
   {
    "id": "tut_375_1b958c",
@@ -5264,7 +5914,9 @@
    "jp": "歩の前にいく{nl}▲３四飛が{nl}絶好です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 400,
+   "rows": 3
   },
   {
    "id": "tut_376_1b95b0",
@@ -5278,7 +5930,9 @@
    "jp": "もし歩で取ると",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 400,
+   "rows": 1
   },
   {
    "id": "tut_377_1b95c0",
@@ -5292,7 +5946,9 @@
    "jp": "角で玉を取られて{nl}しまうので{nl}いけません。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 401,
+   "rows": 3
   },
   {
    "id": "tut_378_1b95ec",
@@ -5306,7 +5962,9 @@
    "jp": "仕方なく玉を{nl}逃がしますが、",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 402,
+   "rows": 2
   },
   {
    "id": "tut_379_1b9608",
@@ -5320,7 +5978,9 @@
    "jp": "徐々に追い詰めて、{nl}詰ますことが{nl}できました。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 402,
+   "rows": 3
   },
   {
    "id": "tut_380_1b9638",
@@ -5334,7 +5994,9 @@
    "jp": "将棋の勝負が{nl}つくまでの流れを{nl}つかんでください。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 403,
+   "rows": 3
   },
   {
    "id": "tut_381_1b966c",
@@ -5348,7 +6010,9 @@
    "jp": "■駒の活用法",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 404,
+   "rows": 1
   },
   {
    "id": "tut_382_1b967c",
@@ -5356,13 +6020,15 @@
    "ptr": [
     "0x13b7e8"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "",
    "max": 0,
    "jp": "将棋の指し手はたくさんあり、{nl}どこをどう指したらよいか{nl}分からなくなります。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 405,
+   "rows": 3
   },
   {
    "id": "tut_383_1b96c8",
@@ -5370,13 +6036,15 @@
    "ptr": [
     "0x13b7ec"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "",
    "max": 0,
    "jp": "そんなとき役に立つ言葉が、{nl}「駒を得する」ことと{nl}「駒の働きをよくする」ことです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 405,
+   "rows": 3
   },
   {
    "id": "tut_384_1b971c",
@@ -5384,13 +6052,15 @@
    "ptr": [
     "0x13b7f0"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "駒を得する",
    "max": 0,
    "jp": "【駒を得する】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 406,
+   "rows": 1
   },
   {
    "id": "tut_385_1b972c",
@@ -5398,13 +6068,15 @@
    "ptr": [
     "0x13b7f4"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "",
    "max": 0,
    "jp": "駒をただで取ったり、価値の{nl}低い駒を価値の高い駒と交換する{nl}ことを「駒得（こまどく）」と{nl}いい、大きなプラスです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 406,
+   "rows": 4
   },
   {
    "id": "tut_386_1b979c",
@@ -5412,13 +6084,15 @@
    "ptr": [
     "0x13b7f8"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "",
    "max": 0,
    "jp": "駒得を目指すのは{nl}勝利への近道です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 406,
+   "rows": 2
   },
   {
    "id": "tut_387_1b97c0",
@@ -5426,13 +6100,15 @@
    "ptr": [
     "0x13b7fc"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "",
    "max": 0,
    "jp": "〔駒をただで取る〕",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 407,
+   "rows": 1
   },
   {
    "id": "tut_388_1b97d4",
@@ -5440,13 +6116,15 @@
    "ptr": [
     "0x13b800"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "",
    "max": 0,
    "jp": "駒をただで取れれば自分の戦力が{nl}増え、相手の戦力が減るので差が{nl}大きくなります。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 407,
+   "rows": 3
   },
   {
    "id": "tut_389_1b9824",
@@ -5454,13 +6132,15 @@
    "ptr": [
     "0x13b804"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "",
    "max": 0,
    "jp": "〔価値の高い駒と交換する〕",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 408,
+   "rows": 1
   },
   {
    "id": "tut_390_1b9840",
@@ -5468,13 +6148,15 @@
    "ptr": [
     "0x13b808"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "",
    "max": 0,
    "jp": "香で角を取り、取り返されました。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 408,
+   "rows": 1
   },
   {
    "id": "tut_391_1b9864",
@@ -5482,13 +6164,15 @@
    "ptr": [
     "0x13b80c"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "",
    "max": 0,
    "jp": "香と角の交換は角を取った方が{nl}得です。{nl}この場合も戦力の差が開きます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 408,
+   "rows": 3
   },
   {
    "id": "tut_392_1b98ac",
@@ -5496,13 +6180,15 @@
    "ptr": [
     "0x13b810"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "駒の働きをよくする",
    "max": 0,
    "jp": "【駒の働きをよくする】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 409,
+   "rows": 1
   },
   {
    "id": "tut_393_1b98c4",
@@ -5510,13 +6196,15 @@
    "ptr": [
     "0x13b814"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "",
    "max": 0,
    "jp": "駒の利きを増やして移動できる{nl}所を増やしたり、{nl}駒を近い場所に集めて戦力を{nl}集中させることも大事です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 409,
+   "rows": 4
   },
   {
    "id": "tut_394_1b9928",
@@ -5524,13 +6212,15 @@
    "ptr": [
     "0x13b818"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "",
    "max": 0,
    "jp": "〔大駒の利きを増やす〕",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 410,
+   "rows": 1
   },
   {
    "id": "tut_395_1b9940",
@@ -5538,13 +6228,15 @@
    "ptr": [
     "0x13b81c"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "",
    "max": 0,
    "jp": "角道を開けたり、{nl}飛の先の歩を伸ばしていくと{nl}大駒の利きが増えます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 410,
+   "rows": 3
   },
   {
    "id": "tut_396_1b9984",
@@ -5552,13 +6244,15 @@
    "ptr": [
     "0x13b820"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "",
    "max": 0,
    "jp": "〔駒を集中させる〕",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 411,
+   "rows": 1
   },
   {
    "id": "tut_397_1b9998",
@@ -5566,13 +6260,15 @@
    "ptr": [
     "0x13b824"
    ],
-   "box": "tutorial",
+   "box": "tutorial_wide",
    "speaker": "",
    "max": 0,
    "jp": "中央に駒を集中させました。{nl}相手も駒を集めていますが、{nl}数の多い先手が突破しました。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 411,
+   "rows": 3
   },
   {
    "id": "tut_398_1b99ec",
@@ -5586,7 +6282,9 @@
    "jp": "【玉を守る】",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 412,
+   "rows": 1
   },
   {
    "id": "tut_399_1b99fc",
@@ -5600,7 +6298,9 @@
    "jp": "玉の周りに{nl}守りの駒を{nl}集めることも{nl}大切です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 412,
+   "rows": 4
   },
   {
    "id": "tut_400_1b9a2c",
@@ -5614,7 +6314,9 @@
    "jp": "しっかり{nl}囲わないと{nl}すぐに負けて{nl}しまいます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 412,
+   "rows": 4
   },
   {
    "id": "tut_401_1b9a5c",
@@ -5628,7 +6330,9 @@
    "jp": "この囲いを矢倉{nl}（やぐら）囲いと{nl}いいます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 413,
+   "rows": 3
   },
   {
    "id": "tut_402_1b9a88",
@@ -5642,7 +6346,9 @@
    "jp": "美濃（みの）{nl}囲いです。{nl}横からの攻めに{nl}強い構えです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 414,
+   "rows": 4
   },
   {
    "id": "tut_403_1b9ac0",
@@ -5656,7 +6362,9 @@
    "jp": "穴熊囲いです。{nl}非常に守りが{nl}固い構えです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 415,
+   "rows": 3
   },
   {
    "id": "tut_404_1b9aec",
@@ -5670,7 +6378,9 @@
    "jp": "玉は金銀３枚で{nl}囲うのが基本です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 415,
+   "rows": 2
   },
   {
    "id": "tut_405_1b9b10",
@@ -5684,7 +6394,9 @@
    "jp": "駒得、駒の働き、{nl}玉の囲いは戦いを{nl}進めるうえでの{nl}大きな{nl}ポイントです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 416,
+   "rows": 5
   },
   {
    "id": "tut_406_1b9b58",
@@ -5698,7 +6410,9 @@
    "jp": "■六枚落ち",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 417,
+   "rows": 1
   },
   {
    "id": "tut_407_1b9b64",
@@ -5712,7 +6426,9 @@
    "jp": "六枚落ちは{nl}上手にも金と銀が{nl}あり、だいぶ{nl}手ごわくなります。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 417,
+   "rows": 4
   },
   {
    "id": "tut_408_1b9ba0",
@@ -5726,7 +6442,9 @@
    "jp": "駒をうまく使って{nl}攻略しましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 417,
+   "rows": 2
   },
   {
    "id": "tut_409_1b9bc4",
@@ -5740,7 +6458,9 @@
    "jp": "角道を開けるのは{nl}十枚落ちと{nl}同じです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 418,
+   "rows": 3
   },
   {
    "id": "tut_410_1b9bec",
@@ -5754,7 +6474,9 @@
    "jp": "十枚落ちと違って{nl}簡単に駒は{nl}成れません。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 419,
+   "rows": 3
   },
   {
    "id": "tut_411_1b9c18",
@@ -5768,7 +6490,9 @@
    "jp": "駒を集中させて{nl}敵陣突破を{nl}目指しましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 419,
+   "rows": 3
   },
   {
    "id": "tut_412_1b9c44",
@@ -5782,7 +6506,9 @@
    "jp": "１筋に狙いを{nl}つけます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 419,
+   "rows": 2
   },
   {
    "id": "tut_413_1b9c5c",
@@ -5796,7 +6522,9 @@
    "jp": "これで１筋の{nl}駒の利きは下手が{nl}上回りました。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 420,
+   "rows": 3
   },
   {
    "id": "tut_414_1b9c8c",
@@ -5810,7 +6538,9 @@
    "jp": "上手は１筋を{nl}受け流します。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 420,
+   "rows": 2
   },
   {
    "id": "tut_415_1b9ca8",
@@ -5824,7 +6554,9 @@
    "jp": "いよいよ飛が{nl}成りこみました。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 421,
+   "rows": 2
   },
   {
    "id": "tut_416_1b9cc8",
@@ -5838,7 +6570,9 @@
    "jp": "成り駒が増えて{nl}いけば段々と{nl}形勢が良くなって{nl}いきます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 421,
+   "rows": 4
   },
   {
    "id": "tut_417_1b9d00",
@@ -5852,7 +6586,9 @@
    "jp": "下手はさらに{nl}戦力を増やすため、{nl}と金を作ります。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 422,
+   "rows": 3
   },
   {
    "id": "tut_418_1b9d34",
@@ -5866,7 +6602,9 @@
    "jp": "上手も{nl}と金を作って{nl}攻めあいますが、{nl}下手の攻めの方が{nl}厳しいです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 423,
+   "rows": 5
   },
   {
    "id": "tut_419_1b9d78",
@@ -5880,7 +6618,9 @@
    "jp": "最後は頭金までの{nl}詰みです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 424,
+   "rows": 2
   },
   {
    "id": "tut_420_1b9d94",
@@ -5894,7 +6634,9 @@
    "jp": "六枚落ちで、{nl}実戦の感覚が段々{nl}わかってきたので{nl}はないでしょうか。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 424,
+   "rows": 4
   },
   {
    "id": "tut_421_1b9dd8",
@@ -5908,7 +6650,9 @@
    "jp": "■平手",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 425,
+   "rows": 1
   },
   {
    "id": "tut_422_1b9de0",
@@ -5922,7 +6666,9 @@
    "jp": "いよいよ最後に{nl}ハンデなしの対局、{nl}平手（ひらて）{nl}戦に挑戦して{nl}みましょう。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 425,
+   "rows": 5
   },
   {
    "id": "tut_423_1b9e2c",
@@ -5936,7 +6682,9 @@
    "jp": "角道を開け、{nl}飛先を伸ばすのは{nl}十枚落ちでも{nl}紹介した順です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 426,
+   "rows": 4
   },
   {
    "id": "tut_424_1b9e68",
@@ -5950,7 +6698,9 @@
    "jp": "歩が交換になり{nl}一段落です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 427,
+   "rows": 2
   },
   {
    "id": "tut_425_1b9e84",
@@ -5964,7 +6714,9 @@
    "jp": "角のアタマの{nl}２三は弱点です。{nl}ここを狙って{nl}いきます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 428,
+   "rows": 4
   },
   {
    "id": "tut_426_1b9ebc",
@@ -5978,7 +6730,9 @@
    "jp": "銀を攻めに{nl}使います。{nl}棒銀という{nl}戦法です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 429,
+   "rows": 4
   },
   {
    "id": "tut_427_1b9ee8",
@@ -5992,7 +6746,9 @@
    "jp": "飛を成りました。{nl}このように駒が{nl}成っていける{nl}ようになれば{nl}成功です。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 430,
+   "rows": 5
   },
   {
    "id": "tut_428_1b9f30",
@@ -6006,7 +6762,9 @@
    "jp": "この後は本格的に{nl}玉を追い詰めて{nl}いきます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 430,
+   "rows": 3
   },
   {
    "id": "tut_429_1b9f5c",
@@ -6020,7 +6778,9 @@
    "jp": "駒得を重ねて{nl}いきます。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 431,
+   "rows": 2
   },
   {
    "id": "tut_430_1b9f74",
@@ -6034,7 +6794,9 @@
    "jp": "王手が{nl}かかりました。{nl}いよいよ{nl}大詰めです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 432,
+   "rows": 4
   },
   {
    "id": "tut_431_1b9fa0",
@@ -6048,7 +6810,9 @@
    "jp": "まで、{nl}先手の勝ちです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 433,
+   "rows": 2
   },
   {
    "id": "tut_432_1b9fb8",
@@ -6062,7 +6826,9 @@
    "jp": "始めから{nl}終わりまでの{nl}流れがつかめたら{nl}オーケーです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 434,
+   "rows": 4
   },
   {
    "id": "tut_433_1b9ff0",
@@ -6076,7 +6842,9 @@
    "jp": "後は自分で{nl}指してみて、{nl}少しずつコツを{nl}覚えていって{nl}ください。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 435,
+   "rows": 5
   },
   {
    "id": "tut_434_1ba030",
@@ -6090,7 +6858,9 @@
    "jp": "これで入門講座は{nl}終わりです。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 436,
+   "rows": 2
   },
   {
    "id": "tut_435_1ba050",
@@ -6104,7 +6874,9 @@
    "jp": "あなたと{nl}戦える日を{nl}楽しみに{nl}しています。",
    "en": "",
    "status": "todo",
-   "notes": ""
+   "notes": "",
+   "page": 436,
+   "rows": 4
   }
  ]
 }

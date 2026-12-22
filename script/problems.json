@@ -24,7 +24,9 @@
    "jp": "相居飛車から矢倉模様に進展し、{nl}激しい戦いの末迎えた終盤戦。{nl}安岡信次の玉は、ほぼ受けがない{nl}状態だが、紫音の玉に王手が{nl}掛かっており大ピンチ！{nl}後手玉の位置に注目して{nl}このピンチを逃れてほしい。{nl}【△６九龍まで】{nl}ヒント＝角を生かす",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 0 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 0 (stride 0x30C)",
+   "page": "prob_00_s1_1d8a10",
+   "rows": 9
   },
   {
    "id": "prob_00_s2_1d8b50",
@@ -46,7 +48,9 @@
    "jp": "王手をどう受けるかだが{nl}平凡な受けでは負け。{nl}▲７九角が王手を{nl}掛けながら受ける好手。{nl}王手を受ければ▲３一角以下詰み。{nl}【他の手だと】{nl}▲７九歩や▲８八玉の受けは{nl}△７八金以下詰まされてしまう。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 0 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 0 (stride 0x30C)",
+   "page": "prob_00_s2_1d8b50",
+   "rows": 8
   },
   {
    "id": "prob_01_s1_1d8d1c",
@@ -68,7 +72,9 @@
    "jp": "あまり指さない矢倉の戦いだが、{nl}うまく進めて迎えた終盤戦。{nl}二階堂沙織の玉をあと一歩まで{nl}追い詰めているが、{nl}ぬるい攻めだと捕まらないし{nl}△２九飛成が間に合うと負け。{nl}さあどうする？{nl}【△４一香まで】{nl}ヒント＝駒を捨てる手",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 1 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 1 (stride 0x30C)",
+   "page": "prob_01_s1_1d8d1c",
+   "rows": 9
   },
   {
    "id": "prob_01_s2_1d8e5c",
@@ -90,7 +96,9 @@
    "jp": "金が利いているところに{nl}銀を捨てるのが寄せの好手。{nl}▲３一銀に△１二玉と逃げても{nl}▲３二金で必死。{nl}【他の手だと】{nl}平凡な▲３二金は△同玉▲３一銀{nl}△４三金で寄らない。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 1 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 1 (stride 0x30C)",
+   "page": "prob_01_s2_1d8e5c",
+   "rows": 7
   },
   {
    "id": "prob_02_s1_1d9028",
@@ -112,7 +120,9 @@
    "jp": "斉藤歩得意の四間飛車に対して、{nl}紫音が急戦を仕掛けて{nl}迎えた終盤戦。{nl}紫音の玉も非常に気持ちが悪いが{nl}まだ一手の余裕がある。{nl}相手の玉をしっかり捕まえて{nl}ほしい。{nl}【△９二玉まで】{nl}ヒント＝王手を掛けない",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 2 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 2 (stride 0x30C)",
+   "page": "prob_02_s1_1d9028",
+   "rows": 9
   },
   {
    "id": "prob_02_s2_1d9168",
@@ -134,7 +144,9 @@
    "jp": "王手したいのをこらえ、{nl}▲７二金が良い手。{nl}△９三銀の受けには▲８二角成と{nl}龍の利きを通すのがまた好手で{nl}詰みになる。{nl}【他の手だと】{nl}▲８二金は△９三玉から{nl}逃げられてしまう。{nl}▲６一飛成は△２九龍▲５九金{nl}△同龍▲同玉△４八銀以下詰み。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 2 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 2 (stride 0x30C)",
+   "page": "prob_02_s2_1d9168",
+   "rows": 10
   },
   {
    "id": "prob_03_s1_1d9334",
@@ -156,7 +168,9 @@
    "jp": "紫音の相掛かり志向を安岡信次が{nl}受けて立って迎えた終盤戦。{nl}先手の玉には一手の余裕があり、{nl}詰めろで迫りたい。{nl}ズバリ、角の利きを生かした{nl}一手で勝ちを決めてほしい。{nl}【△３一玉まで】{nl}ヒント＝桂をタダで渡す手",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 3 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 3 (stride 0x30C)",
+   "page": "prob_03_s1_1d9334",
+   "rows": 8
   },
   {
    "id": "prob_03_s2_1d9474",
@@ -178,7 +192,9 @@
    "jp": "玉を２二に逃さないために、{nl}タダのところへ打つ▲３四桂が{nl}決め手。△同歩は角道が通って{nl}▲４一金で詰み。{nl}△１三桂なら▲２二歩△同金{nl}▲４二桂成△２一玉▲３一銀で{nl}勝ち。{nl}【他の手では】{nl}▲１四桂は△５八馬▲７九玉{nl}△１四馬で失敗。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 3 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 3 (stride 0x30C)",
+   "page": "prob_03_s2_1d9474",
+   "rows": 10
   },
   {
    "id": "prob_04_s1_1d9640",
@@ -200,7 +216,9 @@
    "jp": "青山勇二の振り飛車に対し紫音は{nl}舟囲いから急戦で対抗。{nl}その後持久戦模様になり{nl}うまく指して優勢の局面。{nl}どうやっても勝ちに見えるが{nl}後手の馬に注意して寄せたい。{nl}【△３五歩まで】{nl}ヒント＝先に形を決めてしまう",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 4 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 4 (stride 0x30C)",
+   "page": "prob_04_s1_1d9640",
+   "rows": 8
   },
   {
    "id": "prob_04_s2_1d9780",
@@ -222,7 +240,9 @@
    "jp": "うっかり先に▲６一飛成（銀成）{nl}とすると△３四馬の王手で{nl}以下▲７七玉△６一馬で失敗。{nl}先に▲７一銀打と打ち、{nl}△９二玉に▲６一飛成なら{nl}問題なし。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 4 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 4 (stride 0x30C)",
+   "page": "prob_04_s2_1d9780",
+   "rows": 6
   },
   {
    "id": "prob_05_s1_1d994c",
@@ -244,7 +264,9 @@
    "jp": "相居飛車で紫音得意の力戦模様{nl}から乱戦になり迎えた終盤戦。{nl}本間素生の玉を受けなしに追い{nl}詰めているものの、この王手の{nl}対応を誤ると奈落の底へ。{nl}正しい合い駒は？{nl}【△７九飛まで】{nl}ヒント＝安い駒がよいとは{nl}限らない",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 5 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 5 (stride 0x30C)",
+   "page": "prob_05_s1_1d994c",
+   "rows": 9
   },
   {
    "id": "prob_05_s2_1d9a8c",
@@ -266,7 +288,9 @@
    "jp": "一番高い駒の角で受けるのが正解。{nl}【他の手だと】{nl}それ以外だと△同飛成▲同玉に{nl}８八から打たれて{nl}詰まされてしまう。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 5 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 5 (stride 0x30C)",
+   "page": "prob_05_s2_1d9a8c",
+   "rows": 5
   },
   {
    "id": "prob_06_s1_1d9c58",
@@ -288,7 +312,9 @@
    "jp": "羽仁悟の得意戦法三間飛車に{nl}紫音は急戦で応戦。{nl}さばき合ったが２三の金を{nl}遊び駒にさせて優勢の局面。{nl}ここで羽仁悟らしい意表の王手が{nl}飛んできた。対応を誤らなければ{nl}勝ちなのだが‥‥。{nl}【△８八金まで】{nl}ヒント＝必殺の両王手に注意！",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 6 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 6 (stride 0x30C)",
+   "page": "prob_06_s1_1d9c58",
+   "rows": 9
   },
   {
    "id": "prob_06_s2_1d9d98",
@@ -310,7 +336,9 @@
    "jp": "危険に近づくように見える{nl}▲６八玉が正解で上部に{nl}脱出できる。以下△６六馬や{nl}△３九馬は▲５八香。{nl}△５九馬なら▲５七玉で詰まない。{nl}【他の手だと】{nl}▲８八同玉は△６六馬の両王手で{nl}詰み。▲７七玉も△６五桂{nl}▲８八玉に△６六馬で詰まされる。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 6 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 6 (stride 0x30C)",
+   "page": "prob_06_s2_1d9d98",
+   "rows": 9
   },
   {
    "id": "prob_07_s1_1d9f64",
@@ -332,7 +360,9 @@
    "jp": "相掛かりから飛車を取り、{nl}打ち込み合う激しい展開に。{nl}紫音の玉に詰みはないが{nl}△８九歩成が来ると負け。{nl}一手勝ちを目指す好手を発見して{nl}二階堂沙織の玉を寄せ切って{nl}ほしい。{nl}【△３一玉まで】{nl}ヒント＝桂のうまい使い方",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 7 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 7 (stride 0x30C)",
+   "page": "prob_07_s1_1d9f64",
+   "rows": 9
   },
   {
    "id": "prob_07_s2_1da0a4",
@@ -354,7 +384,9 @@
    "jp": "▲４三桂が金を入手する狙いの{nl}好手。どちらの金で取っても{nl}▲同龍で必死。{nl}【他の手だと】{nl}▲４三歩は△３三金▲４二歩成{nl}△同玉▲６二龍△４三玉で失敗。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 7 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 7 (stride 0x30C)",
+   "page": "prob_07_s2_1da0a4",
+   "rows": 6
   },
   {
    "id": "prob_08_s1_1da270",
@@ -376,7 +408,9 @@
    "jp": "角換わりから久谷徹に上部から{nl}激しく攻め立てられ、紫音の玉は{nl}守りの駒がない状態に。{nl}ここでは△６六桂以下の詰めろが{nl}掛かっている。攻防の好手を{nl}発見して勝ちに導いてほしい。{nl}【△２二金まで】{nl}ヒント＝角を活用する手",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 8 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 8 (stride 0x30C)",
+   "page": "prob_08_s1_1da270",
+   "rows": 8
   },
   {
    "id": "prob_08_s2_1da3b0",
@@ -398,7 +432,9 @@
    "jp": "攻防の▲３三角成が好手。{nl}△同桂は▲２一銀△１一玉{nl}▲１二歩以下詰み。△６六桂も{nl}▲同馬△同馬▲２四桂以下詰み。{nl}【他の手だと】{nl}▲５二龍や▲２四歩は△６六桂{nl}▲７九玉に打ち歩詰めを避ける{nl}△８七桂▲同歩△７八歩以下{nl}詰まされてしまう。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 8 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 8 (stride 0x30C)",
+   "page": "prob_08_s2_1da3b0",
+   "rows": 9
   },
   {
    "id": "prob_09_s1_1da57c",
@@ -420,7 +456,9 @@
    "jp": "斉藤歩の中飛車に対し{nl}持久戦模様に進展。{nl}激しく攻め合う熱戦となった。{nl}紫音の玉は８八の位置から{nl}右翼まで追われてきた。{nl}後手玉には受けがないので{nl}この王手をしのぎ切れれば{nl}勝ちなのだが‥‥。{nl}【△３八龍まで】{nl}ヒント＝桂を渡さない受け方",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 9 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 9 (stride 0x30C)",
+   "page": "prob_09_s1_1da57c",
+   "rows": 10
   },
   {
    "id": "prob_09_s2_1da6bc",
@@ -442,7 +480,9 @@
    "jp": "▲３七桂が冷静な受け。{nl}△３五歩には▲２六玉△２八龍{nl}▲２七銀で詰まない。{nl}また△３五銀は▲同玉△３七龍{nl}▲３六銀△４三桂▲２四玉で{nl}詰まない。{nl}【他の手だと】{nl}▲２六玉は△３五龍以下、{nl}▲３七銀は△３五歩▲２六玉に{nl}△２九龍以下いずれも{nl}詰まされてしまう。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 9 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 9 (stride 0x30C)",
+   "page": "prob_09_s2_1da6bc",
+   "rows": 11
   },
   {
    "id": "prob_10_s1_1da888",
@@ -464,7 +504,9 @@
    "jp": "神園修の向かい飛車に対し{nl}急戦で応じ、２筋突破から{nl}紫音が優勢になった。{nl}しかし捨て身の神園の攻めで玉に{nl}迫られピンチ！{nl}▲６一とが回れば勝ちなので{nl}しっかり受ける局面。{nl}【△７七桂成まで】{nl}ヒント＝金を使う",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 10 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 10 (stride 0x30C)",
+   "page": "prob_10_s1_1da888",
+   "rows": 9
   },
   {
    "id": "prob_10_s2_1da9c8",
@@ -486,7 +528,9 @@
    "jp": "▲６九金が強い受けで、{nl}△７九銀には▲７八金で{nl}受け切れる。また△５九馬も{nl}▲６一と△７九歩成▲同金で勝ち。{nl}【他の手だと】{nl}▲３九飛は△７九銀で負け。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 10 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 10 (stride 0x30C)",
+   "page": "prob_10_s2_1da9c8",
+   "rows": 6
   },
   {
    "id": "prob_11_s1_1dab94",
@@ -508,7 +552,9 @@
    "jp": "二階堂得意の角換わりに{nl}紫音が応じ、難解な中盤をへて{nl}迎えた激しい寄せ合いの終盤戦。{nl}紫音の玉には△８八銀以下の{nl}詰めろが掛かっているが、{nl}勝ちを決める攻防の一手がある。{nl}【△７八金まで】{nl}ヒント＝角を活用する",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 11 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 11 (stride 0x30C)",
+   "page": "prob_11_s1_1dab94",
+   "rows": 8
   },
   {
    "id": "prob_11_s2_1dacd4",
@@ -530,7 +576,9 @@
    "jp": "▲３三角成が絶妙手。{nl}何で取っても詰みになり、{nl}△８八銀は▲同馬{nl}△同桂成に▲７一飛で勝ち。{nl}【他の手だと】{nl}▲３三桂不成は△同桂▲同角成に{nl}△８八銀▲同馬△８五桂以下{nl}詰まされる。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 11 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 11 (stride 0x30C)",
+   "page": "prob_11_s2_1dacd4",
+   "rows": 8
   },
   {
    "id": "prob_12_s1_1daea0",
@@ -552,7 +600,9 @@
    "jp": "羽仁悟の三間飛車に持久戦で応じ、{nl}右翼でのさばき合いから{nl}互いに玉に迫った終盤。{nl}後手玉は詰まず、紫音の玉には{nl}△７九銀成以下の詰めろが{nl}掛かっている。{nl}受け一方では勝てない局面。{nl}【△７二銀まで】{nl}ヒント＝玉を広くする",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 12 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 12 (stride 0x30C)",
+   "page": "prob_12_s1_1daea0",
+   "rows": 9
   },
   {
    "id": "prob_12_s2_1dafe0",
@@ -574,7 +624,9 @@
    "jp": "▲８五桂とすれば△７九銀成は{nl}▲９七玉で大丈夫で、後手玉は{nl}詰めろで勝ち。{nl}△７七銀不成も▲６八桂で{nl}受かっている。{nl}【他の手だと】{nl}▲４九金は△７九銀成▲５八金{nl}△８九銀以下詰まされる。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 12 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 12 (stride 0x30C)",
+   "page": "prob_12_s2_1dafe0",
+   "rows": 8
   },
   {
    "id": "prob_13_s1_1db1ac",
@@ -596,7 +648,9 @@
    "jp": "斉藤歩は四間飛車～石田流に{nl}組み上げ、紫音は舟囲いから{nl}持久戦調の駒組みに。{nl}うまくさばかれたものの、{nl}厳しく後手玉に迫った局面。{nl}ここで龍が逃げるようでは{nl}△５七とで負け。{nl}寄せの好手がある。{nl}【△８二同玉まで】{nl}ヒント＝うまい捨て駒",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 13 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 13 (stride 0x30C)",
+   "page": "prob_13_s1_1db1ac",
+   "rows": 10
   },
   {
    "id": "prob_13_s2_1db2ec",
@@ -618,7 +672,9 @@
    "jp": "金捨てが絶妙で取れば詰み、{nl}△９三玉と逃げても▲７二龍で{nl}必勝となる。{nl}【他の手だと】{nl}▲９三金は△同玉▲７二龍に{nl}△７九金以下詰まされる。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 13 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 13 (stride 0x30C)",
+   "page": "prob_13_s2_1db2ec",
+   "rows": 6
   },
   {
    "id": "prob_14_s1_1db4b8",
@@ -640,7 +696,9 @@
    "jp": "羽仁真名人に得意の空中戦法で{nl}果敢に挑んだ紫音。{nl}一気に終盤に突入し、名人が{nl}△４二歩と受けた局面。{nl}馬が逃げているようでは{nl}△６六歩で勝てない。{nl}豪快な決め手を放ってほしい。{nl}【△４二歩まで】{nl}ヒント＝金がもう１枚あれば‥‥",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 14 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 14 (stride 0x30C)",
+   "page": "prob_14_s1_1db4b8",
+   "rows": 9
   },
   {
    "id": "prob_14_s2_1db5f8",
@@ -662,7 +720,9 @@
    "jp": "飛車切りが一気に寄せる好手で{nl}勝ちになる。以下△同銀は{nl}▲４一金△同玉▲３二金以下の{nl}詰み。△４三歩も▲３一龍{nl}△５二玉▲４一角以下詰み。{nl}【他の手だと】{nl}▲４一金では△同玉▲６一馬に{nl}△６六銀以下詰まされる。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 14 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 14 (stride 0x30C)",
+   "page": "prob_14_s2_1db5f8",
+   "rows": 8
   },
   {
    "id": "prob_15_s1_1db7c4",
@@ -684,7 +744,9 @@
    "jp": "角換わり模様の戦型から形勢が{nl}二転三転する激しい攻防の末、{nl}迎えた終盤戦。{nl}紫音の玉には△８八馬以下の{nl}詰めろが掛かっている。{nl}この馬の攻撃力をかわしながら{nl}安岡信次の玉に迫ってほしい。{nl}【△１三同桂まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 15 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 15 (stride 0x30C)",
+   "page": "prob_15_s1_1db7c4",
+   "rows": 8
   },
   {
    "id": "prob_15_s2_1db904",
@@ -706,7 +768,9 @@
    "jp": "△８八馬以下の詰めろを防ぐ{nl}▲３二飛が詰めろ逃れの{nl}詰めろの好手。△２一金には{nl}▲２二飛成～▲２一角が好手順。{nl}△６八金は▲同玉△６七金打{nl}▲同銀△同金▲同玉△６九龍{nl}▲７六玉で詰まない。{nl}【他の手だと】{nl}▲２三銀成は△同馬▲２四桂{nl}△同馬▲同歩に△６八金以下{nl}詰まされてしまう。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 15 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 15 (stride 0x30C)",
+   "page": "prob_15_s2_1db904",
+   "rows": 11
   },
   {
    "id": "prob_16_s1_1dbad0",
@@ -728,7 +792,9 @@
    "jp": "相掛かりから持久戦に進展。{nl}飛角交換から二枚飛車で穴熊に{nl}入った二階堂沙織の玉に{nl}迫った局面。{nl}ここで飛車が逃げているようでは、{nl}詰みはないものの△８六歩{nl}▲８八玉△４七馬で紫音の負け。{nl}３手目の好手まで読んでほしい。{nl}【△２一同玉まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 16 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 16 (stride 0x30C)",
+   "page": "prob_16_s1_1dbad0",
+   "rows": 9
   },
   {
    "id": "prob_16_s2_1dbc10",
@@ -750,7 +816,9 @@
    "jp": "▲３三桂△１一玉に▲２二歩{nl}（▲２二香）が好手で△同玉に{nl}▲３一飛成以下きれいに詰む。{nl}以下△８四香には▲９六玉で{nl}大丈夫。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 16 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 16 (stride 0x30C)",
+   "page": "prob_16_s2_1dbc10",
+   "rows": 5
   },
   {
    "id": "prob_17_s1_1dbddc",
@@ -772,7 +840,9 @@
    "jp": "斉藤歩の中飛車に{nl}急戦を仕掛けた紫音。{nl}端攻めを絡めてうまく後手玉を{nl}追い詰めたが、先手の玉も{nl}詰めろを掛けられている。{nl}意表を突く攻防含みの一手で{nl}勝ちになる。{nl}【△５八同銀成まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 17 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 17 (stride 0x30C)",
+   "page": "prob_17_s1_1dbddc",
+   "rows": 8
   },
   {
    "id": "prob_17_s2_1dbf1c",
@@ -794,7 +864,9 @@
    "jp": "▲５三馬に△６一玉なら{nl}▲７三銀成が詰めろ逃れの{nl}詰めろで勝ち。以下△５二金なら{nl}▲６二金△同金左▲同馬△同金{nl}▲５三桂以下詰み。▲５三馬に{nl}△同玉は▲４二飛成以下詰み。{nl}【他の手では】{nl}▲２一馬は△６八馬▲８八玉{nl}△７八金以下詰み。{nl}▲８八玉は△８五桂で負け。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 17 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 17 (stride 0x30C)",
+   "page": "prob_17_s2_1dbf1c",
+   "rows": 10
   },
   {
    "id": "prob_18_s1_1dc0e8",
@@ -816,7 +888,9 @@
    "jp": "角換わり将棋で安岡信次の{nl}腰掛け銀に、紫音は棒銀。{nl}飛車を取り合って打ち込む{nl}展開から激しい寄せ合いに。{nl}紫音の玉は詰まないが駒を渡すと{nl}詰んでしまう。{nl}軽手で決めてほしい。{nl}【△３三同角まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 18 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 18 (stride 0x30C)",
+   "page": "prob_18_s1_1dc0e8",
+   "rows": 8
   },
   {
    "id": "prob_18_s2_1dc228",
@@ -838,7 +912,9 @@
    "jp": "▲２二歩が意表を突く寄せの好手。{nl}△同金なら▲４二金△同角{nl}▲同角成△２一玉▲４一龍以下{nl}詰み。△４二金にも▲２一歩成{nl}△同玉▲３三角成以下寄せ切れる。{nl}【他の手だと】{nl}▲３四桂では△２四歩で後手玉に{nl}詰みはなく負けになる。{nl}▲３三角成は△同金▲４二角{nl}△２二玉▲４一龍に△９七角以下{nl}詰まされる。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 18 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 18 (stride 0x30C)",
+   "page": "prob_18_s2_1dc228",
+   "rows": 11
   },
   {
    "id": "prob_19_s1_1dc3f4",
@@ -860,7 +936,9 @@
    "jp": "紫音がひそかに得意とする{nl}中飛車に対し青山勇二も飛車を{nl}振り、相振り飛車となった。{nl}紫音優勢で迎えたこの局面。{nl}△３九銀には▲１八玉で{nl}詰みはないが、金は渡せない。{nl}うまく寄せてほしい。{nl}【△６二同金まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 19 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 19 (stride 0x30C)",
+   "page": "prob_19_s1_1dc3f4",
+   "rows": 8
   },
   {
    "id": "prob_19_s2_1dc534",
@@ -882,7 +960,9 @@
    "jp": "この▲６三歩で後手はしびれる。{nl}△同金は▲７一金以下詰み。{nl}△７一銀は▲６二歩成△同銀{nl}▲６三金以下詰み。{nl}【他の手だと】{nl}▲６三金は△同金▲７一金{nl}△８二玉▲６三馬に△３九銀以下{nl}詰まされる。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 19 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 19 (stride 0x30C)",
+   "page": "prob_19_s2_1dc534",
+   "rows": 8
   },
   {
    "id": "prob_20_s1_1dc700",
@@ -904,7 +984,9 @@
    "jp": "本間素生の振り飛車に対して、{nl}紫音は持久戦模様で対抗した終盤。{nl}飛車を取り打ち込んだものの、{nl}紫音の玉は上下から迫られている{nl}状況。△９五歩や△８四桂の{nl}簡単な詰めろが掛かっている。{nl}攻防手を発見して勝ちにして{nl}ほしい。{nl}【△９三金まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 20 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 20 (stride 0x30C)",
+   "page": "prob_20_s1_1dc700",
+   "rows": 9
   },
   {
    "id": "prob_20_s2_1dc840",
@@ -926,7 +1008,9 @@
    "jp": "▲７三角が勝ちになる攻防の一手。{nl}△同金は▲７一龍以下詰み。{nl}△８二香は▲７二成桂△９五歩{nl}▲同角成で勝ち。{nl}【他の手だと】{nl}▲９五歩などでは△８四桂{nl}▲８五玉△６八金で負け。{nl}▲７二成桂は△９五歩～{nl}△８四金で詰まされる。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 20 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 20 (stride 0x30C)",
+   "page": "prob_20_s2_1dc840",
+   "rows": 9
   },
   {
    "id": "prob_21_s1_1dca0c",
@@ -948,7 +1032,9 @@
    "jp": "羽仁悟の三間飛車に低い陣形から{nl}急戦を仕掛けた紫音。{nl}うまくさばけて優勢になったが、{nl}羽仁悟らしい意表の勝負手の{nl}連発で先手玉は大ピンチ。{nl}攻防の手順を発見して勝ちを{nl}決めたい。{nl}【△７四同金まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 21 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 21 (stride 0x30C)",
+   "page": "prob_21_s1_1dca0c",
+   "rows": 8
   },
   {
    "id": "prob_21_s2_1dcb4c",
@@ -970,7 +1056,9 @@
    "jp": "▲８二角に△同玉なら▲８三金{nl}△７一玉▲７二歩△６一玉{nl}▲６三香以下手数は掛かるが{nl}即詰みとなる。△８四玉には{nl}▲９五金と玉を７五に{nl}追い詰めてから▲５五角成で勝ち。{nl}【他の手だと】{nl}▲６二角と追いかけるのは{nl}△６四玉から上に逃がしてしまう。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 21 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 21 (stride 0x30C)",
+   "page": "prob_21_s2_1dcb4c",
+   "rows": 9
   },
   {
    "id": "prob_22_s1_1dcd18",
@@ -992,7 +1080,9 @@
    "jp": "相掛かりから二階堂沙織の攻め、{nl}紫音の受けという展開で{nl}進んだ将棋。紫音の反撃がうまく{nl}決まって後手玉を追い詰めたが{nl}△７二銀の飛車取り。飛車か角を{nl}渡すと先手玉は詰んでしまう。{nl}寄せ切るためのうまい詰めろは？{nl}【△７二銀まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 22 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 22 (stride 0x30C)",
+   "page": "prob_22_s1_1dcd18",
+   "rows": 8
   },
   {
    "id": "prob_22_s2_1dce58",
@@ -1014,7 +1104,9 @@
    "jp": "▲５二飛と打てば△同金でも{nl}△６一銀でも即詰み。{nl}【他の手だと】{nl}▲６二飛打は△同馬▲４二馬{nl}△同玉▲６二飛成△３三玉で{nl}難しい局面になってしまう。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 22 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 22 (stride 0x30C)",
+   "page": "prob_22_s2_1dce58",
+   "rows": 6
   },
   {
    "id": "prob_23_s1_1dd024",
@@ -1036,7 +1128,9 @@
    "jp": "紫音得意の相掛かりを{nl}受けて立った久谷徹。{nl}兄弟子の貫禄で後手優勢で{nl}進んだが、紫音に逆転の{nl}チャンスが訪れた。{nl}△７七龍の詰めろを受けつつ{nl}攻める妙手を見つけてほしい。{nl}【△６六龍まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 23 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 23 (stride 0x30C)",
+   "page": "prob_23_s1_1dd024",
+   "rows": 8
   },
   {
    "id": "prob_23_s2_1dd164",
@@ -1058,7 +1152,9 @@
    "jp": "▲３三角が攻防の好手で{nl}△同桂には▲５一飛△４二玉に{nl}▲３二桂成の好手があって詰み。{nl}△５二玉には▲４一角以下詰み。{nl}△６九龍にも▲同玉△５八と{nl}▲同玉△６八金▲４八玉で勝ち。{nl}【他の手だと】{nl}▲５一飛は△４二玉、{nl}▲４二歩は△同銀で勝てない。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 23 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 23 (stride 0x30C)",
+   "page": "prob_23_s2_1dd164",
+   "rows": 9
   },
   {
    "id": "prob_24_s1_1dd330",
@@ -1080,7 +1176,9 @@
    "jp": "斉藤歩の中飛車に{nl}紫音の採った作戦は棒銀。{nl}攻め切れず、駒組みを再度整えて{nl}大決戦となった。優劣不明のまま{nl}終盤となったが、ここでは紫音に{nl}勝ちがある。{nl}先手の玉は受けなしなので{nl}即詰みに討ち取るしかないが‥‥。{nl}３手目が好手。{nl}【△８七銀まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 24 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 24 (stride 0x30C)",
+   "page": "prob_24_s1_1dd330",
+   "rows": 10
   },
   {
    "id": "prob_24_s2_1dd470",
@@ -1102,7 +1200,9 @@
    "jp": "▲９五香が決め手。△８三玉なら{nl}▲８二金が軽手で△同玉{nl}▲８三歩～▲６一角以下詰み。{nl}△８五玉には▲９四角が絶妙手で{nl}きれいに詰み。{nl}【他の手だと】{nl}▲９六香では△８五玉で{nl}打ち歩詰めになってしまう。{nl}▲８六桂は△８五玉で負け。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 24 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 24 (stride 0x30C)",
+   "page": "prob_24_s2_1dd470",
+   "rows": 9
   },
   {
    "id": "prob_25_s1_1dd63c",
@@ -1124,7 +1224,9 @@
    "jp": "神園の四間飛車にオーソドックス{nl}な急戦で挑んだ紫音。神園の{nl}ベテランらしい玉頭をからめた{nl}攻めに苦戦の紫音だったが{nl}ここでは逆転に成功している。{nl}戦力は少なく見えるが{nl}うまく攻め駒を連動させて{nl}勝ちを決める手順がある。{nl}【△４七歩成まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 25 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 25 (stride 0x30C)",
+   "page": "prob_25_s1_1dd63c",
+   "rows": 9
   },
   {
    "id": "prob_25_s2_1dd77c",
@@ -1146,7 +1248,9 @@
    "jp": "▲６二龍が意表の好手。△５八と{nl}なら▲８一角△同玉▲６一龍以下{nl}詰みがある。{nl}△６二同金にも▲７一角{nl}△８一飛に▲９四歩で勝ち。{nl}【他の手だと】{nl}▲５二龍には△７一金とされて{nl}後続手がない。▲９四歩は△同歩{nl}で、以下▲６二龍には△９三玉で、{nl}▲８二角には△８四歩で失敗。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 25 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 25 (stride 0x30C)",
+   "page": "prob_25_s2_1dd77c",
+   "rows": 10
   },
   {
    "id": "prob_26_s1_1dd948",
@@ -1168,7 +1272,9 @@
    "jp": "紫音が横歩取りから超急戦を{nl}仕掛けた将棋。紫音の玉は{nl}まだ詰めろではないが、{nl}△４八とが来ると負け。{nl}急所の一手で二階堂沙織の玉を{nl}寄せることができる。{nl}【△５二同金まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 26 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 26 (stride 0x30C)",
+   "page": "prob_26_s1_1dd948",
+   "rows": 7
   },
   {
    "id": "prob_26_s2_1dda88",
@@ -1190,7 +1296,9 @@
    "jp": "▲６四桂が寄せの好手で{nl}△同歩なら▲同飛△６三歩{nl}▲６一金△７二玉{nl}▲５二馬で勝ち。{nl}△６一銀には▲８二飛成が{nl}△同銀に▲７二金以下の詰みを{nl}見た妙手で寄り筋となる。{nl}【他の手だと】{nl}▲５五桂は詰めろにならず、{nl}▲５二同馬は△同玉で後続がない。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 26 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 26 (stride 0x30C)",
+   "page": "prob_26_s2_1dda88",
+   "rows": 10
   },
   {
    "id": "prob_27_s1_1ddc54",
@@ -1212,7 +1320,9 @@
    "jp": "羽仁悟の三間飛車に紫音は急戦。{nl}玉側の端歩も省略しての速攻が{nl}決まって優勢だったが、{nl}羽仁悟らしい勝負手の連続で差が{nl}縮まった。局面はクライマックス。{nl}勝ちへの道は攻防手か、{nl}それとも即詰み狙いか？{nl}【△７六玉まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 27 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 27 (stride 0x30C)",
+   "page": "prob_27_s1_1ddc54",
+   "rows": 8
   },
   {
    "id": "prob_27_s2_1ddd94",
@@ -1234,7 +1344,9 @@
    "jp": "▲８五銀が好手筋で８三の龍を{nl}活用して即詰みに討ち取れる。{nl}△同歩なら▲同龍△同玉{nl}▲７五金以下、△８七玉にも{nl}▲９六銀△８八玉▲９八金以下{nl}手数は長いが詰み。{nl}【他の手だと】{nl}▲７七銀は△同玉に{nl}▲６八金が利かない。{nl}▲６五銀も△８七玉で負け。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 27 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 27 (stride 0x30C)",
+   "page": "prob_27_s2_1ddd94",
+   "rows": 10
   },
   {
    "id": "prob_28_s1_1ddf60",
@@ -1256,7 +1368,9 @@
    "jp": "斉藤歩の四間飛車に紫音は{nl}左美濃から持久戦の作戦。{nl}盤面の中央から左側での大乱戦の{nl}跡がうかがえるこの局面。{nl}平凡に勝てればよいのだが{nl}トン死の筋がある‥‥。{nl}後手の望みを断ち切る{nl}決め手とは？{nl}【△５九桂成まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 28 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 28 (stride 0x30C)",
+   "page": "prob_28_s1_1ddf60",
+   "rows": 9
   },
   {
    "id": "prob_28_s2_1de0a0",
@@ -1278,7 +1392,9 @@
    "jp": "桂を跳ねさせない狙いの{nl}▲９三飛がトン死筋を避ける好手。{nl}これで△４七馬には▲６七玉{nl}△５六銀▲７六玉で、{nl}△８四桂がない。{nl}【他の手では】{nl}▲９三歩成は△４七馬以下{nl}前述の順でトン死。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 28 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 28 (stride 0x30C)",
+   "page": "prob_28_s2_1de0a0",
+   "rows": 8
   },
   {
    "id": "prob_29_s1_1de26c",
@@ -1300,7 +1416,9 @@
    "jp": "得意の相掛かりで羽仁真名人に{nl}挑んだ紫音。低い陣形からの{nl}急戦が功を奏し、名人の玉を{nl}追い詰めた。△５一金に対し{nl}龍を逃げているようでは{nl}△６八とで負け。大駒３枚の{nl}連携で寄せ切る妙手とは？{nl}【△５一金まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 29 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 29 (stride 0x30C)",
+   "page": "prob_29_s1_1de26c",
+   "rows": 8
   },
   {
    "id": "prob_29_s2_1de3ac",
@@ -1322,7 +1440,9 @@
    "jp": "龍を逃げていては△６八とが{nl}厳しく負け。▲４三馬とすれば{nl}どう受けても寄り。{nl}△６一金には▲４二金以下詰み。{nl}△５二銀には▲４二金△同銀{nl}▲３二馬右まで。{nl}【他の手だと】{nl}▲２二金は△６一金▲３一金{nl}△５二玉で詰まない。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 29 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 29 (stride 0x30C)",
+   "page": "prob_29_s2_1de3ac",
+   "rows": 9
   },
   {
    "id": "prob_30_s1_1de578",
@@ -1344,7 +1464,9 @@
    "jp": "斉藤歩が四間飛車、紫音が{nl}左美濃から銀冠に構えた一戦。{nl}囲いをバラバラにされ苦しい{nl}将棋だったがチャンスが訪れた。{nl}ここで龍を逃げているようでは{nl}△５一香で攻めが切れて負け。{nl}勝ちになる決め手は？{nl}【△５二金左まで】{nl}ヒント＝一見重い金打ち",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 30 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 30 (stride 0x30C)",
+   "page": "prob_30_s1_1de578",
+   "rows": 9
   },
   {
    "id": "prob_30_s2_1de6b8",
@@ -1366,7 +1488,9 @@
    "jp": "▲７二金打が後手玉を{nl}受けなしにする好手。{nl}△同金なら▲８一金△９二玉{nl}▲９一金△８二玉{nl}▲８一龍まで詰み。{nl}△９二玉には▲８一金寄が{nl}詰めろの好手で△５一金には{nl}▲８二金引△同銀▲８一銀まで。{nl}【他の手では】{nl}▲７二銀は△５一金に▲９二金{nl}△同玉で失敗。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 30 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 30 (stride 0x30C)",
+   "page": "prob_30_s2_1de6b8",
+   "rows": 11
   },
   {
    "id": "prob_31_s1_1de884",
@@ -1388,7 +1512,9 @@
    "jp": "斉藤歩の四間飛車に紫音が急戦を{nl}仕掛けた将棋。{nl}右翼を攻めて駒得したが、{nl}玉頭を攻められ難しくなった。{nl}ここで勝ちを決める受けの手を{nl}見つけてほしい。{nl}【△６七香まで】{nl}ヒント＝最善の合い駒",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 31 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 31 (stride 0x30C)",
+   "page": "prob_31_s1_1de884",
+   "rows": 8
   },
   {
    "id": "prob_31_s2_1de9c4",
@@ -1410,7 +1536,9 @@
    "jp": "▲６八角がトン死負けを防ぐ好手。{nl}△６八同香成▲同銀に△１四角の{nl}王手飛車なら▲２五香△２三角に{nl}▲６三と以下詰み。{nl}【他の手だと】{nl}▲６八桂は△同香成▲同銀{nl}△７八銀▲５九玉△４七桂まで{nl}詰まされる。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 31 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 31 (stride 0x30C)",
+   "page": "prob_31_s2_1de9c4",
+   "rows": 8
   },
   {
    "id": "prob_32_s1_1deb90",
@@ -1432,7 +1560,9 @@
    "jp": "紫音が珍しく相振り飛車志向で{nl}中飛車へ。斉藤歩は四間穴熊。{nl}うまくさばけて優勢を築いたが、{nl}最後をきっちり決めないと{nl}逆転する。{nl}絶妙な決め手を見つけてほしい。{nl}【△８三金まで】{nl}ヒント＝焦点に捨てる",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 32 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 32 (stride 0x30C)",
+   "page": "prob_32_s1_1deb90",
+   "rows": 8
   },
   {
    "id": "prob_32_s2_1decd0",
@@ -1454,7 +1584,9 @@
    "jp": "角、金、桂の焦点に▲７三桂が{nl}絶妙の決め手。△同桂は{nl}▲８一金～▲８二金以下詰みで{nl}何で取っても詰んでしまう。{nl}△２七飛成は▲同銀で詰まない。{nl}【他の手だと】{nl}▲７三歩は△９二金とされて{nl}寄せ切れない。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 32 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 32 (stride 0x30C)",
+   "page": "prob_32_s2_1decd0",
+   "rows": 8
   },
   {
    "id": "prob_33_s1_1dee9c",
@@ -1476,7 +1608,9 @@
    "jp": "斉藤歩は得意の四間飛車。紫音は{nl}玉を中央で囲った力戦模様で応戦。{nl}玉の薄さをつかれて苦戦が{nl}続いたがチャンスが訪れた。{nl}一見負けの局面だが、{nl}逆転する妙手で勝ちになる。{nl}【△４二香まで】{nl}ヒント＝逆王手",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 33 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 33 (stride 0x30C)",
+   "page": "prob_33_s1_1dee9c",
+   "rows": 8
   },
   {
    "id": "prob_33_s2_1defdc",
@@ -1498,7 +1632,9 @@
    "jp": "２八角の利きを通す▲４五桂が{nl}王手となり勝ち切れる。{nl}△７三銀と受けても▲同角成{nl}△同桂▲７一角△同玉▲６一と{nl}以下詰み。{nl}【他の手だと】{nl}▲４五歩は△３六銀成▲同玉{nl}△３五銀▲４七玉△５五桂まで{nl}詰まされる。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 33 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 33 (stride 0x30C)",
+   "page": "prob_33_s2_1defdc",
+   "rows": 9
   },
   {
    "id": "prob_34_s1_1df1a8",
@@ -1520,7 +1656,9 @@
    "jp": "紫音には珍しい矢倉での戦い。{nl}中盤をうまく指して二階堂沙織の{nl}玉に必死が掛かっている。しかし、{nl}勝利の条件はこの王手の対応を{nl}誤らないことだ。{nl}【△７八銀成まで】{nl}ヒント＝一見危険な手が正解",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 34 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 34 (stride 0x30C)",
+   "page": "prob_34_s1_1df1a8",
+   "rows": 7
   },
   {
    "id": "prob_34_s2_1df2e8",
@@ -1542,7 +1680,9 @@
    "jp": "後手玉はほぼ受けなしなだけに{nl}この王手に正確に応じれば勝ち。{nl}▲７八同玉が龍に近づくものの、{nl}唯一の受け。△６九角なら{nl}▲８八玉で以下△８七角成なら{nl}▲同玉△８九龍▲８八歩、途中{nl}△４八龍なら▲７八桂で大丈夫。{nl}【他の手では】{nl}▲７八同銀は△７九角▲９八玉{nl}△９七歩以下詰み。▲９七玉は{nl}△７九角以下詰み。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 34 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 34 (stride 0x30C)",
+   "page": "prob_34_s2_1df2e8",
+   "rows": 11
   },
   {
    "id": "prob_35_s1_1df4b4",
@@ -1564,7 +1704,9 @@
    "jp": "角換わり模様から紫音が変化して{nl}力戦風に進んで迎えた局面。{nl}先手玉は△７八香成からの詰めろ。{nl}香の利きをさえぎりつつ攻める{nl}妙手を発見すれば勝ちになる。{nl}【△３二同金まで】{nl}ヒント＝角の意表の動き",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 35 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 35 (stride 0x30C)",
+   "page": "prob_35_s1_1df4b4",
+   "rows": 7
   },
   {
    "id": "prob_35_s2_1df5f4",
@@ -1586,7 +1728,9 @@
    "jp": "７一に香があり先手玉には{nl}詰めろが掛かっている。{nl}▲７四角成が攻防の好手。{nl}△同香や△５三飛には{nl}▲４一金で詰み。{nl}【他の手だと】{nl}▲２三歩成は△７八香成▲同玉{nl}△７七銀打以下詰まされる。{nl}▲７九金は△５八歩成や△９九金{nl}▲同玉△７九銀成で負け。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 35 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 35 (stride 0x30C)",
+   "page": "prob_35_s2_1df5f4",
+   "rows": 10
   },
   {
    "id": "prob_36_s1_1df7c0",
@@ -1608,7 +1752,9 @@
    "jp": "角換わり将棋で大乱戦の末{nl}迎えた終盤戦。{nl}紫音の玉は△８八桂成以下の{nl}詰めろ。困ったようだが、{nl}二階堂沙織の玉を攻めつつ守る{nl}好手があって勝ちが決まる。{nl}【△７六桂まで】{nl}ヒント＝角の打ち場所",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 36 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 36 (stride 0x30C)",
+   "page": "prob_36_s1_1df7c0",
+   "rows": 8
   },
   {
    "id": "prob_36_s2_1df900",
@@ -1630,7 +1776,9 @@
    "jp": "先手玉は詰めろ。▲６九角が{nl}攻防手で先手の勝ちになる。{nl}△８八桂成は▲同金△同金▲同玉{nl}△７七金に▲８九玉で６九の角が{nl}７八の地点を守っていて勝ち。{nl}【他の手だと】{nl}▲７八歩は△６八桂成▲同金{nl}△同成銀で先手負け。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 36 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 36 (stride 0x30C)",
+   "page": "prob_36_s2_1df900",
+   "rows": 8
   },
   {
    "id": "prob_37_s1_1dfacc",
@@ -1652,7 +1800,9 @@
    "jp": "この将棋、実は角換わりで{nl}スタートしている。二階堂沙織の{nl}猛攻をしのいで紫音の玉は{nl}１筋まで逃れてきた。{nl}△１五歩は詰めろだが、{nl}我慢のかいあってチャンスが{nl}めぐってきた。スピードアップの{nl}一手で勝ちが決まる。{nl}【△１五歩まで】{nl}ヒント＝銀の捨て駒",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 37 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 37 (stride 0x30C)",
+   "page": "prob_37_s1_1dfacc",
+   "rows": 10
   },
   {
    "id": "prob_37_s2_1dfc0c",
@@ -1674,7 +1824,9 @@
    "jp": "△１五歩は詰めろ。{nl}後手玉を１筋に追い香の利きを{nl}なくして詰めろを消す狙いの{nl}▲３一銀が正着。△１二玉なら{nl}▲４二飛成△１七金▲同玉で勝ち。{nl}△３一同金は▲４二龍以下詰み。{nl}【他の手だと】{nl}▲２八馬は△３八成銀で負け。{nl}▲１三銀は△同桂▲４二龍に{nl}△２七金以下詰まされる。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 37 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 37 (stride 0x30C)",
+   "page": "prob_37_s2_1dfc0c",
+   "rows": 10
   },
   {
    "id": "prob_38_s1_1dfdd8",
@@ -1696,7 +1848,9 @@
    "jp": "羽仁真名人に{nl}角換わりで挑んだ一戦。{nl}大駒をさばき合い激しい{nl}攻め合いとなったが、ここでは{nl}紫音の勝ちになっている。{nl}先手玉には一手の余裕があるが{nl}角、銀は渡せない。後手玉を{nl}がんじがらめにする妙手とは？{nl}【△４三銀まで】{nl}ヒント＝歩頭に打つ",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 38 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 38 (stride 0x30C)",
+   "page": "prob_38_s1_1dfdd8",
+   "rows": 10
   },
   {
    "id": "prob_38_s2_1dff18",
@@ -1718,7 +1872,9 @@
    "jp": "ふんわりと▲３四桂のしばりが{nl}決定打。△６四馬なら{nl}▲２一銀不成～▲２二金。{nl}△２四歩は▲２一銀不成△２三玉{nl}▲４三角成で勝ち。{nl}【他の手だと】{nl}▲２一銀不成は△４二玉{nl}▲６二歩成に△５四銀で敗勢。{nl}▲４一金も△５四銀で負け。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 38 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 38 (stride 0x30C)",
+   "page": "prob_38_s2_1dff18",
+   "rows": 9
   },
   {
    "id": "prob_39_s1_1e00e4",
@@ -1740,7 +1896,9 @@
    "jp": "羽仁真名人に、矢倉で戦いを{nl}挑んだ紫音。{nl}中央から右で駒がぶつかったが、{nl}うまく食いついて後手玉を{nl}追い詰めている。{nl}ここは△７七馬が来る前にうまい{nl}詰めろを掛ければ勝ちになる。{nl}【△２二玉まで】{nl}ヒント＝ぼんやりと銀を使う{nl}",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 39 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 39 (stride 0x30C)",
+   "page": "prob_39_s1_1e00e4",
+   "rows": 9
   },
   {
    "id": "prob_39_s2_1e0224",
@@ -1762,7 +1920,9 @@
    "jp": "▲２一銀不成と入れば{nl}意外なことに後手玉は受けなしに{nl}なっている。{nl}△７七馬は▲３二銀左成{nl}△１三玉に▲１二金まで。{nl}【他の手だと】{nl}▲１二金は△３三玉▲２三銀成{nl}△同銀▲１五飛成に△５四金と{nl}されるとつかまらない。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 39 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 39 (stride 0x30C)",
+   "page": "prob_39_s2_1e0224",
+   "rows": 9
   },
   {
    "id": "prob_40_s1_1e03f0",
@@ -1784,7 +1944,9 @@
    "jp": "相居飛車で紫音は力戦形の駒組み、{nl}羽仁真名人は、矢倉に囲った{nl}持久戦から進展した将棋。{nl}大駒交換から互いに打ち込み合い{nl}終盤を迎えたが、ここでまずい{nl}攻めだと負けになる。{nl}必殺の決め手を見つけてほしい。{nl}【△２二玉まで】{nl}ヒント＝玉の腹に‥‥",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 40 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 40 (stride 0x30C)",
+   "page": "prob_40_s1_1e03f0",
+   "rows": 9
   },
   {
    "id": "prob_40_s2_1e0530",
@@ -1806,7 +1968,9 @@
    "jp": "▲３二角と玉の腹から角で{nl}きれいに必死となる。{nl}△同玉や△１二銀は▲３一龍まで。{nl}△同銀は▲３一龍以下詰み。{nl}【他の手だと】{nl}▲３一龍は△１二玉▲３二角に{nl}△２二金で受けられてしまう。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 40 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 40 (stride 0x30C)",
+   "page": "prob_40_s2_1e0530",
+   "rows": 7
   },
   {
    "id": "prob_41_s1_1e06fc",
@@ -1828,7 +1992,9 @@
    "jp": "角換わりから羽仁真名人、紫音{nl}共に陣形を固め、中央から戦いが{nl}始まった一戦。{nl}一手違いで終盤になだれ込み、{nl}ここでは先手玉に△６八龍以下の{nl}詰めろが掛かっている。絶妙な{nl}攻防手を発見して勝利を決めたい。{nl}【△１二玉まで】{nl}ヒント＝角をどこへ打つ？",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 41 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 41 (stride 0x30C)",
+   "page": "prob_41_s1_1e06fc",
+   "rows": 9
   },
   {
    "id": "prob_41_s2_1e083c",
@@ -1850,7 +2016,9 @@
    "jp": "▲１三角が攻防手。{nl}取れば詰みだし△６八龍には{nl}▲同角成で大丈夫。{nl}【他の手だと】{nl}▲１三銀は△同玉▲２二角{nl}△１二玉▲１一角成△同玉{nl}▲１三香△１二銀打で失敗する。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 41 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 41 (stride 0x30C)",
+   "page": "prob_41_s2_1e083c",
+   "rows": 7
   },
   {
    "id": "prob_42_s1_1e0a08",
@@ -1872,7 +2040,9 @@
    "jp": "角換わり将棋から持久戦となり{nl}迎えた終盤戦。{nl}紫音の玉は詰まないが{nl}△８七飛～△７七飛成で{nl}必死が掛かってしまう。{nl}一手の余裕を生かし{nl}久谷徹の玉に必死を掛けてほしい。{nl}【△１一玉まで】{nl}ヒント＝桂の活用",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 42 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 42 (stride 0x30C)",
+   "page": "prob_42_s1_1e0a08",
+   "rows": 9
   },
   {
    "id": "prob_42_s2_1e0b48",
@@ -1894,7 +2064,9 @@
    "jp": "▲３三桂不成で必死。{nl}△６一（２三）飛なら▲２一桂成{nl}△同飛▲同金△同玉▲２三香{nl}以下詰み。{nl}【他の手だと】{nl}▲１三歩は△２五歩▲１四香{nl}△８五桂▲同歩△８七飛{nl}▲９八玉に△８六桂以下{nl}詰まされる。{nl}また、▲３三桂成は△４二飛で{nl}銀を取られて詰まされてしまう。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 42 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 42 (stride 0x30C)",
+   "page": "prob_42_s2_1e0b48",
+   "rows": 11
   },
   {
    "id": "prob_43_s1_1e0d14",
@@ -1916,7 +2088,9 @@
    "jp": "角換わり将棋から久谷徹の玉頭に{nl}圧力を掛けて優勢で迎えた終盤。{nl}紫音の玉に詰みはないが{nl}寄せを誤ると逆転する。{nl}後手玉を受けなしに追い込む{nl}決め手を見つけてほしい。{nl}【△４一金まで】{nl}ヒント＝うまい桂使い",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 43 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 43 (stride 0x30C)",
+   "page": "prob_43_s1_1e0d14",
+   "rows": 8
   },
   {
    "id": "prob_43_s2_1e0e54",
@@ -1938,7 +2112,9 @@
    "jp": "▲２三桂が３一と１一の{nl}両方からの詰めろを見た決め手。{nl}△１四歩と受けても{nl}▲２五桂△１三香▲１一角{nl}△１二玉▲４一龍で必死。{nl}【他の手だと】{nl}▲２三歩成では攻め切れないし{nl}▲４一龍では△８九飛が残って{nl}負け。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 43 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 43 (stride 0x30C)",
+   "page": "prob_43_s2_1e0e54",
+   "rows": 9
   },
   {
    "id": "prob_44_s1_1e1020",
@@ -1960,7 +2136,9 @@
    "jp": "序盤の角交換から変則的な{nl}相居飛車になった。{nl}久谷徹の玉頭を攻めて追い詰めた{nl}ものの、ここで誤ると玉を{nl}逃がしてしまう。{nl}絶妙の一手で{nl}後手玉に必死が掛かる。{nl}【△３四銀まで】{nl}ヒント＝持ち駒の銀を活用{nl}",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 44 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 44 (stride 0x30C)",
+   "page": "prob_44_s1_1e1020",
+   "rows": 9
   },
   {
    "id": "prob_44_s2_1e1160",
@@ -1982,7 +2160,9 @@
    "jp": "▲２五銀の一手で{nl}必死が掛かっている。{nl}△２三銀は▲２四金以下詰み、{nl}△同金は▲１四金まで。{nl}△同銀は▲１二銀成以下の詰み。{nl}【他の手だと】{nl}▲３五銀や▲３四同銀成は{nl}取られて詰まず、銀を渡したので{nl}△８六桂からの詰みが生じ{nl}負けとなる。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 44 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 44 (stride 0x30C)",
+   "page": "prob_44_s2_1e1160",
+   "rows": 10
   },
   {
    "id": "prob_45_s1_1e132c",
@@ -2004,7 +2184,9 @@
    "jp": "久谷徹と紫音の対戦では珍しく{nl}相掛かり模様で進んだ一戦。{nl}２、３筋からの攻めを逆用し{nl}優位に立ったが、ここで{nl}決めないと△６七金で負けになる。{nl}勝ちを決める軽妙な一手が{nl}あるのだが‥‥。{nl}【△１一玉まで】{nl}ヒント＝成り捨てる手",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 45 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 45 (stride 0x30C)",
+   "page": "prob_45_s1_1e132c",
+   "rows": 9
   },
   {
    "id": "prob_45_s2_1e146c",
@@ -2026,7 +2208,9 @@
    "jp": "ポンと銀を成り捨てて{nl}勝ちが決まる。{nl}△同金には▲３一飛成△２一桂{nl}▲３三角成△２二銀▲２四香の{nl}好手順がある。{nl}【他の手だと】{nl}▲２三飛成では△２二桂{nl}▲３三角成△同香▲同龍に、{nl}△８九角▲８八玉△７八角成で{nl}▲同玉は△７九金以下、{nl}▲同銀は△７九龍以下詰み。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 45 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 45 (stride 0x30C)",
+   "page": "prob_45_s2_1e146c",
+   "rows": 11
   },
   {
    "id": "prob_46_s1_1e1638",
@@ -2048,7 +2232,9 @@
    "jp": "相居飛車から変則的な力戦の{nl}将棋になった。玉を固めた紫音は{nl}安岡陣を一気に攻め立て勝勢を{nl}築いた。{nl}しかしここで決めないと{nl}△６八とで負けになる。{nl}軽い決め手を放ってほしい。{nl}【△１二玉まで】{nl}ヒント＝歩をどこに打つ？",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 46 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 46 (stride 0x30C)",
+   "page": "prob_46_s1_1e1638",
+   "rows": 9
   },
   {
    "id": "prob_46_s2_1e1778",
@@ -2070,7 +2256,9 @@
    "jp": "小技を利かす▲２三歩で{nl}勝ちになる。{nl}△同歩は▲３一角だし、{nl}△２一金も▲２二歩成△同金{nl}▲３一角で勝ち。{nl}【他の手だと】{nl}▲３一角や▲１三角では{nl}△２一金で寄せ切れない。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 46 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 46 (stride 0x30C)",
+   "page": "prob_46_s2_1e1778",
+   "rows": 8
   },
   {
    "id": "prob_47_s1_1e1944",
@@ -2092,7 +2280,9 @@
    "jp": "相居飛車だが変則的な駒組みで{nl}進んだ一局。安岡信次は矢倉から{nl}穴熊に組み換えたが、紫音が{nl}玉頭をうまく攻略して優勢の局面。{nl}１手の余裕を生かして後手玉を{nl}寄せ切ってほしい。{nl}【△３三同金まで】{nl}ヒント＝急所に捨て駒",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 47 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 47 (stride 0x30C)",
+   "page": "prob_47_s1_1e1944",
+   "rows": 8
   },
   {
    "id": "prob_47_s2_1e1a84",
@@ -2114,7 +2304,9 @@
    "jp": "▲３二銀が決め手。△同歩なら{nl}▲３一金で受けなし。{nl}以下△７九銀は{nl}▲９七玉△８八銀打▲９八玉{nl}△９七歩▲同桂△８九銀不成{nl}▲同玉△８八銀成▲同玉で勝ち。{nl}△同金なら▲２一角成で詰み。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 47 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 47 (stride 0x30C)",
+   "page": "prob_47_s2_1e1a84",
+   "rows": 7
   },
   {
    "id": "prob_48_s1_1e1c50",
@@ -2136,7 +2328,9 @@
    "jp": "紫音は中飛車、安岡信次は舟囲い{nl}で進み持久戦模様で進んだ将棋。{nl}先手の玉は詰めろでないが{nl}うまく寄せないと後手玉を{nl}捕まえそこなう。{nl}包むように寄せる一手は？{nl}【△１二同銀まで】{nl}ヒント＝桂のうまい使い方",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 48 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 48 (stride 0x30C)",
+   "page": "prob_48_s1_1e1c50",
+   "rows": 8
   },
   {
    "id": "prob_48_s2_1e1d90",
@@ -2158,7 +2352,9 @@
    "jp": "▲２四桂が急所の玉頭に{nl}目をつけた決め手で{nl}受けがなくなっている。{nl}△２三銀引は▲２一金打以下詰み。{nl}【他の手だと】{nl}▲２三桂は△同銀引▲同金△同銀{nl}▲１三香△２二玉で負け。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 48 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 48 (stride 0x30C)",
+   "page": "prob_48_s2_1e1d90",
+   "rows": 7
   },
   {
    "id": "prob_49_s1_1e1f5c",
@@ -2180,7 +2376,9 @@
    "jp": "相掛かりで安岡信次に端を破られ、{nl}紫音の玉は詰みこそないものの{nl}右翼への逃げ道もない一見苦しい{nl}局面。{nl}攻め駒不足に見えるが軽手一発で{nl}勝ちが決まる。{nl}【△４二同金まで】{nl}ヒント＝軽い一手",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 49 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 49 (stride 0x30C)",
+   "page": "prob_49_s1_1e1f5c",
+   "rows": 8
   },
   {
    "id": "prob_49_s2_1e209c",
@@ -2202,7 +2400,9 @@
    "jp": "▲４三歩が{nl}手持ちの金を生かす一打で、{nl}△５三金なら▲４二金だし、{nl}△同金は▲３一金まで。{nl}【他の手だと】{nl}▲６五桂は△５三金▲同桂成に{nl}△９七角で詰まされる。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 49 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 49 (stride 0x30C)",
+   "page": "prob_49_s2_1e209c",
+   "rows": 7
   },
   {
    "id": "prob_50_s1_1e2268",
@@ -2224,7 +2424,9 @@
    "jp": "羽仁悟の三間飛車に果敢に{nl}急戦を仕掛けた紫音。{nl}うまくさばかれたが端攻めを{nl}からめて形勢を持ち直した。{nl}ここでは先手玉大ピンチに{nl}見えるが、羽仁悟のお株を奪う{nl}意表の一手で勝勢となる。{nl}【△５八飛成まで】{nl}ヒント＝玉のコビンを開ける",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 50 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 50 (stride 0x30C)",
+   "page": "prob_50_s1_1e2268",
+   "rows": 9
   },
   {
    "id": "prob_50_s2_1e23a8",
@@ -2246,7 +2448,9 @@
    "jp": "▲７四桂の跳ね出しが{nl}後手玉のコビンを開ける好手で{nl}△同歩に▲５五角と攻防に打ち{nl}先手の勝ちになる。{nl}【他の手だと】{nl}▲９三角や▲７一角では詰まず{nl}先手の負け。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 50 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 50 (stride 0x30C)",
+   "page": "prob_50_s2_1e23a8",
+   "rows": 7
   },
   {
    "id": "prob_51_s1_1e2574",
@@ -2268,7 +2472,9 @@
    "jp": "羽仁悟の三間飛車に意表を突いて{nl}中飛車で対抗した紫音。{nl}さすがの悟も動揺したか、{nl}紫音が優勢に戦いを進めた。{nl}しかし差が縮まった終盤戦。{nl}ここで思い切った一手があり{nl}後手玉は寄りになる。{nl}【△９二玉まで】{nl}ヒント＝大駒をズバリ",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 51 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 51 (stride 0x30C)",
+   "page": "prob_51_s1_1e2574",
+   "rows": 9
   },
   {
    "id": "prob_51_s2_1e26b4",
@@ -2290,7 +2496,9 @@
    "jp": "▲７一龍の踏み込みが{nl}後手玉の詰みを読み切った決め手。{nl}対して△６八龍なら▲同銀{nl}△２八歩成▲同玉で以下△２七香{nl}や△３九角打に▲１八玉で勝ち。{nl}△７一同金には▲８二金以下詰み。{nl}【他の手だと】{nl}▲７二銀成は△同銀で、{nl}▲５二龍は△７三桂でいずれも{nl}後手玉に詰みはなく負けになる。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 51 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 51 (stride 0x30C)",
+   "page": "prob_51_s2_1e26b4",
+   "rows": 10
   },
   {
    "id": "prob_52_s1_1e2880",
@@ -2312,7 +2520,9 @@
    "jp": "羽仁悟は得意の三間飛車から{nl}石田流へ。紫音としては{nl}非常に珍しい四間飛車に振り、{nl}相振り飛車となった。{nl}駒損して苦しい戦いだったが、{nl}ここでは食いつきが成功して{nl}先手の勝ちになっている。玉を{nl}追いかけず上部から圧力を掛ける{nl}好手がある。３手目が決め手。{nl}【△７三同桂まで】{nl}ヒント＝上からふんわりと",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 52 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 52 (stride 0x30C)",
+   "page": "prob_52_s1_1e2880",
+   "rows": 11
   },
   {
    "id": "prob_52_s2_1e29c0",
@@ -2334,7 +2544,9 @@
    "jp": "▲８四銀が上部脱出を許さない{nl}冷静な決め手。{nl}△８二金なら▲７四歩が{nl}▲８二馬からの詰めろで{nl}勝ちになる。△８三金には{nl}▲８一馬捨てが決め手。{nl}【他の手では】{nl}▲７二馬は△８二金で負け。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 52 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 52 (stride 0x30C)",
+   "page": "prob_52_s2_1e29c0",
+   "rows": 8
   },
   {
    "id": "prob_53_s1_1e2b8c",
@@ -2356,7 +2568,9 @@
    "jp": "三間飛車の使い手羽仁悟が{nl}まさかの居飛車。紫音の動揺を{nl}誘う作戦か？{nl}しかし相居飛車なら紫音の土俵。{nl}落ち着いて指し進めここでは勝勢。{nl}しかし攻めを誤ると逆転する。{nl}盤上の駒をうまく使ってほしい。{nl}【△３二銀まで】{nl}ヒント＝銀を生かす",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 53 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 53 (stride 0x30C)",
+   "page": "prob_53_s1_1e2b8c",
+   "rows": 9
   },
   {
    "id": "prob_53_s2_1e2ccc",
@@ -2378,7 +2592,9 @@
    "jp": "△８六歩が来る前に銀を活用する{nl}▲２四銀が好手。△７九角なら{nl}▲１三角成、△２三金打には{nl}▲３三銀不成で先手勝ち。{nl}△２二歩には▲同角成以下詰み。{nl}【他の手だと】{nl}▲３四歩は△５五角、▲１四銀は{nl}△７九角と、いずれも攻防手を{nl}出されて負けになる。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 53 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 53 (stride 0x30C)",
+   "page": "prob_53_s2_1e2ccc",
+   "rows": 9
   },
   {
    "id": "prob_54_s1_1e2e98",
@@ -2400,7 +2616,9 @@
    "jp": "大豪神園の四間飛車に{nl}オーソドックスな急戦で挑んだ{nl}紫音。紫音優勢で進んだが、{nl}巧みな神園のさばきで{nl}一手違いの終盤を迎えた。{nl}△７八香の詰めろがあるうえに、{nl}馬を取られても負け。{nl}となれば詰ます以外ないが‥‥。{nl}【△８七香成まで】{nl}ヒント＝桂を使う",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 54 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 54 (stride 0x30C)",
+   "page": "prob_54_s1_1e2e98",
+   "rows": 10
   },
   {
    "id": "prob_54_s2_1e2fd8",
@@ -2422,7 +2640,9 @@
    "jp": "詰ますしかないが、先に{nl}▲７四桂と捨てるのがポイント。{nl}△同金に▲７一銀で△同金なら{nl}▲同飛成△同玉▲５三馬以下詰み。{nl}【他の手だと】{nl}先に▲７一銀だと△同玉▲５三馬{nl}△６二歩で失敗する。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 54 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 54 (stride 0x30C)",
+   "page": "prob_54_s2_1e2fd8",
+   "rows": 7
   },
   {
    "id": "prob_55_s1_1e31a4",
@@ -2444,7 +2664,9 @@
    "jp": "神園の四間飛車対紫音の銀冠。{nl}駒組み途中で仕掛けられ苦戦に{nl}陥ったが、うまく盛り返して{nl}迎えた終盤戦。{nl}一見後手玉に迫る手段が{nl}ないようだが、必殺の一手で{nl}勝ちが決まる。{nl}【△７三金寄まで】{nl}ヒント＝敵の打ちたい所へ打つ",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 55 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 55 (stride 0x30C)",
+   "page": "prob_55_s1_1e31a4",
+   "rows": 9
   },
   {
    "id": "prob_55_s2_1e32e4",
@@ -2466,7 +2688,9 @@
    "jp": "▲８三銀で勝ちになる。△同金寄{nl}は▲９一飛で必死。△同玉には{nl}▲９一飛△６三金寄▲同と△同金{nl}に▲９二飛成△７三玉▲８二馬{nl}△６二玉▲６四馬△７二桂{nl}▲５四桂△同金▲６三香以下詰み。{nl}【他の手だと】{nl}単に▲９一飛では△８三銀と{nl}受けられ▲９二馬△同銀{nl}▲８一銀と攻めても△８三銀で{nl}千日手模様になり勝てない。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 55 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 55 (stride 0x30C)",
+   "page": "prob_55_s2_1e32e4",
+   "rows": 11
   },
   {
    "id": "prob_56_s1_1e34b0",
@@ -2488,7 +2712,9 @@
    "jp": "相振り飛車で神園を迎え撃った{nl}紫音。紫音の中飛車対神園の{nl}向かい飛車で攻め合う将棋に。{nl}先手玉は受けなしで後手玉を{nl}即詰みに討ち取るしかない局面。{nl}目の覚めるような強手を{nl}決めてほしい。{nl}【△８一同玉まで】{nl}ヒント＝飛車を豪快に‥‥",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 56 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 56 (stride 0x30C)",
+   "page": "prob_56_s1_1e34b0",
+   "rows": 9
   },
   {
    "id": "prob_56_s2_1e35f0",
@@ -2510,7 +2736,9 @@
    "jp": "先手玉に受けはなく後手玉を{nl}即詰みに討ち取るしかない。{nl}龍の横利きを通す▲８三飛成が{nl}強手。{nl}△９一玉なら▲８二角や▲９二龍{nl}以下詰み。{nl}【他の手だと】{nl}▲９二角や▲７一金は△９一玉と{nl}逃げられて詰まない。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 56 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 56 (stride 0x30C)",
+   "page": "prob_56_s2_1e35f0",
+   "rows": 9
   },
   {
    "id": "prob_57_s1_1e37bc",
@@ -2532,7 +2760,9 @@
    "jp": "振り飛車党の神園が意表を突いて{nl}途中から居飛車に変化してきた。{nl}紫音は落ち着いて対応し、難解な{nl}まま終盤に突入。{nl}ここで軽妙な一手を発見すれば{nl}勝ちになるのだが‥‥。{nl}【△３二金まで】{nl}ヒント＝玉を下段に落とす",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 57 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 57 (stride 0x30C)",
+   "page": "prob_57_s1_1e37bc",
+   "rows": 8
   },
   {
    "id": "prob_57_s2_1e38fc",
@@ -2554,7 +2784,9 @@
    "jp": "▲２一桂成に△１三玉と逃げても{nl}▲１四歩△同玉▲２五金△１三玉{nl}▲１四歩～▲３二馬で勝ち。{nl}△２一同玉には▲３三歩で{nl}攻め切れる。{nl}【他の手だと】{nl}▲２一金は△１三玉▲３二馬に{nl}△２六馬で攻め切れない。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 57 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 57 (stride 0x30C)",
+   "page": "prob_57_s2_1e38fc",
+   "rows": 8
   },
   {
    "id": "prob_58_s1_1e3ac8",
@@ -2576,7 +2808,9 @@
    "jp": "斉藤歩と紫音の対局で一番多い{nl}四間飛車対急戦の一局。{nl}飛車交換から攻め合う展開{nl}だったが、終盤になり後手が{nl}△１三角と遊んでいた角を{nl}働かせた局面。ここをしのげば{nl}勝ちだが、平凡な受けでは{nl}詰まされる。気づきにくいが、{nl}先手の遊んでいる角を活用する{nl}好手順がある。{nl}【△１三角まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 58 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 58 (stride 0x30C)",
+   "page": "prob_58_s1_1e3ac8",
+   "rows": 11
   },
   {
    "id": "prob_58_s2_1e3c08",
@@ -2598,7 +2832,9 @@
    "jp": "１四の角を受けに使う狙いの{nl}▲３五歩が妙手。△４八龍なら{nl}▲５八銀△７二金に▲７一銀不成{nl}以下詰み。△３五同角には{nl}▲４六歩△同角で角の利きが通り、{nl}自玉の詰みを逃れている。{nl}【他の手だと】{nl}▲３五銀は△同角以下詰み、{nl}▲７七玉は△７八金▲同玉{nl}△６九龍以下詰まされる。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 58 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 58 (stride 0x30C)",
+   "page": "prob_58_s2_1e3c08",
+   "rows": 10
   },
   {
    "id": "prob_59_s1_1e3dd4",
@@ -2620,7 +2856,9 @@
    "jp": "斉藤歩の中飛車に中央から逆に{nl}盛り上がる作戦で対抗した紫音。{nl}大きくさばき合ったが紫音が{nl}後手玉に先に迫っている。{nl}ここでは端を攻めたいが、{nl}まずい攻めだと逆用されて負けに{nl}なる。持ち駒を使う好手は？{nl}【△６九銀不成まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 59 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 59 (stride 0x30C)",
+   "page": "prob_59_s1_1e3dd4",
+   "rows": 8
   },
   {
    "id": "prob_59_s2_1e3f14",
@@ -2642,7 +2880,9 @@
    "jp": "▲９五桂が正しい端の攻め方。{nl}△同歩は▲９一龍～▲９四香で{nl}詰み。△７八銀成なら▲９七玉{nl}△８六金▲同歩△８七飛▲同玉{nl}△８六歩▲７八玉△８七歩成{nl}▲６九玉△６八歩▲５九玉で{nl}先手勝勢。【他の手だと】{nl}▲９五歩は△７八飛▲９七玉{nl}△９六香▲同玉△７六飛成{nl}▲８六桂△８七龍▲同玉{nl}△８六歩以下詰み。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 59 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 59 (stride 0x30C)",
+   "page": "prob_59_s2_1e3f14",
+   "rows": 11
   },
   {
    "id": "prob_60_s1_1e40e0",
@@ -2664,7 +2904,9 @@
    "jp": "斉藤歩の四間飛車に紫音は{nl}左美濃を採用。{nl}速攻を受け苦戦で迎えた終盤。{nl}ここでは先手が負けに見えるが{nl}攻防の妙手があって勝ちになる。{nl}【△６一同金まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 60 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 60 (stride 0x30C)",
+   "page": "prob_60_s1_1e40e0",
+   "rows": 6
   },
   {
    "id": "prob_60_s2_1e4220",
@@ -2686,7 +2928,9 @@
    "jp": "攻防に利かす▲６四角が{nl}起死回生の妙手で勝ち切れる。{nl}△同歩は▲７二角成△同金{nl}▲６二金△同金▲８二金△６一玉{nl}▲７二銀△５一玉▲６二龍以下{nl}詰み。△７三桂には▲５三角成{nl}△８二玉▲８一金以下の詰み。{nl}【他の手だと】{nl}▲８七歩は△７九龍▲８九角打に{nl}△同銀不成～△７七銀成で{nl}受けなしとなる。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 60 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 60 (stride 0x30C)",
+   "page": "prob_60_s2_1e4220",
+   "rows": 11
   },
   {
    "id": "prob_61_s1_1e43ec",
@@ -2708,7 +2952,9 @@
    "jp": "斉藤歩の四間飛車に紫音は{nl}舟囲いから玉側の端歩も手抜き{nl}して速攻を仕掛けた。{nl}飛車を封じ込まれたうえに{nl}後手飛車に成り込まれ苦戦だが、{nl}食いつきに成功した。平凡に玉を{nl}追っては負けだが、左右挟撃{nl}狙いの必殺の一手がある。{nl}【△７一玉まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 61 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 61 (stride 0x30C)",
+   "page": "prob_61_s1_1e43ec",
+   "rows": 9
   },
   {
    "id": "prob_61_s2_1e452c",
@@ -2730,7 +2976,9 @@
    "jp": "退路封鎖の▲９三銀が決め手。{nl}△同香は▲６二金打△８二玉{nl}▲７二角成△９一玉▲８二銀以下{nl}詰み。{nl}【他の手だと】▲６二金打は{nl}△８二玉▲７二角成△９三玉{nl}▲８三銀△８四玉▲８二銀成に{nl}△６六角▲９八玉△６八とで{nl}先手敗勢。▲９二角成は△同香{nl}▲９一銀に△７九角▲９八玉{nl}△９七角引成以下詰み。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 61 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 61 (stride 0x30C)",
+   "page": "prob_61_s2_1e452c",
+   "rows": 11
   },
   {
    "id": "prob_62_s1_1e46f8",
@@ -2752,7 +3000,9 @@
    "jp": "相掛かりの将棋から攻め合う{nl}展開になった一戦。{nl}二階堂沙織の飛車を封じ込め{nl}優勢に指し進めたが、紫音の玉は{nl}金銀を渡すと詰んでしまう{nl}。ここは慎重な寄せが必要。{nl}【△３四金まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 62 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 62 (stride 0x30C)",
+   "page": "prob_62_s1_1e46f8",
+   "rows": 7
   },
   {
    "id": "prob_62_s2_1e4838",
@@ -2774,7 +3024,9 @@
    "jp": "▲３五桂が金銀を渡さない寄せで{nl}勝ちになる。△同銀は▲同銀で{nl}勝勢。△同金は▲同銀で勝勢。{nl}△７八歩も▲６九玉で勝勢。{nl}△７二飛は▲４一銀成で詰み。{nl}【他の手だと】{nl}▲４一銀成は△４三玉▲３一成銀{nl}△同金▲６一角△３二玉▲５四馬{nl}△４一玉で先手敗勢。▲６四桂も{nl}△７二飛で敗勢。▲２八飛は△{nl}７二飛▲同馬△６七歩成で敗勢。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 62 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 62 (stride 0x30C)",
+   "page": "prob_62_s2_1e4838",
+   "rows": 11
   },
   {
    "id": "prob_63_s1_1e4a04",
@@ -2796,7 +3048,9 @@
    "jp": "角換わりから盤面全体に広がる{nl}激しい戦いから迎えた終盤戦。{nl}紫音の玉に詰みはないが４四の{nl}桂を取られると詰めろが掛かって{nl}しまう。桂が生きている今{nl}寄せ切る好手順がある。{nl}【△４二同馬まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 63 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 63 (stride 0x30C)",
+   "page": "prob_63_s1_1e4a04",
+   "rows": 7
   },
   {
    "id": "prob_63_s2_1e4b44",
@@ -2818,7 +3072,9 @@
    "jp": "ぼんやりと▲５三角が決め手の{nl}好手。△４四歩なら▲５二金と{nl}打ち、以下△３二玉は▲４二角成{nl}△２二玉▲３二飛以下、△同玉は{nl}▲６二飛△５三玉▲６三飛成、{nl}△同馬は▲３一飛で詰み。{nl}△５三同馬は▲３一飛以下詰み。{nl}△２六歩は▲３一飛以下詰み。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 63 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 63 (stride 0x30C)",
+   "page": "prob_63_s2_1e4b44",
+   "rows": 8
   },
   {
    "id": "prob_64_s1_1e4d10",
@@ -2840,7 +3096,9 @@
    "jp": "紫音の力戦への誘導に{nl}二階堂沙織が応じた一戦。{nl}角換わりから盤面全体に広がる{nl}激しい戦いから迎えた終盤戦。{nl}先手敗色濃厚に見えるが{nl}△７八龍の詰めろを防ぎつつ{nl}後手玉に迫る必殺の返し技を{nl}発見してほしい。{nl}【△４二同金まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 64 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 64 (stride 0x30C)",
+   "page": "prob_64_s1_1e4d10",
+   "rows": 9
   },
   {
    "id": "prob_64_s2_1e4e50",
@@ -2862,7 +3120,9 @@
    "jp": "▲２三角が間接的に７八へも{nl}利かす攻防の一着。{nl}△３二金には▲４三金が打った{nl}角を自陣に利かす決め手となる。{nl}△３二銀なら▲４二銀成△同玉{nl}▲３二角成以下詰み。{nl}【他の手だと】{nl}▲１四角は△３二金▲５八角に{nl}△３四歩と金を取られて負け。{nl}▲４二同銀成は駒不足で{nl}攻め切れない。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 64 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 64 (stride 0x30C)",
+   "page": "prob_64_s2_1e4e50",
+   "rows": 11
   },
   {
    "id": "prob_65_s1_1e501c",
@@ -2884,7 +3144,9 @@
    "jp": "紫音得意の空中戦から迎えた戦い。{nl}紫音の攻めに二階堂沙織も巧みに{nl}反撃。{nl}ここでは先手ピンチのようだが{nl}うまい手順で勝ちに導いてほしい。{nl}【△４七飛成まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 65 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 65 (stride 0x30C)",
+   "page": "prob_65_s1_1e501c",
+   "rows": 6
   },
   {
    "id": "prob_65_s2_1e515c",
@@ -2906,7 +3168,9 @@
    "jp": "▲６一銀が手筋の一手で先手の{nl}勝ちが決まる。後手は△同金と{nl}応じるしかないが{nl}そこで▲４七馬が好手順。{nl}△同龍に▲４二飛以下詰みとなる。{nl}【他の手だと】{nl}▲４七同馬は△同龍▲５八金に{nl}△５七桂▲同金△５九金▲６八玉{nl}△４八龍以下詰まされる。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 65 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 65 (stride 0x30C)",
+   "page": "prob_65_s2_1e515c",
+   "rows": 9
   },
   {
    "id": "prob_66_s1_1e5328",
@@ -2928,7 +3192,9 @@
    "jp": "角換わりから右辺で速攻を{nl}仕掛けた紫音。羽仁名人は{nl}守勢一方だったが、さすがに{nl}盛り返してきた。{nl}ここでは紫音に勝ちがあるのだが、{nl}後手玉を上に逃がしては失敗する。{nl}【△２五馬まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 66 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 66 (stride 0x30C)",
+   "page": "prob_66_s1_1e5328",
+   "rows": 7
   },
   {
    "id": "prob_66_s2_1e5468",
@@ -2950,7 +3216,9 @@
    "jp": "▲２一飛成が会心の飛車捨て。{nl}△２三玉には▲２二龍以下詰み。{nl}△同玉に▲２三銀が決め手。{nl}これを△同香なら▲３一角成まで。{nl}△１二飛も▲２二角成△同飛{nl}▲１三桂△１一玉▲１二香以下{nl}詰み。{nl}【他の手だと】{nl}▲２四角成や▲２四銀は△１四馬、{nl}▲３五角成は△１四金で先手負け。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 66 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 66 (stride 0x30C)",
+   "page": "prob_66_s2_1e5468",
+   "rows": 10
   },
   {
    "id": "prob_67_s1_1e5634",
@@ -2972,7 +3240,9 @@
    "jp": "相掛かりから{nl}定跡を外れた力戦型に。{nl}居玉のまま攻めた紫音が{nl}主導権を握ったが、{nl}羽仁名人に終盤玉の薄さを{nl}つかれて敗勢に見える局面。{nl}現在先手には△５八歩以下の{nl}詰めろが掛かっている。{nl}しかし打ち歩詰めに誘導する{nl}攻防手で実は先手の勝ちだった。{nl}【△１三玉まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 67 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 67 (stride 0x30C)",
+   "page": "prob_67_s1_1e5634",
+   "rows": 11
   },
   {
    "id": "prob_67_s2_1e5774",
@@ -2994,7 +3264,9 @@
    "jp": "▲３二龍が△５八歩を打ち歩詰め{nl}にさせる狙いの一手。{nl}△２六飛成なら▲２三金△同歩{nl}▲３一角△２二金▲同角成△同銀{nl}▲同龍△同玉▲３二金以下の詰み。{nl}△５八銀成は▲同玉△７六馬{nl}▲６七歩で大丈夫。{nl}【他の手だと】{nl}▲４一龍や▲４三龍は{nl}△５八銀成から王手龍取りの馬で{nl}先手大変。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 67 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 67 (stride 0x30C)",
+   "page": "prob_67_s2_1e5774",
+   "rows": 11
   },
   {
    "id": "prob_68_s1_1e5940",
@@ -3016,7 +3288,9 @@
    "jp": "羽仁真名人に紫音が得意の{nl}相掛かりで挑んだ一戦。{nl}激しい戦いとなり、一気に{nl}寄せ合いの終盤に突入した。{nl}先手玉は現在詰めろではないが、{nl}銀を渡すと△５九馬からの{nl}トン死筋が生じる。{nl}うまく後手玉にからみつく一手を{nl}発見すれば勝ちになる。{nl}【△３二同金まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 68 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 68 (stride 0x30C)",
+   "page": "prob_68_s1_1e5940",
+   "rows": 10
   },
   {
    "id": "prob_68_s2_1e5a80",
@@ -3038,7 +3312,9 @@
    "jp": "腹銀でからみつく▲５二銀が妙手。{nl}△同玉は▲３二銀成以下、{nl}△３一玉は▲３二飛成以下、{nl}△４四歩は▲４三銀打△３三玉{nl}▲３二飛成以下詰み。{nl}【他の手では】{nl}▲２一飛成は△４四歩▲４一銀に{nl}△５九馬以下詰まされる。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 68 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 68 (stride 0x30C)",
+   "page": "prob_68_s2_1e5a80",
+   "rows": 8
   },
   {
    "id": "prob_69_s1_1e5c4c",
@@ -3060,7 +3336,9 @@
    "jp": "相掛かりの一戦。飛車交換後に{nl}羽仁真名人が自陣飛車を打ったが、{nl}紫音がうまく押さえ込んで優勢に{nl}なった。あと一歩まで後手玉を{nl}追い詰めている局面。先手玉は{nl}現在詰めろではないが、{nl}△４七とが来る前に寄せ切らねば{nl}勝てない。ここで鮮やかな{nl}決め手で勝ちが決まる。{nl}【△４五歩まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 69 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 69 (stride 0x30C)",
+   "page": "prob_69_s1_1e5c4c",
+   "rows": 10
   },
   {
    "id": "prob_69_s2_1e5d8c",
@@ -3082,7 +3360,9 @@
    "jp": "▲４四銀に△同玉は▲３二龍と{nl}金を取って必死が掛かる。{nl}△同飛は▲５三龍で詰み。{nl}【他の手だと】{nl}▲５二龍は有力だが△３三玉{nl}▲３四銀△４四玉できわどく{nl}寄らない。▲６四金は△同飛{nl}▲同龍△７九金以下詰まされる。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 69 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 69 (stride 0x30C)",
+   "page": "prob_69_s2_1e5d8c",
+   "rows": 8
   },
   {
    "id": "prob_70_s1_1e5f58",
@@ -3104,7 +3384,9 @@
    "jp": "相居飛車で力戦の将棋。{nl}紫音は得意だが久谷徹はやや苦手。{nl}そのせいか紫音のペースで終盤を{nl}迎えた。先手玉は駒をいくら{nl}渡しても詰みはない。{nl}しかし後手玉の詰めろが消えると{nl}△６七とで負けになる。{nl}ここで後手玉に必死を掛けて{nl}勝ちを決めてほしい。{nl}【△２一玉まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 70 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 70 (stride 0x30C)",
+   "page": "prob_70_s1_1e5f58",
+   "rows": 10
   },
   {
    "id": "prob_70_s2_1e6098",
@@ -3126,7 +3408,9 @@
    "jp": "▲１二角が急所の一打。△同香は{nl}▲１一金で詰み。△同玉には{nl}▲２三金△２一玉▲１一角成{nl}△同玉に▲４一飛成で受けなし。{nl}【他の手だと】{nl}▲１一角成は△同玉▲１二香{nl}△２一玉▲２三飛成△２二銀{nl}▲１一香成△３一玉で敗勢。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 70 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 70 (stride 0x30C)",
+   "page": "prob_70_s2_1e6098",
+   "rows": 8
   },
   {
    "id": "prob_71_s1_1e6264",
@@ -3148,7 +3432,9 @@
    "jp": "角換わりでスタートしたが、{nl}そうは見えないような大乱戦で{nl}迎えた終盤。{nl}紫音の玉は受けなしの状態。{nl}となれば久谷徹の玉を即詰みに{nl}討ち取るしかない。９四の龍の{nl}利きを生かした好手順とは？{nl}【△２二同玉まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 71 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 71 (stride 0x30C)",
+   "page": "prob_71_s1_1e6264",
+   "rows": 8
   },
   {
    "id": "prob_71_s2_1e63a4",
@@ -3170,7 +3456,9 @@
    "jp": "▲１四桂が即詰みとなる好手。{nl}△３二玉は▲２三角打△同桂{nl}▲同角成△同玉▲２二金まで。{nl}△１四同歩には▲１三角が決め手。{nl}これを△同玉は▲２四龍△同玉{nl}▲３四金以下、△同桂は▲２一金{nl}△３二玉▲２三角成以下、{nl}△３二玉は▲２三角成以下詰み。{nl}【他の手だと】{nl}▲３四桂は△３二玉、▲２四龍は{nl}△２三歩で攻め切れない。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 71 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 71 (stride 0x30C)",
+   "page": "prob_71_s2_1e63a4",
+   "rows": 11
   },
   {
    "id": "prob_72_s1_1e6570",
@@ -3192,7 +3480,9 @@
    "jp": "角換わりから紫音の攻め、{nl}久谷徹の受けで進んだ一局。{nl}２筋を破って紫音が優勢だが、{nl}攻めを誤ると△２九飛が厳しく{nl}勝ちを逃すことになる。{nl}ここは左右両方向から攻めたい。{nl}【△４七とまで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 72 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 72 (stride 0x30C)",
+   "page": "prob_72_s1_1e6570",
+   "rows": 7
   },
   {
    "id": "prob_72_s2_1e66b0",
@@ -3214,7 +3504,9 @@
    "jp": "▲８三銀が必殺の一手で{nl}一気に勝ちになる。△７三銀には{nl}▲８二銀成△同銀▲７二金で必死。{nl}【他の手だと】{nl}▲４一金、▲４一銀は先手不利。{nl}▲８三角は△７二香で{nl}攻め切れない。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 72 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 72 (stride 0x30C)",
+   "page": "prob_72_s2_1e66b0",
+   "rows": 7
   },
   {
    "id": "prob_73_s1_1e687c",
@@ -3236,7 +3528,9 @@
    "jp": "居飛車の変則的な出だしから{nl}紫音は銀矢倉、久谷徹が金矢倉と{nl}がっちり構えた戦い。{nl}ここは受けても一手一手の局面に{nl}なっている。重いパンチの連打で{nl}後手玉をＫＯしてほしい。{nl}【△６六歩まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 73 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 73 (stride 0x30C)",
+   "page": "prob_73_s1_1e687c",
+   "rows": 7
   },
   {
    "id": "prob_73_s2_1e69bc",
@@ -3258,7 +3552,9 @@
    "jp": "▲１三銀の打ち込みが急所の寄せ。{nl}△同桂は▲２一飛以下の詰み。{nl}△同香には▲同角成△同玉{nl}▲２一龍△１二銀▲１一飛{nl}△２二金▲１二飛成△同金{nl}▲１五歩が必死で勝ち。{nl}【他の手だと】{nl}▲１五歩は△４一歩▲１四歩が{nl}詰めろでなく△６七歩成で負け。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 73 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 73 (stride 0x30C)",
+   "page": "prob_73_s2_1e69bc",
+   "rows": 9
   },
   {
    "id": "prob_74_s1_1e6b88",
@@ -3280,7 +3576,9 @@
    "jp": "紫音得意の空中戦への誘導に、{nl}安岡信次はあまり指さない{nl}戦型ながら受けて立った。{nl}空中戦特有の大駒が飛びかう{nl}展開となったが、ここでは先手の{nl}勝ちになっている。{nl}ゆるみなく寄せる次の一手は？{nl}【△４一玉まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 74 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 74 (stride 0x30C)",
+   "page": "prob_74_s1_1e6b88",
+   "rows": 8
   },
   {
    "id": "prob_74_s2_1e6cc8",
@@ -3302,7 +3600,9 @@
    "jp": "▲４三角成が必殺の寄せ。△同金{nl}なら▲５一馬△同銀▲３二金まで。{nl}△３三桂には▲同馬上△同金{nl}▲同馬で受けなし。{nl}【他の手だと】{nl}▲３三歩は△同桂で後続手段が{nl}ない。▲４二馬も△同金で切れ筋。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 74 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 74 (stride 0x30C)",
+   "page": "prob_74_s2_1e6cc8",
+   "rows": 7
   },
   {
    "id": "prob_75_s1_1e6e94",
@@ -3324,7 +3624,9 @@
    "jp": "やや変則的な駒組みになった戦い。{nl}安岡信次は矢倉中飛車模様、{nl}紫音は左美濃で応戦した。{nl}後手の守備駒をはがしここでは{nl}紫音の勝ちになっているが、{nl}寄せそこなうと玉を逃がして{nl}しまう。痛快な決め手がある。{nl}【△４二同飛まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 75 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 75 (stride 0x30C)",
+   "page": "prob_75_s1_1e6e94",
+   "rows": 8
   },
   {
    "id": "prob_75_s2_1e6fd4",
@@ -3346,7 +3648,9 @@
    "jp": "▲２二銀が気持ちの良い手。{nl}△同飛は▲４三金で、{nl}△３二玉は▲３三金以下詰み。{nl}△同玉には▲４二飛成△１三玉{nl}▲２一飛で受けなし。{nl}【他の手だと】{nl}▲２四銀は△同歩▲２三金△同玉{nl}▲４二飛成△３三銀▲４三飛{nl}△２二金でわずかに寄らない。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 75 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 75 (stride 0x30C)",
+   "page": "prob_75_s2_1e6fd4",
+   "rows": 9
   },
   {
    "id": "prob_76_s1_1e71a0",
@@ -3368,7 +3672,9 @@
    "jp": "角換わりから右翼で先端が{nl}開かれた一局。{nl}その後飛車交換になり、紫音、{nl}安岡信次、共に一歩も引かず{nl}攻め合った終盤。{nl}受けても一手一手なので{nl}攻めるのだが、持ち駒補充の{nl}意外な一手がある。{nl}【△５一金まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 76 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 76 (stride 0x30C)",
+   "page": "prob_76_s1_1e71a0",
+   "rows": 9
   },
   {
    "id": "prob_76_s2_1e72e0",
@@ -3390,7 +3696,9 @@
    "jp": "歩を拾う▲７三龍で先手の勝勢に{nl}なる。△同桂は▲３四歩以下詰み。{nl}△５八成桂には▲７八玉でよい。{nl}△５九飛成は▲同銀△４四金に{nl}▲３四歩以下詰み。{nl}△４四歩には▲６四龍で勝ち。{nl}【他の手では】{nl}▲８五龍は△４四歩▲２四歩{nl}△４八と▲２三歩成△４三玉{nl}▲４四銀△５二玉で続かない。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 76 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 76 (stride 0x30C)",
+   "page": "prob_76_s2_1e72e0",
+   "rows": 10
   },
   {
    "id": "prob_77_s1_1e74ac",
@@ -3412,7 +3720,9 @@
    "jp": "角換わりから自陣に角を打ち合い{nl}持久戦に。{nl}互いに相手玉に迫る展開で迎えた{nl}終盤。紫音の玉には△８八金の{nl}詰めろが掛かっているが、{nl}直接受ける手段はない。ここは{nl}攻めに活路を見出したいところ。{nl}【△２四同銀まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 77 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 77 (stride 0x30C)",
+   "page": "prob_77_s1_1e74ac",
+   "rows": 8
   },
   {
    "id": "prob_77_s2_1e75ec",
@@ -3434,7 +3744,9 @@
    "jp": "▲４三龍がピッタリの王手。{nl}△同金なら▲３二銀△３三玉{nl}▲４三金△２二玉▲２三金で詰み。{nl}△３三金打には金を使わせたので{nl}▲３二金の必死で勝ち。{nl}【他の手だと】{nl}▲６三龍は△３三桂で攻防共に{nl}見込みなし。{nl}▲７八金は受けにならず△６七桂{nl}▲８九玉△８八金以下詰まされる。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 77 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 77 (stride 0x30C)",
+   "page": "prob_77_s2_1e75ec",
+   "rows": 10
   },
   {
    "id": "prob_78_s1_1e77b8",
@@ -3456,7 +3768,9 @@
    "jp": "羽仁悟が振り飛車模様から玉を{nl}盤面右側に持っていった変則的な{nl}将棋。{nl}紫音の猛攻で後手玉は裸に{nl}なったがまだ詰みはない。{nl}逆に先手玉は詰めろ。攻めて、{nl}詰めろを消す手段しか勝ちはない。{nl}【△５八角成まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 78 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 78 (stride 0x30C)",
+   "page": "prob_78_s1_1e77b8",
+   "rows": 8
   },
   {
    "id": "prob_78_s2_1e78f8",
@@ -3478,7 +3792,9 @@
    "jp": "合い駒に飛車を使わせて先手玉の{nl}詰めろを消す狙いの▲１三飛が{nl}正解。△２二玉なら▲３三銀{nl}△１三玉▲１四銀以下詰み。{nl}△１二香（金）は▲２二銀△同玉{nl}▲３三銀△１三玉▲１四銀以下{nl}詰み。最善の▲１二飛なら{nl}先手玉の詰みが消えたので、{nl}▲２三飛と打って勝ちになる。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 78 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 78 (stride 0x30C)",
+   "page": "prob_78_s2_1e78f8",
+   "rows": 9
   },
   {
    "id": "prob_79_s1_1e7ac4",
@@ -3500,7 +3816,9 @@
    "jp": "羽仁悟が四間飛車から{nl}やや変則的な構えを取る趣向を{nl}凝らした。{nl}紫音は急戦だが玉側の{nl}端歩の一手を攻めに回した。{nl}後手玉は寄りそうにないし、{nl}先手玉は絶体絶命に見えるが{nl}遊び駒を活用する好手で一気に{nl}勝ちになる。{nl}【△７八金まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 79 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 79 (stride 0x30C)",
+   "page": "prob_79_s1_1e7ac4",
+   "rows": 10
   },
   {
    "id": "prob_79_s2_1e7c04",
@@ -3522,7 +3840,9 @@
    "jp": "▲３九角右で勝勢になる。{nl}△同歩成は▲６二と。{nl}△７七とは▲９三銀以下詰み。{nl}△３九同龍は▲同角△同歩成に{nl}▲８一飛打以下詰み。{nl}【他の手だと】{nl}▲９三銀は△同香▲同角成△同玉{nl}▲９一飛成△９二銀で先手敗勢。{nl}▲７一銀は△同金▲同飛成△同銀{nl}▲９三金△同香▲７一角成△同玉{nl}▲９三角成△８二金で敗勢。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 79 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 79 (stride 0x30C)",
+   "page": "prob_79_s2_1e7c04",
+   "rows": 11
   },
   {
    "id": "prob_80_s1_1e7dd0",
@@ -3544,7 +3864,9 @@
    "jp": "羽仁悟の振り飛車穴熊に{nl}左美濃～銀冠の端玉に構えた紫音。{nl}猛攻で穴熊を裸にしたが、先手の{nl}玉も絶体絶命のピンチに見える。{nl}しかし、ここで悟もビックリの{nl}決め手があった。{nl}【△９七玉まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 80 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 80 (stride 0x30C)",
+   "page": "prob_80_s1_1e7dd0",
+   "rows": 7
   },
   {
    "id": "prob_80_s2_1e7f10",
@@ -3566,7 +3888,9 @@
    "jp": "▲スイと▲９九玉と寄れば先手の{nl}勝ちとなる。{nl}△８八香成は▲同金で詰み。{nl}△２八龍が▲同飛なら△８九香成{nl}以下の詰みを狙った最強の{nl}応手だが▲６八歩で大丈夫。{nl}【他の手だと】{nl}▲９九歩は△７八銀打▲同金{nl}△同銀成以下詰まされてしまう。{nl}▲８七飛は△同歩成で攻防共に{nl}見込みなし。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 80 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 80 (stride 0x30C)",
+   "page": "prob_80_s2_1e7f10",
+   "rows": 11
   },
   {
    "id": "prob_81_s1_1e80dc",
@@ -3588,7 +3912,9 @@
    "jp": "羽仁悟の四間飛車に銀冠から{nl}玉頭を盛り上がる作戦に出た紫音。{nl}後手玉をあと一歩に{nl}追い詰めているが先手玉は{nl}△７八龍以下の詰めろ。{nl}後手の攻めを遅らせる{nl}絶妙の犠打がある。{nl}【△４八龍まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 81 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 81 (stride 0x30C)",
+   "page": "prob_81_s1_1e80dc",
+   "rows": 8
   },
   {
    "id": "prob_81_s2_1e821c",
@@ -3610,7 +3936,9 @@
    "jp": "龍を強制移動させる▲３九角が{nl}△７八龍を許さない、しのぎの{nl}好手で先手の勝ちが決まる。{nl}△３八飛なら▲４八角△同飛成{nl}▲７二金で勝ち。{nl}△３九同龍には▲７二金で勝ち。{nl}【他の手だと】{nl}▲７二金では△７八龍と切られ、{nl}▲同玉は△５八飛、▲９七玉は{nl}△８六馬▲同玉△７五銀▲同歩{nl}△７六金以下詰み。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 81 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 81 (stride 0x30C)",
+   "page": "prob_81_s2_1e821c",
+   "rows": 11
   },
   {
    "id": "prob_82_s1_1e83e8",
@@ -3632,7 +3960,9 @@
    "jp": "神園修の四間飛車に{nl}オーソドックスな舟囲い急戦を{nl}採用した紫音。{nl}後手にうまくさばかれたものの、{nl}玉に迫っている先手が優勢な局面。{nl}ここできれいに寄せ切るための{nl}一手を指してほしい。{nl}【△５五歩まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 82 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 82 (stride 0x30C)",
+   "page": "prob_82_s1_1e83e8",
+   "rows": 8
   },
   {
    "id": "prob_82_s2_1e8528",
@@ -3654,7 +3984,9 @@
    "jp": "詰めろの連続で迫る▲９三香が{nl}寄せの手筋で正解となる。{nl}△同玉は▲９四歩△８四玉{nl}▲７五銀△８五玉▲５二龍で勝ち。{nl}△同桂も▲９四歩△７四歩{nl}▲９三歩成△８一玉▲５二龍で{nl}勝ち。{nl}【他の手だと】{nl}▲５二龍は△７四歩▲４三龍{nl}△４八とで難解。▲９四歩は{nl}△７四歩で苦しい。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 82 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 82 (stride 0x30C)",
+   "page": "prob_82_s2_1e8528",
+   "rows": 11
   },
   {
    "id": "prob_83_s1_1e86f4",
@@ -3676,7 +4008,9 @@
    "jp": "四間飛車対居飛車の持久戦。{nl}神園修の銀冠に紫音は左美濃から{nl}仕掛けていった。{nl}さばき合いの分かれは神園有利{nl}だったが、紫音の猛攻で{nl}逆転している。{nl}しかし決め手は１つだけ。{nl}後手が受け切れない寄せとは？{nl}【△８二金まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 83 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 83 (stride 0x30C)",
+   "page": "prob_83_s1_1e86f4",
+   "rows": 9
   },
   {
    "id": "prob_83_s2_1e8834",
@@ -3698,7 +4032,9 @@
    "jp": "▲８一金と金のすり足が好手順。{nl}△同玉は▲８二龍△同玉▲７一角{nl}△７二玉▲８二金△６一玉{nl}▲５二銀成以下詰み。△７二金{nl}には▲８二金捨てが好手で詰み。【他の手だと】{nl}▲６一角は△７五歩と角筋を{nl}通され、以下▲７二金{nl}△同銀▲同角成△同金▲同龍{nl}△８二銀で先手敗勢。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 83 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 83 (stride 0x30C)",
+   "page": "prob_83_s2_1e8834",
+   "rows": 10
   },
   {
    "id": "prob_84_s1_1e8a00",
@@ -3720,7 +4056,9 @@
    "jp": "神園修の石田流対紫音の銀冠の{nl}一戦。{nl}うまくさばかれてしまい{nl}先手苦戦が続いたが、玉頭からの{nl}食いつきに成功した局面。しかし{nl}ここで龍を逃げているようでは、{nl}攻めが切れてしまい負け。{nl}必殺の一打を発見してほしい。{nl}【△８二金まで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 84 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 84 (stride 0x30C)",
+   "page": "prob_84_s1_1e8a00",
+   "rows": 9
   },
   {
    "id": "prob_84_s2_1e8b40",
@@ -3742,7 +4080,9 @@
    "jp": "先手玉は詰めろではないが、次に{nl}△６七銀が厳しい。一手の余裕を{nl}生かして寄せ切る▲６三角が正解。{nl}△同銀は▲７一金まで。△８三金{nl}は▲７一歩成△同玉▲７二金まで。{nl}△６一銀も▲７一歩成以下詰み。{nl}【他の手だと】{nl}▲６一角では△８三金▲７一歩成{nl}△同銀▲８三角成△７二銀で{nl}先手敗勢。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 84 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 84 (stride 0x30C)",
+   "page": "prob_84_s2_1e8b40",
+   "rows": 10
   },
   {
    "id": "prob_85_s1_1e8d0c",
@@ -3764,7 +4104,9 @@
    "jp": "神園修の四間飛車に急戦の駒組み{nl}から変則的な仕掛けをした紫音。{nl}激しく戦い終盤を迎えたが、{nl}ここでまっすぐ攻め合うのは{nl}一手負け。{nl}スピードアップの手筋がある。{nl}【△４八とまで】",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 85 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 85 (stride 0x30C)",
+   "page": "prob_85_s1_1e8d0c",
+   "rows": 7
   },
   {
    "id": "prob_85_s2_1e8e4c",
@@ -3786,7 +4128,9 @@
    "jp": "取れる銀を取らずに▲６三成桂が{nl}寄せの好手。△６二金打と{nl}受けても▲５二飛成△同金{nl}▲同成桂で先手勝勢。{nl}【他の手だと】{nl}▲９二成香は△７一玉▲６三成桂{nl}△同銀▲５一飛成△６一桂で{nl}有効な寄せがなく負けとなる。",
    "en": "",
    "status": "todo",
-   "notes": "Fixed 0x140-byte field inside problem record 85 (stride 0x30C)"
+   "notes": "Fixed 0x140-byte field inside problem record 85 (stride 0x30C)",
+   "page": "prob_85_s2_1e8e4c",
+   "rows": 8
   }
  ]
 }

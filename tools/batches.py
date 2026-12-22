@@ -33,6 +33,8 @@ import sys
 from collections import Counter
 from pathlib import Path
 
+import vwf
+
 ROOT = Path(__file__).resolve().parents[1]
 TL = ROOT / "work/tl"
 SCRIPT = ROOT / "script"
@@ -50,7 +52,7 @@ PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # sprintf'd text:
 HONORIFICS = {"先生": "-sensei", "さん": "-san", "ちゃん": "-chan", "君": "-kun", "くん": "-kun", "様": "-sama"}
 NEWLINE = "{nl}"  # how the script writes a line break inside jp/en
 PADS = set()  # codes that draw a blank cell
-WIDTH_UNIT = "bytes"  # Phase 4 byte limit on fixed problem slots (319 B); Phase 5 adds VWF pixel limits per box
+WIDTH_UNIT = "px"  # the build wraps each string into its box (vwf.py BOXES, docs/boxes.tsv): no {nl} needed to fit
 LISTS = set()  # box groups whose line breaks separate records
 COLUMNS = {"id": "id", "jp": "jp", "en": "en", "max": "max", "speaker": "speaker", "box": "box", "dup": "dup"}
 ENTRIES = "entries"
@@ -128,7 +130,7 @@ def entry_key(entry):
 
 
 def limit_label(entry):
-    return f"{entry['max']}" if entry.get("max") else ""
+    return "{}px x {}".format(*vwf.BOXES[entry["box"]]) if entry.get("box") else ""
 
 
 def lines(en):
@@ -137,15 +139,14 @@ def lines(en):
 
 
 def width(line, entry):
-    """One line's width: replace with pixel widths from the measured font for VWF text (per entry["box"])."""
-    return len(line.encode()) if WIDTH_UNIT == "bytes" else len(line)
+    """One line's width in pixels of the proportional font."""
+    return vwf.width(line)
 
 
 def width_problems(entry, en):
-    """Over the box's real limit; add lines per page here when boxes have a page limit."""
-    if entry.get("max") and max(width(line, entry) for line in lines(en)) > entry["max"]:
-        return [f"over the {entry['max']} limit"]
-    return []
+    """What doesn't fit once the build has wrapped it. Strings that share a page (entry["page"]) are added up by
+    build.py, which fails on a full page."""
+    return vwf.fit(entry["box"], en)[2] if entry.get("box") else []
 
 
 def story(synopsis):
@@ -163,22 +164,9 @@ def story(synopsis):
     return out
 
 
-TABLES = ["tbl/jp.tbl"]  # the project's .tbl files (HEX=glyph lines), relative to the repo: their glyphs count as encodable
-_glyphs = None
-
-
 def encodable(char):
-    """ASCII, or a glyph in TABLES (fullwidth punctuation, symbols); Phase 5 narrows to the VWF font's charset."""
-    global _glyphs
-    if _glyphs is None:
-        _glyphs = set()
-        for t in TABLES:
-            p = ROOT / t
-            if p.exists():
-                for line in p.read_text(encoding="utf-8").splitlines():
-                    if "=" in line and not line.startswith("#"):
-                        _glyphs.add(line.split("=", 1)[1])
-    return " " <= char <= "~" or char in _glyphs
+    """The proportional font has it (fonts/vwf_en.txt, vwf_extra.txt)."""
+    return vwf.norm(char) in vwf.CODE
 # ---- end of ADAPTER ----
 
 
@@ -519,10 +507,10 @@ def fit(text, box=None, key=None):
     entry = index().get(key) if key else next((e for e in index().values() if e.get("box") == box), None) if box else {}
     if entry is None:
         sys.exit(f"no entry {key!r}" if key else f"no entry has box {box!r}")
-    for line in lines(text):
+    for line in lines(vwf.fit(entry["box"], text)[0] if entry.get("box") else text):
         print(f"{width(line, entry):5}  {line}")
     bad = problems(entry, text, glossary()) if key else width_problems(entry, text) + stub(text)
-    print(f"limit {entry.get('max') or 'none'}: " + ("; ".join(bad) or "OK"))
+    print(f"limit {limit_label(entry) or 'none'}: " + ("; ".join(bad) or "OK"))
     return 1 if bad else 0
 
 
@@ -635,7 +623,7 @@ def _selftest():
         SCRIPT.mkdir()
         GLOSSARY.write_text("| JP | EN | max | notes | Avoid |\n|---|---|---|---|---|\n| ミン | Min | | | Mynn, Minn |\n", encoding="utf-8")
         script = [{"id": "a", "jp": "ミンが来た{nl}", "en": "", "max": 20}, {"id": "b", "jp": "タイミング", "en": ""},
-                  {"id": "c", "jp": "", "en": ""}, {"id": "d", "jp": "%s番", "en": "", "max": 8},
+                  {"id": "c", "jp": "", "en": ""}, {"id": "d", "jp": "%s番", "en": "", "box": "sketch_menu"},
                   {"id": "e", "jp": "kmenu", "en": "", "status": "data"}]
         (SCRIPT / "s.json").write_text(json.dumps(script), encoding="utf-8")
         assert main(["split"]) is None
@@ -655,9 +643,9 @@ def _selftest():
         assert main(["merge", "b001"]) == 0 and index()["b"]["en"] == "The timing" and "status" not in index()["b"]
         assert main(["check"]) == 0
         assert main(["check", "--overflow-out", "work/over.tsv"]) == 0 and not (ROOT / "work/over.tsv").read_text()
-        out.write_text("a\tMin came\nb\tThe timing\nd\tNumber %s of many\n", encoding="utf-8")
+        out.write_text("a\tMin came\nb\tThe timing\nd\tNo. %s" + " of many" * 30 + "\n", encoding="utf-8")
         assert main(["check", "b001", "--overflow-out", "work/over.tsv"]) == 1
-        assert (ROOT / "work/over.tsv").read_text(encoding="utf-8").startswith("d\t8\tover the 8 limit\t")
+        assert (ROOT / "work/over.tsv").read_text(encoding="utf-8").startswith("d\t128px x 5\tends on row ")
         out.write_text("a\tMin came\nb\tThe timing\nd\tNo. %s\n", encoding="utf-8")
         out.write_text("a\tMin arrived\nb\tThe timing\nd\tNo. %s\n", encoding="utf-8")
         try:

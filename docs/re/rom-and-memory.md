@@ -35,9 +35,9 @@ Prior work: web search found no existing English translation patch, public RE no
   - `0x1D8A0C..0x1E9014`: Shogi problem table (86 fixed records × `0x30C` bytes = `0x10608` bytes).
   - `0x1E9014..0x1E93B8`: 932 bytes of crt0/autoload data and footer.
 
-## Free Space (verified bounds; RAM still needs runtime write-watch in Phase 5)
+## Free Space (verified)
 - **ROM tail padding:** `0x1D65C24..0x2000000` — **2,728,924 bytes (2.60 MB)** of pure `0xFF`. Verified all `0xFF`.
-- **Main RAM above ARM9 BSS (candidate):** `0x022CEF80..0x02380000` (~708 KB below ARM7 RAM base). To reserve space for hook code / VWF font / relocated text, add a resident autoload block at the main arena start and raise its arena-lo literal (see `platform-nds.md`), and verify against runtime heap allocations with a write watch before relying on it.
+- **Main RAM above ARM9 BSS is not free:** `0x022CEF80..0x02380000` (~708 KB) is the game's heap, all of it. English text and font reuse the heap buffer that `FONT.DAT` is loaded into instead ([vwf.md](vwf.md)).
 - **No large `0x00`/`0xFF` gaps in ARM9** (largest zero run is 351 bytes at `0x1561FD`).
 
 ## NitroFS Layout (`data/`, 1,148 files, zero subdirectories, zero nested archives)

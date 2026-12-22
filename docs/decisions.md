@@ -18,3 +18,5 @@ this game.
 | D7 | 2026-12-22 | Review agent | claude, codex, opencode, antigravity | `antigravity:gemini-helium-high` through the skill's `review_agent.py` (the harness's setting, wins over this file). |
 | D8 | 2026-12-22 | Existing saves or savestates | - | None provided; build the debug tool as usual. |
 | D9 | 2026-12-22 | Publishing | - | Commit and push to main at each phase end. Never `gh release create`, never change the repo's visibility: the run ends at a built and verified release zip. |
+| D10 | 2026-12-22 | Shogi move notation | `P-7f` (file digit, rank letter), `P-76` (two digits), Japanese | Default, not ruled on by the owner: `P-7f`, the usual English form. The hint screen converts the game's own move names (`docs/re/vwf.md`), so the script and graphics must match it. |
+| D11 | 2026-12-22 | Rank labels on the board | redraw as a-i, keep 一-九 | Default, not ruled on by the owner: redraw as a-i, or `P-7f` can't be found on the board. The kanji on the pieces stay. |
