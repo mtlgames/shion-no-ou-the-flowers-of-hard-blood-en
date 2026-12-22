@@ -25,7 +25,7 @@
     ],
     "opb1b": [
       {"clear": [0, 0, 256, 192], "fill": "@opb1"},
-      {"text": "Ayumi Saito", "box": [118, 74, 136, 40], "style": "brush"},
+      {"text": "Ayumi Saito", "box": [119, 71, 136, 40], "style": "brush"},
       {"text": "Kamizono's pupil. Hides his true gender to play as a women's pro for his ailing mother.", "box": [134, 116, 120, 70], "style": "body"}
     ],
     "opb2b": [
@@ -36,7 +36,7 @@
     "opb3b": [
       {"clear": [0, 0, 256, 192], "fill": "@opb3"},
       {"text": "The Meijin. Saori's senior fellow pupil.", "box": [134, 120, 118, 40], "style": "body"},
-      {"text": "Makoto Hani", "box": [116, 156, 136, 32], "style": "brush"}
+      {"text": "Makoto Hani", "box": [115, 154, 136, 32], "style": "brush"}
     ],
 
     "opp0": [

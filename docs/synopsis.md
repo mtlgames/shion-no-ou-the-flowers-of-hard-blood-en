@@ -4,6 +4,8 @@
 
 Card titles: 1 An Unfamiliar Mansion; 2 Visitors; 3 The Mysterious Tournament; 4-6 Preliminary League: Day One / Two / Three; 7 Preliminary League: Final Day; 8 A Brief Rest; 9 The Final Tournament; Final Game: The Championship Game.
 
+not story: ui.json tutorial.json problems.json
+
 ## Who is who
 - **Shion Yasuoka** (F): player character, women's pro. Mute: writes on a sketchbook, thinks in text. Birth parents died when she was small; the Yasuokas adopted her.
 - **Ayumi Saito** (**M**): poses as a girl to play as a women's pro. Kamizono's pupil. Blunt and boyish alone with Shion, prim and feminine in front of others.

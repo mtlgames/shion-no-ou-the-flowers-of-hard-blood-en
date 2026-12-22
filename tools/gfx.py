@@ -408,12 +408,14 @@ def placed(nscr, idx):
     return out
 
 
-def merge_alike(tiles, new, room):
+def merge_alike(tiles, new, room, untouched=()):
     """When the screens need more tiles than the file has, near-identical tiles (grain of the metal, a photo's noise)
-    become the same tile, the most alike first."""
+    become the same tile, the most alike first. The tiles of untouched screens never change."""
     def cells(idx):
         for y, x in np.ndindex(idx.shape[0] // 8, idx.shape[1] // 8):
             yield idx[y * 8:y * 8 + 8, x * 8:x * 8 + 8]
+
+    keep = {c.tobytes() for s in untouched for c in cells(new[s])}
 
     own = every = sorted({c.tobytes() for idx in new.values() for c in cells(idx)})
     spare = len(every) - room + 2  # a flipped place can need one more
@@ -432,7 +434,9 @@ def merge_alike(tiles, new, room):
     for _, i, j in sorted(pairs):
         if spare <= 0:
             break
-        if i not in becomes and j not in becomes and i not in becomes.values():
+        if every[i] in keep:
+            i, j = j, i
+        if every[i] not in keep and i not in becomes and j not in becomes and i not in becomes.values():
             becomes[i] = j
             spare -= 1
     swap = {every[i]: raw[j].reshape(8, 8) for i, j in becomes.items()}
@@ -444,30 +448,18 @@ def merge_alike(tiles, new, room):
 
 
 def store_screens(tiles, new):
-    """{file name: bytes}: the edited screens of one NCGR, in the tiles and maps the originals use. A tile keeps its
-    number when every place that shows it agrees on the new picture; screens nobody edited follow. Otherwise the
-    place gets a tile nothing uses any more."""
+    """{file name: bytes}: the edited screens of one NCGR, in the tiles and maps the originals use. A screen without a
+    recipe keeps its picture: a tile it shares with an edited one is never changed under it. A tile keeps its number
+    when every place that shows it agrees on the picture; otherwise the place gets a tile nothing uses any more."""
     if tiles in LIVE:
         return store_live(tiles, new)
     g = nitro.Ncgr(nitro.files()[tiles + ".NCGR"])
     maps = {s: nitro.Nscr(nitro.files()[s + ".NSCR"]) for s in family(tiles)}
     tile = [t.tobytes() for t in g.tiles]
-    new = {s: idx.copy() for s, idx in new.items()}
-    wishes = {}  # tile number -> the pictures the edited screens now want there
-    for s, idx in new.items():
-        for n, _, part in placed(maps[s], idx):
-            wishes.setdefault(n, set()).add(part)
-    follow = {n: next(iter(w)) for n, w in wishes.items() if len(w) == 1}
-    behind = set()
-    for s, m in maps.items():
-        if s not in new:  # no recipe: it shows the new picture of a tile, unless the edited screens disagree on it
-            idx = new[s] = original(s).copy()
-            for n, (y, x, flip), part in placed(m, idx):
-                if follow.get(n, part) != part:
-                    idx[y * 8:y * 8 + 8, x * 8:x * 8 + 8] = turned(np.frombuffer(follow[n], np.uint8).reshape(8, 8), flip)
-                elif n not in follow and n in wishes and wishes[n] != {part}:
-                    behind.add(s)
-    merge_alike(tiles, new, len(tile))
+    untouched = [s for s in maps if s not in new]
+    new = {s: (new[s] if s in new else original(s)).copy() for s in maps}
+    shown = {n for s, m in maps.items() for n, _, _ in placed(m, new[s])}
+    merge_alike(tiles, new, len(tile), untouched)
     places = [(n, s, at, part) for s, m in maps.items() for n, at, part in placed(m, new[s])]
     index, taken = {}, set()
     for same in (True, False):  # unchanged tiles keep their number first, then a new picture takes over its own place's
@@ -476,7 +468,7 @@ def store_screens(tiles, new):
                 index[part] = n
                 taken.add(n)
     free = [n for n in range(len(tile)) if n not in taken]
-    free.sort(key=lambda n: n not in wishes)  # tiles no screen ever showed come last
+    free.sort(key=lambda n: n not in shown)  # tiles no screen ever showed come last
     for _, s, (y, x, flip), part in places:
         if part not in index:
             if not free:
@@ -490,8 +482,6 @@ def store_screens(tiles, new):
     for s, idx in new.items():
         if not np.array_equal(maps[s].draw(g), idx):
             raise GfxError(f"{s}: stored picture differs from the drawn one")
-    if behind:
-        print(f"note: {tiles}: {sorted(behind)} have no recipe and keep some original tiles", file=sys.stderr)
     out = {tiles + ".NCGR": g.save()}
     out.update({s + ".NSCR": m.save() for s, m in maps.items()})
     return out

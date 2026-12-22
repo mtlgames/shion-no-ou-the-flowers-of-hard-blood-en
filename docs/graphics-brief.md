@@ -15,8 +15,8 @@ step, fill and style key. The finished pilot is `gfx/menus.json`; shared styles 
   `python -X utf8 "$(python tools/skill.py)/scripts/sheet.py" work/gfx/out/GROUP/NAME.png --compare work/gfx/out/GROUP/jp/NAME.png --zoom 3 --out work/gfx/GROUP_zoom.png`
 - Bright green in the pictures is transparent: clear lettering on it with `"fill": "key"`.
 - Many screens share tiles, listed as an error when they don't fit ("out of tiles"): give shared backgrounds the same recipe.
-- Screens of one tile file that you leave out follow the ones you edit. Check them in the sheet by giving them a recipe too
-  (`"=other"` repeats another screen's steps) when they show the same lettering.
+- Screens of one tile file that you leave out keep their original picture, Japanese included. When they show the same
+  lettering, give them a recipe too (`"=other"` repeats another screen's steps).
 
 ## Read first
 1. `work/gfx/<group>.txt`: your screens and the English to use.

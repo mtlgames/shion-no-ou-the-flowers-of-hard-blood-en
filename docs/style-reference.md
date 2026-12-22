@@ -84,7 +84,7 @@ Set phrases: before a game よろしくお願いします = "Let's have a good g
 
 **Hisatani**
 - ……あー…それに…食料の確保も大事だ。ちょっと…腹も空いた…かな…ハハ。 -> ...Uh... and... we need to secure some food, too. I might be... a little hungry... Haha.
-- 師匠こそ、なに呑気に構えてるんですか！ -> How can YOU be so calm, Master?!
+- 師匠こそ、なに呑気に構えてるんですか！ -> How can YOU be so calm, Master!?
 
 **Shinji**
 - 試合じゃない、対局だ。 -> It's not a "match." It's a game of shogi.

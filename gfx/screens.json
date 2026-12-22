@@ -57,7 +57,7 @@
    {"text": "Back", "box": [9, 0, 20, 14], "style": "button", "tracking": -1}
   ],
   "koma#50": [
-   {"clear": [2, 1, 25, 13], "fill": "merge:koma#48,koma#49,koma#46,koma#47", "ink": ["#ffffff", "#000000", "#5a525a", "#524a52", "#0000ff", "#ffff00"], "tol": 24, "grow": 0},
+   {"clear": [2, 1, 27, 13], "fill": "merge:koma#48,koma#49,koma#46,koma#47", "ink": ["#ffffff", "#000000", "#5a525a", "#524a52", "#0000ff", "#ffff00"], "tol": 24, "grow": 0},
    {"text": "Cancel", "box": [2, 0, 26, 14], "style": "button", "tracking": -1}
   ],
   "tmenu": [

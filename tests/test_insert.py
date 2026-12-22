@@ -69,6 +69,19 @@ def test_only_text_and_redrawn_files_change(built, orig, old, pictures):
     assert new.arm7 == old.arm7 and len(new.arm9) == len(old.arm9)
 
 
+def test_screens_without_a_recipe_keep_their_picture(drawn):
+    """Tiles are shared: opb0 (the bare silhouette) must not get pieces of the text drawn on opb0b."""
+    files, screens, errors = drawn
+    assert not errors
+    now, edited, checked = {**gfx.nitro.files(), **files}, {s for _, s in screens}, set()
+    for tiles in {gfx.tiles_of(s) for s in edited} - gfx.LIVE:  # LIVE: labels the code picks by number, edited in place
+        for s in set(gfx.family(tiles)) - edited:
+            shown = gfx.nitro.Nscr(now[s + ".NSCR"]).draw(gfx.nitro.Ncgr(now[tiles + ".NCGR"]))
+            assert (shown == gfx.original(s)).all(), s
+            checked.add(s)
+    assert {"opb0", "opb1", "opb2", "opb3", "titleb"} <= checked
+
+
 def test_the_write_log_explains_every_arm9_change(built, orig):
     image, report, new = built
     start = struct.unpack_from("<I", orig, 0x20)[0]

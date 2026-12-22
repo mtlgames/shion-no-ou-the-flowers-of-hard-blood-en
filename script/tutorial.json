@@ -5436,7 +5436,7 @@
    "speaker": "",
    "max": 0,
    "jp": "歩を打って{nl}詰ましては{nl}いけませんが、{nl}歩を突いての{nl}王手なら{nl}大丈夫です。",
-   "en": "You mustn't give mate by dropping a pawn, but giving check by pushing a pawn is fine.",
+   "en": "You can't give mate by dropping a pawn, but giving check by pushing a pawn is fine.",
    "status": "done",
    "notes": "",
    "page": 384,

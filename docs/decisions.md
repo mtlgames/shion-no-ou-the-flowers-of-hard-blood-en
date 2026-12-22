@@ -15,7 +15,7 @@ this game.
 | D4 | 2026-12-22 | Abbreviations | engine work first (default), abbreviate | Skill default, not ruled on by the owner: full names and terms, engine work before shortening. |
 | D5 | 2026-12-22 | Graphics text left in Japanese | none (default), list | Translate all of it (titles, menus, banners, cards). The original Japanese logo stays only if it has no official English version. |
 | D6 | 2026-12-22 | Specs and plans | need approval, pre-approved | Pre-approved: go through every checkpoint without asking. Questions that don't block go in `docs/status.md`. |
-| D7 | 2026-12-22 | Review agent | claude, codex, opencode, antigravity | `antigravity:gemini-helium-high` through the skill's `review_agent.py` (the harness's setting, wins over this file). |
+| D7 | 2026-12-22 | Review agent | claude, codex, opencode, antigravity | `antigravity:gemini-4-neon-high` through the skill's `review_agent.py` (the harness's setting, wins over this file; it was `gemini-helium-high` until the phase 6 re-review). |
 | D8 | 2026-12-22 | Existing saves or savestates | - | None provided; build the debug tool as usual. |
 | D9 | 2026-12-22 | Publishing | - | Commit and push to main at each phase end. Never `gh release create`, never change the repo's visibility: the run ends at a built and verified release zip. |
 | D10 | 2026-12-22 | Shogi move notation | `P-7f` (file digit, rank letter), `P-76` (two digits), Japanese | Default, not ruled on by the owner: `P-7f`, the usual English form. The hint screen converts the game's own move names (`docs/re/vwf.md`), so the script and graphics must match it. |

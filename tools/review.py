@@ -1,4 +1,4 @@
-"""Independent reviews by the review agent (docs/decisions.md D7), everything it needs in one prompt, 4 at a time.
+"""Independent reviews by the review agent (docs/decisions.md D7), everything it needs in one prompt, 6 at a time.
 
     python -X utf8 tools/review.py batch b008 b009 ..     pairs file -> work/review/<batch>.md
     python -X utf8 tools/review.py story [NAME ..]        chapter files in work/qa/story/chapters whose verdict is missing
@@ -12,7 +12,7 @@ from pathlib import Path
 from skill import SKILL
 
 ROOT = Path(__file__).resolve().parents[1]
-AGENT = "antigravity:gemini-helium-high"
+AGENT = "antigravity:gemini-4-neon-high"
 
 
 def run(name, brief, docs, subject, out):
@@ -48,7 +48,7 @@ def main(kind, names):
         for path in sorted(chapters.glob("*.txt")):
             if path.stem in names or not names and not (ROOT / f"work/qa/story/verdicts/{path.stem}.tsv").exists():
                 jobs.append((path.stem, "docs/story-reviewer-brief.md", docs, path, ROOT / f"work/qa/story/reports/{path.stem}.md"))
-    with concurrent.futures.ThreadPoolExecutor(4) as pool:
+    with concurrent.futures.ThreadPoolExecutor(6) as pool:
         done = [f.result() for f in concurrent.futures.as_completed([pool.submit(run, *j) for j in jobs])]
     print("\n".join(sorted(done)))
     return any("FAILED" in d for d in done)

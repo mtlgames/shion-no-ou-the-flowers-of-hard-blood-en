@@ -150,18 +150,24 @@ def width_problems(entry, en):
 
 
 def story(synopsis):
-    """[(chapter, [entries in story order])]: each `## heading` of the synopsis with a `scripts: GLOB ..` line (globs
-    under script/, in story order). Replace when chapters split inside one script file or follow a route table."""
-    out = []
+    """([(chapter, [entries in story order])], [entries outside the story]): each `## heading` of the synopsis with a
+    `scripts: GLOB ..` line (globs under script/, in story order) is a chapter, a heading without one is notes. A
+    `not story: GLOB ..` line names the files no chapter needs (menus, tutorial)."""
+    def entries(line):
+        for g in line.split(":", 1)[1].split():
+            for path in sorted(SCRIPT.glob(g)):
+                doc = json.loads(path.read_text(encoding="utf-8"))
+                yield from doc[ENTRIES] if isinstance(doc, dict) else doc
+
+    out, other = [], []
     for line in synopsis.read_text(encoding="utf-8").splitlines():
         if line.startswith("## "):
             out.append((line[3:].strip(), []))
         elif out and line.lower().startswith("scripts:"):
-            for g in line.split(":", 1)[1].split():
-                for path in sorted(SCRIPT.glob(g)):
-                    doc = json.loads(path.read_text(encoding="utf-8"))
-                    out[-1][1].extend(doc[ENTRIES] if isinstance(doc, dict) else doc)
-    return out
+            out[-1][1].extend(entries(line))
+        elif line.lower().startswith("not story:"):
+            other.extend(entries(line))
+    return [c for c in out if c[1]], other
 
 
 def encodable(char):
@@ -245,7 +251,7 @@ def move_problems(jp, en):
 def problems(entry, en, terms):
     """Every rule, on one line of English."""
     jp = entry["jp"]
-    for old, new in JP_FIXES.get(entry["id"], []) + JP_FIXES["*"]:
+    for old, new in JP_FIXES.get(entry.get("id"), []) + JP_FIXES["*"]:
         jp = jp.replace(old, new)
     if not en.strip():
         return ["empty English"] if TOKEN.sub("", jp).strip(BLANK) else []  # blank padding stays blank
@@ -529,8 +535,9 @@ def pairs(names, out, lang2=None):
 def chapters(synopsis, out):
     """One file per chapter for the story pass, `>> id | speaker | JP` / EN in story order (story() maps them)."""
     out.mkdir(parents=True, exist_ok=True)
-    placed, written = set(), set()
-    for n, (name, entries) in enumerate(story(synopsis), 1):
+    parts, other = story(synopsis)
+    placed, written = {entry_key(e) for e in other}, set()
+    for n, (name, entries) in enumerate(parts, 1):
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
         path = out / f"{n:02d}_{slug}.txt"
         rows = [f">> {entry_key(e)} | {e.get('speaker', '')} | {e['jp']}\n   {e.get('en', '')}\n" for e in entries if e.get("jp")]
@@ -543,7 +550,7 @@ def chapters(synopsis, out):
     if stray:
         print(f"warning: old chapter files not written this run: {stray[:8]}")
     if lost:
-        print(f"{len(lost)} entries in no chapter (add `scripts:` globs to {synopsis}): {lost[:8]}")
+        print(f"{len(lost)} entries in no chapter (add `scripts:` or `not story:` globs to {synopsis}): {lost[:8]}")
     return 1 if lost or not written else 0
 
 

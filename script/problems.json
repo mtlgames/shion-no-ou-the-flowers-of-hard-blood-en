@@ -2566,7 +2566,7 @@
    "speaker": "",
    "max": 319,
    "jp": "三間飛車の使い手羽仁悟が{nl}まさかの居飛車。紫音の動揺を{nl}誘う作戦か？{nl}しかし相居飛車なら紫音の土俵。{nl}落ち着いて指し進めここでは勝勢。{nl}しかし攻めを誤ると逆転する。{nl}盤上の駒をうまく使ってほしい。{nl}【△３二銀まで】{nl}ヒント＝銀を生かす",
-   "en": "Satoru Hani, master of the Third-File Rook, plays a Static Rook?! Is it a ploy to rattle Shion? But a Double Static Rook game is Shion's home ground. She played calmly and has a winning position. Still, a slip in the attack will turn it around. Make good use of the pieces on the board.{nl}【Last move: △S-3b】{nl}Hint: make use of the silver.",
+   "en": "Satoru Hani, master of the Third-File Rook, plays a Static Rook!? Is it a ploy to rattle Shion? But a Double Static Rook game is Shion's home ground. She played calmly and has a winning position. Still, a slip in the attack will turn it around. Make good use of the pieces on the board.{nl}【Last move: △S-3b】{nl}Hint: make use of the silver.",
    "status": "done",
    "notes": "Fixed 0x140-byte field inside problem record 53 (stride 0x30C)",
    "page": "prob_53_s1_1e2b8c",

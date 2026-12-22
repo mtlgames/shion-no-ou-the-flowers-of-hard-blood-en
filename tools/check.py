@@ -1,8 +1,8 @@
 """check.py: the repo's one-command check (the pre-commit hook runs it). Exit 1 on any failure.
 
-Runs side by side: the pytest suite, `batches.py check` and `batches.py lint`.
---translate adds what the translation phase must hold: every picture in gfx/ draws without an error, and every
-chapter's story pass is ok or fixed on its current text (work/qa/story, polish list ticked)."""
+Runs side by side: each pytest file, `batches.py check` and `batches.py lint`.
+--translate adds what the translation phase must hold: every picture in gfx/ draws without an error, every story line is
+in a chapter, and every chapter's story pass is ok or fixed on its current text (work/qa/story, polish list ticked)."""
 import subprocess
 import sys
 from pathlib import Path
@@ -12,7 +12,8 @@ sys.path.insert(0, str(ROOT / "tools"))
 from skill import SKILL  # noqa: E402
 
 PY = [sys.executable, "-X", "utf8"]
-CHECKS = {"tests": [*PY, "-m", "pytest", "-q", "tests"], "text check": [*PY, "tools/batches.py", "check"],
+CHECKS = {**{f"tests/{p.name}": [*PY, "-m", "pytest", "-q", str(p)] for p in sorted((ROOT / "tests").glob("test_*.py"))},
+          "text check": [*PY, "tools/batches.py", "check"],
           "text lint": [*PY, "tools/batches.py", "lint"]}
 TRANSLATE = {"pictures": [*PY, "tools/gfx.py", "--all", "--quiet"],
              "story pass": [*PY, str(Path(SKILL) / "scripts/qa_gate.py"), "check", "work/qa/story/manifest.tsv",
@@ -20,7 +21,12 @@ TRANSLATE = {"pictures": [*PY, "tools/gfx.py", "--all", "--quiet"],
 
 
 def main():
-    checks = CHECKS | (TRANSLATE if "--translate" in sys.argv[1:] else {})
+    checks = CHECKS
+    if "--translate" in sys.argv[1:]:
+        checks = CHECKS | TRANSLATE
+        # from today's script, or the story pass would compare the verdicts with chapters of an older text
+        if subprocess.run([*PY, "tools/batches.py", "chapters"], cwd=ROOT).returncode:
+            return 1
     running = {name: subprocess.Popen(cmd, cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
                for name, cmd in checks.items()}
     failed = []
