@@ -20,23 +20,23 @@
 
     "opb0b": [
       {"clear": [0, 0, 256, 192], "fill": "@opb0"},
-      {"text": "Shion Yasuoka", "box": [92, 14, 162, 34], "style": "brush"},
-      {"text": "Lost her voice from the shock of seeing her parents murdered as a child. Follows her adoptive father, a shogi pro, onto the board.", "box": [114, 58, 138, 100], "style": "body"}
+      {"text": "Shion Yasuoka", "box": [126, 12, 128, 32], "style": "brush", "size": 18, "xscale": 0.9},
+      {"text": "Lost her voice from the shock of her parents' murder. Inspired by her adoptive pro father to play shogi.", "box": [134, 44, 118, 96], "style": "body", "leading": 12}
     ],
     "opb1b": [
       {"clear": [0, 0, 256, 192], "fill": "@opb1"},
-      {"text": "Ayumi Saito", "box": [119, 71, 136, 40], "style": "brush"},
-      {"text": "Kamizono's pupil. Hides his true gender to play as a women's pro for his ailing mother.", "box": [134, 116, 120, 70], "style": "body"}
+      {"text": "Ayumi Saito", "box": [146, 62, 108, 36], "style": "brush", "size": 18, "xscale": 0.9},
+      {"text": "Kamizono's pupil. Hides his true gender to play as a women's pro for his ailing mother.", "box": [150, 98, 102, 92], "style": "body", "align": "center"}
     ],
     "opb2b": [
       {"clear": [0, 0, 256, 192], "fill": "@opb2"},
-      {"text": "Women's 1-dan. A young lady raised in a wealthy family.", "box": [138, 82, 110, 50], "style": "body"},
-      {"text": "Saori Nikaido", "box": [96, 136, 158, 36], "style": "brush"}
+      {"text": "Women's 1-dan.\nA young lady raised\nin a wealthy family.", "box": [142, 74, 110, 60], "style": "body", "align": "center", "wrap": false},
+      {"text": "Saori Nikaido", "box": [130, 136, 124, 36], "style": "brush", "size": 18, "xscale": 0.9}
     ],
     "opb3b": [
       {"clear": [0, 0, 256, 192], "fill": "@opb3"},
-      {"text": "The Meijin. Saori's senior fellow pupil.", "box": [134, 120, 118, 40], "style": "body"},
-      {"text": "Makoto Hani", "box": [115, 154, 136, 32], "style": "brush"}
+      {"text": "The Meijin. Saori's senior fellow pupil.", "box": [140, 112, 110, 44], "style": "body"},
+      {"text": "Makoto Hani", "box": [132, 154, 122, 32], "style": "brush", "size": 18, "xscale": 0.92}
     ],
 
     "opp0": [

@@ -209,7 +209,7 @@
    {"text": "Style", "box": [100, 129, 44, 16], "style": "label"},
    {"text": "Strategy", "box": [100, 145, 44, 16], "style": "label"},
    {"text": "Orthodox, by the book", "box": [145, 129, 111, 16], "style": "value"},
-   {"text": "True Static Rook player", "box": [145, 145, 111, 16], "style": "value"}
+   {"text": "True Static Rook player", "box": [146, 145, 108, 16], "style": "value", "tracking": -1}
   ],
   "player3": [
    {"clear": [112, 0, 84, 27], "fill": "@player3:112,165", "ink": ["#a048a8", "#b870c0"], "tol": 40, "grow": 5},
@@ -234,7 +234,7 @@
    {"text": "Style", "box": [100, 129, 44, 16], "style": "label"},
    {"text": "Strategy", "box": [100, 145, 44, 16], "style": "label"},
    {"text": "All-rounder", "box": [145, 129, 111, 16], "style": "value"},
-   {"text": "Any Static Rook opening", "box": [145, 145, 111, 16], "style": "value"}
+   {"text": "Any Static Rook opening", "box": [146, 145, 108, 16], "style": "value", "tracking": -1}
   ],
   "player4": [
    {"clear": [112, 0, 84, 27], "fill": "@player4:112,165", "ink": ["#a048a8", "#b870c0"], "tol": 40, "grow": 5},
@@ -334,7 +334,7 @@
    {"text": "Style", "box": [100, 129, 44, 16], "style": "label"},
    {"text": "Strategy", "box": [100, 145, 44, 16], "style": "label"},
    {"text": "Lives for bold attacks", "box": [145, 129, 111, 16], "style": "value"},
-   {"text": "Any Ranging Rook opening", "box": [145, 145, 111, 16], "style": "value"}
+   {"text": "Any Ranging Rook", "box": [145, 145, 111, 16], "style": "value"}
   ],
   "chara!": [
    {"clear": [0, 192, 256, 64], "fill": "key"},
@@ -376,11 +376,11 @@
    {"clear": [0, 0, 240, 32], "fill": "key"},
    {"text": "Match", "box": [8, 0, 32, 16], "style": "label"},
    {"text": "Record", "box": [40, 0, 32, 16], "style": "label"},
-   {"text": "W", "box": [96, 0, 16, 16], "style": "label", "align": "center"},
-   {"text": "L", "box": [136, 0, 16, 16], "style": "label", "align": "center"},
+   {"text": "W", "box": [97, 0, 15, 16], "font": "LiberationSansNarrow-Bold.ttf", "size": 14, "fill": "#ffffff", "outline": [["#000000", 1]], "align": "left", "aa": false},
+   {"text": "L", "box": [137, 0, 15, 16], "font": "LiberationSansNarrow-Bold.ttf", "size": 14, "fill": "#ffffff", "outline": [["#000000", 1]], "align": "left", "aa": false},
    {"text": "Total", "box": [152, 0, 32, 16], "style": "label"},
    {"text": "Times Used", "box": [64, 16, 56, 16], "style": "label", "align": "right"},
-   {"text": "Cleared", "box": [168, 16, 48, 16], "style": "label", "align": "right"}
+   {"text": "Cleared", "box": [168, 16, 44, 16], "style": "label", "align": "right"}
   ]
  }
 }

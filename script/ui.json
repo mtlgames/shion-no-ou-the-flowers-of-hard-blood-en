@@ -60,7 +60,7 @@
    "speaker": "",
    "max": 0,
    "jp": "　{nl}　データが壊れ{nl}ていますので、{nl}削除しました。",
-   "en": "The save data was corrupted, so it has been deleted.",
+   "en": "The save data was corrupted and has been deleted.",
    "status": "done",
    "notes": "Corrupted save deleted message",
    "page": 14,

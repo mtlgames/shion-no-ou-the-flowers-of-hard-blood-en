@@ -1,6 +1,6 @@
 {
  "defaults": {
-  "letter": {"font": "Schoolbell-Regular.ttf", "size": 15, "fill": "#202020", "align": "left", "leading": 17, "rotate": -11}
+  "letter": {"font": "Schoolbell-Regular.ttf", "size": 15, "fill": "#202020", "align": "left", "leading": 17, "rotate": -11, "tracking": 1}
  },
  "screens": {
   "bg42": [
@@ -13,7 +13,7 @@
    {"clear": [78, 40, 24, 134], "fill": "#f8f8f8"},
    {"clear": [138, 54, 24, 138], "fill": "#f8f8f8"},
    {"clear": [180, 62, 24, 90], "fill": "#f8f8f8"},
-   {"text": "  Congratulations on your\n  victory, Shion, from the\n  bottom of our hearts.\n  These are presents from\n  Dad and Mom. The shogi\n  pieces are from Dad.\n  The kimono is from Mom.", "box": [0, 12, 222, 176], "style": "letter"}
+   {"text": "  Congratulations on your\n  victory, Shion, from the\n  bottom of our hearts.\n  These are presents from\n  Dad and Mom. The shogi\n  pieces are from Dad.\n  The kimono is from Mom.", "box": [1, 11, 224, 176], "style": "letter"}
   ],
   "bg42w": [
    {"clear": [0, 18, 40, 174], "fill": "inpaint", "ink": ["#b0b0b0", "#c8c8c8", "#d8d8d8"], "tol": 26, "grow": 2},
@@ -25,7 +25,7 @@
    {"clear": [78, 40, 24, 134], "fill": "#ffffff"},
    {"clear": [138, 54, 24, 138], "fill": "#ffffff"},
    {"clear": [180, 62, 24, 90], "fill": "#ffffff"},
-   {"text": "  Congratulations on your\n  victory, Shion, from the\n  bottom of our hearts.\n  These are presents from\n  Dad and Mom. The shogi\n  pieces are from Dad.\n  The kimono is from Mom.", "box": [0, 12, 222, 176], "style": "letter", "fill": "#c0c0c0"}
+   {"text": "  Congratulations on your\n  victory, Shion, from the\n  bottom of our hearts.\n  These are presents from\n  Dad and Mom. The shogi\n  pieces are from Dad.\n  The kimono is from Mom.", "box": [1, 11, 224, 176], "style": "letter", "fill": "#c0c0c0"}
   ]
  }
 }

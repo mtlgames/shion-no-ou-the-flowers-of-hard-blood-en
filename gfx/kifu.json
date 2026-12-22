@@ -59,7 +59,7 @@
    {"clear": [80, 32, 176, 32], "fill": "key"},
    {"clear": [80, 128, 176, 32], "fill": "key"},
    {"text": "White", "box": [88, 48, 32, 16], "style": "word"},
-   {"text": "Black", "box": [88, 128, 32, 16], "style": "word"}
+   {"text": "Black", "box": [92, 128, 28, 16], "style": "word", "tracking": -1, "align": "right"}
   ],
   "kifubg": [
    {"clear": [8, 5, 62, 18], "fill": "inpaint", "ink": ["#ffffff", "#000000"], "tol": 70, "grow": 1},

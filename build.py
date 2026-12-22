@@ -75,4 +75,12 @@ if __name__ == "__main__":
     out.parent.mkdir(exist_ok=True)
     out.write_bytes(image)
     out.with_suffix(".writes.txt").write_text("\n".join(report["writes"]) + "\n", encoding="utf-8")
+    if mode == "en" and not override:
+        (out.parent / "strings.tsv").write_text(
+            "# id\taddr\n" + "".join(f"{i}\t{a:08X}\n" for i, a in report["addrs"].items()), encoding="utf-8")
+        esc = lambda s: s.replace("\t", " ").replace("\n", "\\n")  # noqa: E731
+        (out.parent / "text.tsv").write_text(
+            "id\tgroup\tjp\ten\n" + "".join(
+                f"{e['id']}\t{e['box']}\t{esc(e['jp'])}\t{esc(report['text'][e['id']][1])}\n"
+                for _, e in insert.load()), encoding="utf-8")
     print(out.relative_to(ROOT).as_posix())

@@ -250,14 +250,18 @@ def insert(rom, mode="en", override=None):
         raise ValueError(f"text {len(room) - (ROOM[1] - ROOM[0])} bytes over the bank and the ARM9's text area")
     patch.put(ROOM[0], room.ljust(ROOM[1] - ROOM[0], b"\0"), "arm9 text")
     # The rest of the old text goes too: nothing points at it, and what stays would look like missed Japanese.
+    addrs = {}
     for i, (stem, e) in entries.items():
         off = int(e["addr"], 16)
         raw = drawn[i][2]
         if stem == "problems":
             patch.put(off, b"\x03" + where[raw].to_bytes(3, "little") + bytes(SLOT - 4), i)
+            addrs[i] = BASE + off
             continue
+        target = BANK + where[raw] if raw in where else there[raw]
+        addrs[i] = target
         for slot in e["ptr"]:
-            patch.slot(int(slot, 16), BASE + off, BANK + where[raw] if raw in where else there[raw], i)
+            patch.slot(int(slot, 16), BASE + off, target, i)
         if not ROOM[0] <= off < ROOM[1]:
             patch.put(off, bytes(patch.orig.index(0, off) - off), i)
     rom.arm9 = bytes(patch.data)
@@ -269,4 +273,5 @@ def insert(rom, mode="en", override=None):
     errors += gfx_errors
     for name, data in pictures.items():
         rom.setFileByName(f"data/{name}", data)
-    return {"writes": patch.log, "bank": used, "arm9": len(room), "errors": errors, "text": {i: d[:2] for i, d in drawn.items()}}
+    return {"writes": patch.log, "bank": used, "arm9": len(room), "errors": errors,
+            "text": {i: d[:2] for i, d in drawn.items()}, "addrs": addrs}

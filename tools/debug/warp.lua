@@ -9,7 +9,10 @@
 --     CHARA=N       override player stat card index (1..8 = player0..player7)
 --     CREDITS_Y=N   starting scroll Y for credits (default 0x180, range -99..0xD48)
 --     VIEW_ADDR=0x..  string viewer (run with --debugger): swap arm9.r1 at 0x02017E88 with VIEW_ADDR
---     VIEW_LIST={..}  string viewer sequence (run with --debugger): cycle through addresses, log TEXT 0x..
+--     VIEW_LIST={..}  string viewer sequence (run with --debugger): cycle through addresses, log TEXT %08X
+--     VIEW_FILE=PATH  string viewer from file (one hex address per line; run with --debugger)
+--     LOG_TEXT=1      log TEXT %08X for every string drawn at 0x02017E88 (and ARM9_TEXT strcpy/sprintf; run with --debugger)
+--     BANNER=0..5     force animf0..5 banner id on 0x020199C0 (run with --debugger)
 --     DUMP_PPU=PREFIX dump PPU (vram/pal/oam/io) at frame DUMP_FRAME (default: 200)
 --   scene_states.py regen also passes SCENE_FLAG/SCENE_VAL: logs "SCENE_OK <scene>" / "SCENE_FAIL <scene>".
 --
@@ -99,10 +102,20 @@ if spec and spec.stay then warped = true end
 local credits_jumped = false
 local last_vb_lr = 0
 
--- String viewer hook (run with --debugger so 0x02017E88 always fires)
+-- String viewer / text coverage hooks (run with --debugger so exec hooks always fire)
 local view_list = nil
 local view_idx = 1
-if VIEW_LIST and #VIEW_LIST > 0 then
+if VIEW_FILE then
+  view_list = {}
+  local path = VIEW_FILE
+  if ROOT and not path:match("^[A-Za-z]:") and not path:match("^/") then path = ROOT .. path end
+  local f = assert(io.open(path, "r"))
+  for line in f:lines() do
+    local hex = line:match("([0-9A-Fa-f]+)")
+    if hex then view_list[#view_list + 1] = tonumber(hex, 16) end
+  end
+  f:close()
+elseif VIEW_LIST and #VIEW_LIST > 0 then
   view_list = VIEW_LIST
 elseif VIEW_ADDR then
   view_list = { VIEW_ADDR }
@@ -112,9 +125,33 @@ if view_list then
     if view_idx <= #view_list then
       local addr = view_list[view_idx]
       memory.setregister("arm9.r1", addr)
-      L.log(string.format("TEXT 0x%08x", addr))
+      if VIEW_RESET then
+        memory.setregister("arm9.r0", 0)
+        memory.writedword(memory.getregister("arm9.r13"), 0)
+      end
+      L.log(string.format("TEXT %08X", addr))
       view_idx = view_idx + 1
     end
+  end)
+elseif LOG_TEXT then
+  L.on_exec(0x02017E88, function()
+    local addr = memory.getregister("arm9.r1")
+    L.log(string.format("TEXT %08X", addr))
+  end)
+  local function log_arm9_r1()
+    local addr = memory.getregister("arm9.r1")
+    if addr >= 0x021BBF1C and addr < 0x021D8A0C then
+      L.log(string.format("TEXT %08X", addr))
+    end
+  end
+  L.on_exec(0x0200D744, log_arm9_r1) -- strcpy (furigoma)
+  L.on_exec(0x0200D5CC, log_arm9_r1) -- sprintf (hint formats)
+end
+
+if BANNER ~= nil then
+  L.on_exec(0x020199C0, function()
+    memory.setregister("arm9.r0", BANNER)
+    L.log(string.format("BANNER %d frame %d", BANNER, L.frame))
   end)
 end
 

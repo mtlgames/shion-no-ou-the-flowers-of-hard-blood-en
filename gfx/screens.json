@@ -10,12 +10,12 @@
   "banner": {"font": "MPLUSRounded1c-Black-latin.ttf", "fill": "#ffffff", "outline": [["#ffffff", 4]], "aa": false}
  },
  "screens": {
-  "animf0": [{"clear": [0, 0, 256, 64], "fill": "key"}, {"text": "Game Start!", "box": [0, 0, 256, 64], "style": "banner", "fill": "#4a6ba5", "size": 46, "xscale": 0.85}],
+  "animf0": [{"clear": [0, 0, 256, 64], "fill": "key"}, {"text": "Game Start!", "box": [0, 0, 256, 64], "style": "banner", "fill": "#4a6ba5", "size": 42, "xscale": 0.82}],
   "animf1": [{"clear": [0, 0, 256, 64], "fill": "key"}, {"text": "Check!", "box": [0, 0, 256, 64], "style": "banner", "fill": "#c63131", "size": 46, "xscale": 0.85}],
   "animf2": [{"clear": [0, 0, 256, 64], "fill": "key"}, {"text": "Resigns", "box": [0, 0, 256, 64], "style": "banner", "fill": "#ef63a5", "size": 42, "xscale": 0.85}],
   "animf3": [{"clear": [0, 0, 256, 64], "fill": "key"}, {"text": "Checkmate!", "box": [0, 0, 256, 64], "style": "banner", "fill": "#ef63a5", "size": 32, "xscale": 0.85}],
-  "animf4": [{"clear": [0, 0, 256, 64], "fill": "key"}, {"text": "Repetition", "box": [0, 0, 256, 64], "style": "banner", "fill": "#6b6bb5", "size": 44}],
-  "animf5": [{"clear": [0, 0, 256, 64], "fill": "key"}, {"text": "Impasse", "box": [0, 0, 256, 64], "style": "banner", "fill": "#639c52", "size": 48}],
+  "animf4": [{"clear": [0, 0, 256, 64], "fill": "key"}, {"text": "Repetition", "box": [0, 0, 256, 64], "style": "banner", "fill": "#6b6bb5", "size": 38, "xscale": 0.88}],
+  "animf5": [{"clear": [0, 0, 256, 64], "fill": "key"}, {"text": "Impasse", "box": [0, 0, 256, 64], "style": "banner", "fill": "#639c52", "size": 44, "xscale": 0.85}],
   "optcur#1": [{"clear": [0, 0, 32, 16], "fill": "key"}, {"text": "Slow", "box": [0, 0, 32, 16], "style": "optdim"}],
   "optcur#2": [{"clear": [0, 0, 32, 16], "fill": "key"}, {"text": "Slow", "box": [0, 0, 32, 16], "style": "opt"}],
   "optcur#3": [{"clear": [0, 0, 32, 16], "fill": "key"}, {"text": "Normal", "box": [0, 0, 32, 16], "style": "optdim"}],
@@ -89,8 +89,8 @@
    {"clear": [159, 48, 44, 19], "fill": "inpaint", "ink": ["#ffff00"], "tol": 90, "grow": 1},
    {"clear": [22, 16, 106, 176], "fill": "inpaint", "ink": ["#ffffff", "#d0d0d0"], "tol": 55, "grow": 1},
    {"clear": [142, 64, 78, 98], "fill": "inpaint", "ink": ["#ffffff", "#d0d0d0"], "tol": 55, "grow": 1},
-   {"clear": [128, 6, 104, 34], "fill": "inpaint", "ink": ["#ffffff", "#a048a8", "#d8a0d8"], "tol": 60, "grow": 2},
-   {"text": "Lessons", "box": [128, 8, 104, 32], "style": "brush", "size": 26},
+   {"clear": [126, 4, 108, 36], "fill": "inpaint", "ink": ["#ffffff", "#a048a8", "#d8a0d8", "#884890", "#683070", "#502858"], "tol": 60, "grow": 3},
+   {"text": "Lessons", "box": [126, 4, 108, 36], "style": "brush", "size": 28},
    {"text": "Rules", "box": [43, 1, 80, 16], "style": "yellow"},
    {"text": "What Is Shogi?", "box": [26, 16, 117, 16], "style": "label"},
    {"text": "Shogi Equipment", "box": [26, 32, 117, 16], "style": "label"},
@@ -148,11 +148,11 @@
   ],
   "option": [
    {"clear": [178, 123, 52, 62], "fill": "inpaint", "ink": ["#202020", "#606060"], "tol": 75, "grow": 1},
-   {"text": "Change the\ngame settings\nhere.", "box": [163, 123, 80, 62], "style": "page"}
+   {"text": "Change\ngame\nsettings", "box": [168, 126, 70, 56], "style": "page", "size": 13, "leading": 14}
   ],
   "option2": [
-   {"clear": [14, 8, 108, 147], "fill": "inpaint", "ink": ["#ffff00"], "tol": 90, "grow": 1},
-   {"clear": [14, 162, 136, 20], "fill": "inpaint", "ink": ["#ffffff", "#d0d0d0"], "tol": 55, "grow": 1},
+   {"clear": [14, 8, 108, 147], "fill": "inpaint", "ink": ["#ffff00"], "tol": 90, "grow": 2},
+   {"clear": [14, 162, 136, 20], "fill": "@option2b"},
    {"text": "Coordinates", "box": [18, 9, 102, 16], "style": "yellow"},
    {"text": "Piece Reach", "box": [18, 25, 102, 16], "style": "yellow"},
    {"text": "Check Warning", "box": [18, 41, 102, 16], "style": "yellow"},
@@ -166,7 +166,7 @@
    {"button": "Set", "at": [193, 168]}
   ],
   "option2b": [
-   {"clear": [14, 8, 108, 147], "fill": "inpaint", "ink": ["#ffff00"], "tol": 90, "grow": 1},
+   {"clear": [14, 8, 108, 147], "fill": "inpaint", "ink": ["#ffff00"], "tol": 90, "grow": 2},
    {"text": "Coordinates", "box": [18, 9, 102, 16], "style": "yellow"},
    {"text": "Piece Reach", "box": [18, 25, 102, 16], "style": "yellow"},
    {"text": "Check Warning", "box": [18, 41, 102, 16], "style": "yellow"},
@@ -221,8 +221,8 @@
   "kmenu2": [
    {"clear": [40, 0, 57, 19], "fill": "inpaint", "ink": ["#ffff00"], "tol": 90, "grow": 1},
    {"clear": [159, 48, 44, 19], "fill": "inpaint", "ink": ["#ffff00"], "tol": 90, "grow": 1},
-   {"clear": [128, 6, 104, 34], "fill": "inpaint", "ink": ["#ffffff", "#a048a8", "#d8a0d8"], "tol": 60, "grow": 2},
-   {"text": "Lessons", "box": [128, 8, 104, 32], "style": "brush", "size": 26},
+   {"clear": [126, 4, 108, 36], "fill": "inpaint", "ink": ["#ffffff", "#a048a8", "#d8a0d8", "#884890", "#683070", "#502858"], "tol": 60, "grow": 3},
+   {"text": "Lessons", "box": [126, 4, 108, 36], "style": "brush", "size": 28},
    {"text": "Rules", "box": [43, 1, 80, 16], "style": "yellow"},
    {"text": "In Practice", "box": [161, 49, 82, 16], "style": "yellow"},
    {"button": "Back", "at": [193, 168]}
