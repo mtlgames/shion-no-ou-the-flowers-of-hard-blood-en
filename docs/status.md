@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release, done 2026-12-22. All phases passed. v1.0 published 2026-12-24 after the owner's own QA session (no reports filed).
+- **Phase:** 9. Release, done 2026-12-22. All phases passed. v1.0 published 2026-12-24 after the owner's own QA session (no reports filed). Project-page screenshots added 2026-12-24 (`docs/screenshots/`, captured from the v1.0 ROM).
 - **Done:**
   - Phase 0 (Setup): repo wired (`rom.sha1`, DeSmuME qa-5, xdelta3), `tools/setup_check.py` passes, identity build `build/shion-no-ou_en.nds` byte-identical to dump (`tests/test_identity.py`).
   - Phase 1 (Research and recon): documented in `docs/re/README.md`, `docs/re/rom-and-memory.md`, `docs/re/text.md`, and `docs/re/graphics.md`.
