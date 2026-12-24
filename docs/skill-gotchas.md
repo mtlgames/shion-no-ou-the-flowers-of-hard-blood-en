@@ -27,3 +27,6 @@ One line each: the skill reference file it belongs in, then the fact.
 - `references/graphics.md`: icons are sometimes drawn over a button at run time (promotion prompt). An off-centre label in the original is the hint; leave the same gap.
 - `references/pipeline.md` (§Release): plain `xdelta3 -9` made a 351 KB patch of a 32 MB NDS ROM in 6.5 s; a deeper search took over 2 minutes for nothing.
 - `scripts/qa_gate.py` (init): the default glob is `*sheet*.png`; with other sheet names a later `init` without `--glob "*.png"` skips new sheets silently and says "0 added", so new tour scenes never get a verdict.
+- `references/human-qa.md` (NDS): the live DeSmuME window fires exec hooks without a debugger flag; a hook that logs `TEXT <arm9.r1>` at the text renderer and at strcpy/sprintf names every line (`tools/debug/playlog.lua`).
+- `assets` `clean.py`: deletes `work/qa/human` whole, with the player's `.dsv` in `_run/<session>/battery/`. Copy it to `work/saves/` first.
+- `scripts/humanqa.py` (serve): requests can hang for some seconds while `--orca` opens the tab; wait and retry before calling it broken.

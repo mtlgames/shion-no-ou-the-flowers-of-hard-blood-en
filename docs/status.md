@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release, done 2026-12-22. All phases passed; nothing is published.
+- **Phase:** 9. Release, done 2026-12-22. All phases passed. v1.0 published 2026-12-24 after the owner's own QA session (no reports filed).
 - **Done:**
   - Phase 0 (Setup): repo wired (`rom.sha1`, DeSmuME qa-5, xdelta3), `tools/setup_check.py` passes, identity build `build/shion-no-ou_en.nds` byte-identical to dump (`tests/test_identity.py`).
   - Phase 1 (Research and recon): documented in `docs/re/README.md`, `docs/re/rom-and-memory.md`, `docs/re/text.md`, and `docs/re/graphics.md`.
@@ -46,9 +46,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - **Playtest tools:** `tools/debug/play_starts.py ROM` makes a start point per chapter through the game's own menu; `tools/debug/winmatch.lua` lets the story go on after a resigned match; brief in `docs/playtester-brief.md`.
     - **Tour:** 33 scenes; new ones are `match_promo` (needs `work/saves/story_ch04.dsv`, command in `tools/tour.py`), `next_buttons` and `tutorial_done`. `qa_gate.py init` needs `--glob "*.png"` here, or it skips new sheets.
     - **Not tested:** real DS hardware or flashcarts.
-- **Next:** nothing left to build. The owner decides about publishing: `gh release create` and the repo's visibility are theirs.
+- **Next:** nothing left to build. Player bug reports come in as GitHub issues (`AGENTS.md`). `tools/clean.py --yes` was run after publishing: run `fetch_emu.py` (commands in `AGENTS.md`) and `build.py` before new work.
+- **Human QA:** `humanqa.py serve --orca --rom build/shion-no-ou_en.nds --strings build/strings.tsv --play-arg=--strings=build/strings.tsv --play-arg=--hook=tools/debug/playlog.lua`; the hook names the text on screen in each report.
 - **Open bugs:** none.
-- **Waiting on the user:**
+- **Defaults v1.0 shipped with** (the owner can still change any of them; D18):
   - Non-blocking (defaults in use): keep the stylized `しおんの王` logo (already has official English subtitle "The Flowers of Hard Blood.") or redraw it? (Default: keep stylized logo, translate copyright line.)
   - Non-blocking (defaults in use): keep the `マイコミ` publisher logo (`mycom.NCGR`) as-is or add "Mainichi Communications"? (Default: keep logo or add subtitle.)
   - Non-blocking (defaults in use): keep traditional kanji on shogi pieces (`koma.NCGR`, `banw.NCGR`, `bg41.NCGR`)? (Default: keep piece kanji as standard in English shogi.)
