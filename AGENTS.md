@@ -13,7 +13,7 @@ Set the skill path first: `SKILL=$(python tools/skill.py)`. The lines below expa
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/shion-no-ou_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke` (build first)
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/scene_states.py" regen tools/debug/scenes.tsv --rom "rom/Shion no Ou - The Flowers of Hard Blood (Japan).nds" --warp tools/debug/warp.lua --out work/states --jobs 6 --frames 250 --sav-cases "work/saves/edited_*.dsv" --sav-flag 0x02230F10=0x01` (never ask the user to play to a scene)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (added in phase 9: patch + verify; never publish without the user)
-- Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
+- Clean:    `python -X utf8 "$(python tools/skill.py)/scripts/clean.py"` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
 ## Paths
 - Original ROM: `rom/Shion no Ou - The Flowers of Hard Blood (Japan).nds` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
